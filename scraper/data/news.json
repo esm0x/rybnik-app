@@ -1,29 +1,73 @@
 {
-  "generated_at": "2026-11-28T19:58:53",
+  "generated_at": "2026-11-29T07:22:00",
   "count": 120,
   "failures": [
     {
       "source": "tuRybnik.pl",
       "error": "403 Client Error: Forbidden for url: https://turybnik.pl/feed/"
-    },
-    {
-      "source": "rybnik.eu/dla-mieszkancow/aktualnosci/kategoria/komunikaty",
-      "error": "415 Client Error: Unsupported Media Type for url: https://www.rybnik.eu/dla-mieszkancow/aktualnosci/kategoria/komunikaty"
-    },
-    {
-      "source": "rybnik.eu/dla-mieszkancow/aktualnosci",
-      "error": "415 Client Error: Unsupported Media Type for url: https://www.rybnik.eu/dla-mieszkancow/aktualnosci"
-    },
-    {
-      "source": "rybnik.eu/dla-mieszkancow/aktualnosci/kategoria/komunikacja",
-      "error": "415 Client Error: Unsupported Media Type for url: https://www.rybnik.eu/dla-mieszkancow/aktualnosci/kategoria/komunikacja"
-    },
-    {
-      "source": "rybnik.eu/dla-mieszkancow/aktualnosci/kategoria/inwestycje",
-      "error": "415 Client Error: Unsupported Media Type for url: https://www.rybnik.eu/dla-mieszkancow/aktualnosci/kategoria/inwestycje"
     }
   ],
   "items": [
+    {
+      "id": "0d194e42f32975c70b9db309baa0d933187d6b45",
+      "title": "Już jutro ćwiczenia służb w Rybniku. Mieszkańcy proszeni o zachowanie spokoju",
+      "summary": "W poniedziałek 30 listopada na stacji Rybnik Towarowy w Chwałowicach odbędą się ćwiczenia służb. Mieszkańcy mogą spodziewać się wzmożonego ruchu pojazdów ratowniczych oraz czasowych utrudnień drogowych.",
+      "link": "https://www.nowiny.pl/wiadomosci/252463-juz-jutro-cwiczenia-sluzb-w-rybniku-mieszkancy-proszeni-o-zachowanie-spokoju.html",
+      "published": "2026-11-29T06:31",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "ALERT"
+    },
+    {
+      "id": "986cc54169aba8b5215906c4535676054a994820",
+      "title": "Ulica Gajowa w Żorach zostanie zamknięta w dwóch miejscach. Zmiany od 30 listopada",
+      "summary": "Od poniedziałku, 30 listopada, kierowców i mieszkańców ulicy Gajowej w Żorach czekają utrudnienia. W związku z pracami drogowymi ulica zostanie zamknięta w dwóch miejscach, zmieni się również dojazd do posesji.",
+      "link": "https://ezory.pl/wiadomosci/252420-ulica-gajowa-w-zorach-zostanie-zamknieta-w-dwoch-miejscach-zmiany-od-30-listopada.html",
+      "published": "2026-11-29T05:11",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "ALERT"
+    },
+    {
+      "id": "15eb8a030e3342843b71dc584bfc0bec0905cc13",
+      "title": "„Osiągnęłam to, czego chciałam. Życie spełnione”. Ostatnie pożegnanie wybitnej pianistki śp. Lidii Grychtołówny (foto, wideo)",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQSkRzc1NLU3NfVTdnOUVmTTRzZFl4RmVKTmE1ZmN5Y3hVNXc5aUp1ZVk1eV9rajJBTXJpSWFVWlh5M3ZyNm1TU3M2eTAtcWs4cjVsUnFESWNCVllWRUc0YjJIczh2THNZdHRGRlRaWElqMmYwbnlTakZuRXB0aTlTeXl6c0NsR3JMNjhRTWRYb0NHY1k4UTVGaFdtUjBrMVFPN3A0b21yRElsZkdKbDdmWFhRaXNIdHJIM0VzMWM3UDJlVGpiZUxOWEhXWmFpeTgtNndPOWMtYWt6Z1Y2RWxWUmtjd1hmTGVzemc2aVo5dmRrb3FTZm1LLVRhejJGVEJiZm1sc2tUSQ?oc=5",
+      "published": "2026-11-29T00:36",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "2948ba43a1616d8d5e41cca77cef8add025f1d3b",
+      "title": "wiadomości, baza firm i ogłoszenia • Portal",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObmFDcjlHOVkzRE9YR292OHJHWlhGM0xJenB2RFNQUHRmZmhUemV3TXNuLXlyczJSQnlsaGkybWU5T242cVNYcVBRNGRIaF9KOTlIWUg0NDRCcVVaeVVNTVNkZUM2c2I5YzM0S2l6NkZtQnZyTDNjMTdWUTZyVFB0bUVoS1ZTaWpCZ1d1MkRYemNFQkZ6X0dKTWVkUXVDekNLaXh3NUw2VlM4MTBhdmxVREpxMGFqcWdfNjNIeXlBUHVnZUNyYkYydS1sdmJVblgwcU53NExvanBWQk0?oc=5",
+      "published": "2026-11-28T23:05",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "8ac626ea5111eab2aa3e72de355112c6eb38b0fc",
+      "title": "Wicelider za mocny dla koszykarzy MKKS-u",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQml3dklKenJrOWFrSGVyeVpVYjZ5QWFLYU94azRqWGhDV2cxY0JxR1pxUWRoSkcyc1NhNjdiUnQ0OWVlbnRfN2FSNXVFMzZETVlXa3g3Zk42eC1yM2tHUGlNUDFOYWRCSm5hT29lQ1hSN3RCRHdWaUMta3R6YXMwd0QzTmVBODNTWXhaZWtZVWFwTmNMRE9LUjJ6STBMVXc?oc=5",
+      "published": "2026-11-28T20:17",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "afa68bb1fc8d9b4edb0a81825273b4cb62f4bc88",
+      "title": "Osiem drużyn stanęło do walki! Pierwsza edycja GRIGO CUP dostarczyła mnóstwo emocji [ZDJĘCIA]",
+      "summary": "W sobotę, 28 listopada, w hali sportowej w Rudniku odbyła się pierwsza edycja turnieju piłkarskiego GRIGO CUP 2026, organizowanego przez LKS Grzegorzowice. Wydarzenie skierowane było do młodych zawodników z rocznika 2017 i młodszych. Był to dzień pełen sportowych emocji, pięknych bramek, uśmiechów…",
+      "link": "https://www.nowiny.pl/wiadomosci/252498-osiem-druzyn-stanelo-do-walki-pierwsza-edycja-grigo-cup-dostarczyla-mnostwo-emocji-zdjecia.html",
+      "published": "2026-11-28T20:05",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
     {
       "id": "37e5778654ce50e1c8c434cfdc70e76aeee14fdf",
       "title": "169 lat od śmierci poety. W Łubowicach uczcili pamięć jego rodziny [ZDJĘCIA]",
@@ -32,6 +76,16 @@
       "published": "2026-11-28T19:02",
       "source": "nowiny.pl",
       "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "ab68550e212565c44b641c4ba92f806b2bd145e9",
+      "title": "„Ania” podbija Zalew Rybnicki. Podsumowanie pierwszego sezonu i ambitne plany na przyszłość",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeE8yY2VwMTZudzVCSVdxeUZZemJldUdyTDVmdXdDN25jV2NGaHdJNm1OOWE3NzlQZGxQTjBtN0t6WS1vRUNleTBPaVUzSUlRTXR4TzZqU0Q1WENGSkRvMVdlc0tDVXpzTEN6M0RBYlNSZmEyRDRiRVliaUZJNEJrWWs0M2ZSUnVRY1pDeW1pSVJjdXdwYXN5dVpUSWVidS16b2ZjYl9VS0dTRlNsZ3U5QzhqUHRhTmxZU0U3TFhQUUpIckE2clJLM3JMZU5OUVh1SkpydVhQNFkyenVZWG02bFR3?oc=5",
+      "published": "2026-11-28T17:55",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
       "priority": "NORMAL"
     },
     {
@@ -51,16 +105,6 @@
       "link": "https://www.radio90.pl/porzucone-odpady-w-rybniku-nasz-sluchacz-pyta-kto-tak-robi.html",
       "published": "2026-11-28T16:35",
       "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "1e6d3e657aaabb56d8cef9c9333fc49302780813",
-      "title": "„Osiągnęłam to, czego chciałam. Życie spełnione”. Ostatnie pożegnanie wybitnej pianistki śp. Lidii Grychtołówny (foto, wideo)",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQRHk1RC1oMnJ6ejYyaXdxeXNiX0l0N0x3SVNaTEhLUEFfbThWZlFseXV5WUl1WmhINERzX0x4Nk43NEY3NUpQMjEyb05NNFBxLWNmVTIxRVdpQ0kwZ3pBc2NGMXlkRXJsRUl0YmpkdnpmQ1A3M0R6ZDVZYldRdUVLRjZLdERpaUxDUXdLSGdpN3B5YXFtQWptb1NnVVRqejNKRk1fWUdibWxtZHc0djBGdGdOTVhtLUk3R0lPTmtZdE9WVmlsSW9HRXp4OVBMVERpT25LTTdZOEY3YnVnSUo3YzZnWVBUczdOMTUtb0ZMLUg1dDFhUEhKTHk0blp4aHdyaURuNmtNcw?oc=5",
-      "published": "2026-11-28T14:10",
-      "source": "rybnik.com.pl",
       "category": "Wiadomości",
       "priority": "NORMAL"
     },
@@ -105,16 +149,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "66996a6f067da14dfc2666fd49b6c64e93f241f7",
-      "title": "Felgi ronal 4x100",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQVI3bWNvRWR4Rjd4Q0lKakFYWmFBdmZnYzZGVW5ENEZSVm5ldVd1QjE3d3MzRlQ0dk5CVDBuQmdTQ24xZVgwUjVNbUhIU3Q2ZS1jYlBDZkw0M1dHZk1LZXQxVTc3TVhDcmxkUkgzNGRwMjJlYjdCXzY1R0R0Vk1tcmNB?oc=5",
-      "published": "2026-11-28T13:15",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "8528a2c5c1fb84dfd0dfe1b0a3924f779bb5b67e",
       "title": "Edukacyjna „jednostka do zadań specjalnych”. Rybnicki WOM ma 20 lat [ZDJĘCIA, WIDEO]",
       "summary": "Rybnicki WOM świętuje 20-lecie działalności. Przez dwie dekady ośrodek wspierał nauczycieli w kolejnych zmianach zachodzących w edukacji, a jego autorskie pomysły i materiały dydaktyczne zdobyły uznanie również poza granicami Polski.",
@@ -152,16 +186,6 @@
       "published": "2026-11-28T11:36",
       "source": "nowiny.pl",
       "category": "Region",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "719f70c848bb8d910c7ed3bf982c54def6e8bfa4",
-      "title": "„Ania” podbija Zalew Rybnicki. Podsumowanie pierwszego sezonu i ambitne plany na przyszłość",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTDZpUDM0b09jYWdNQUdZdVpOVEh0YkNJZ2N5THgtdF9PcEJsWmR6NVVtY2xLektyZmwtTmswYkRkUTgtTkY1QThJS2hNZG9ZYU1Zd0RaREU1cFllY2R1X3J0YzlScExvM0c5eTBtVGEtaUlwRnpCQ2U5WHBuOGxxcWFlcjdRSlloeks0S2stR2h6ZUxiRWp6LS1XVmhZWXkwRUQ2ZzVDS3NNTnhMSnNxcGpXMUdyd2dzMk5pdThTeXA4LVNyYV9kSnhHaDhjMm93VTB4ZzA5S1RqQ2VULW51Smpn?oc=5",
-      "published": "2026-11-28T11:06",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
       "priority": "NORMAL"
     },
     {
@@ -315,16 +339,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "7e21956d13cea74839a4a2a736a1780846b4dc75",
-      "title": "wiadomości, baza firm i ogłoszenia • Portal",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTVg4dXhxWWJZWUsweWY4ZG9QS3haVXVJSU5ZYllrUmFwZVppR29Zbm5vLUNmd0tON1dFVXB3TER0aHFKYS1vNHctVUNEVjFIdDNoVUFYeFJ6Qzc1QjRZQk55LWE1Njl1MmlKZmJJZlBNUEpKOUJWdGt3OHk4cmdPcXJNT0hEMnZLbTRKdWoyTUhnMEl6OGxTTA?oc=5",
-      "published": "2026-11-27T14:10",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "067673180af7d6352e61fd8ece5ad5a31c853142",
       "title": "Dlaczego stabilny internet symetryczny to fundament przy pracy w chmurze?",
       "summary": "",
@@ -395,16 +409,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "ea78291d5ec85bb3b1b572415359227f90f91536",
-      "title": "Złota Odznaka Honorowa dla Krystyny Gawlik. Seniorzy świętowali w Ligocie Książęcej",
-      "summary": "Dzień Seniora w Ligocie Książęcej był okazją do wyróżnienia Krystyny Gawlik, przewodniczącej koła emerytów w Łubowicach. Za działalność na rzecz związku otrzymała Złotą Odznakę Honorową.",
-      "link": "https://www.nowiny.pl/wiadomosci/252471-zlota-odznaka-honorowa-dla-krystyny-gawlik-seniorzy-swietowali-w-ligocie-ksiazecej.html",
-      "published": "2026-11-27T12:50",
-      "source": "nowiny.pl",
-      "category": "Region",
-      "priority": "NORMAL"
-    },
-    {
       "id": "e75fa646cf668d88fd9dd443d1ad54b1fc7041e3",
       "title": "Opłaty drogowe w Europie – co warto wiedzieć przed podróżą?",
       "summary": "W transporcie międzynarodowym opłaty drogowe to obok paliwa jedna z najważniejszych pozycji w budżecie floty. Potrafią wygenerować one niemałą liczbę dokumentów. Systemy poboru opłat działają w każdym kraju według odmiennych reguł. Powinien być na to przygotowany zarówno kierowca, jak i zarządca…",
@@ -412,26 +416,6 @@
       "published": "2026-11-27T12:38",
       "source": "Radio 90",
       "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "621b8bdbbfd4ee36b75dd71a6ecefab166be16d8",
-      "title": "Odśnieżanie z niespodziewanym finałem. Ciągnik zapadł się na rynku w Żorach",
-      "summary": "Niecodzienny widok na żorskim rynku w piątkowy poranek. Ciągnik wyposażony w pług do odśnieżania zapadł się w rejonie fontanny. O przyczyny zdarzenia i ewentualne uszkodzenia pytamy w urzędzie miasta.",
-      "link": "https://ezory.pl/wiadomosci/252469-odsniezanie-z-niespodziewanym-finalem-ciagnik-zapadl-sie-na-rynku-w-zorach.html",
-      "published": "2026-11-27T12:35",
-      "source": "nowiny.pl",
-      "category": "Region",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "ddc3797f23e5a5c4fe619b47df2122ce3d0a54a1",
-      "title": "„Więźniowie własnych mieszkań”. Jak wykluczenie transportowe ogranicza życie niewidomych",
-      "summary": "Siedzą w mieszkaniach, nie mają jak wyjechać ze swojej miejscowości. Świat o nich zapomniał? Wykluczenie transportowe i brak dostępności infrastruktury w małych i średnich miejscowościach szczególnie dotykają osób z niepełnosprawnością wzrokową. Dlaczego w „małomiasteczkowej” Polsce to nadal temat…",
-      "link": "https://jastrzebieonline.pl/wiadomosci/252468-wiezniowie-wlasnych-mieszkan-jak-wykluczenie-transportowe-ogranicza-zycie-niewidomych.html",
-      "published": "2026-11-27T12:02",
-      "source": "nowiny.pl",
-      "category": "Region",
       "priority": "NORMAL"
     },
     {
@@ -525,6 +509,16 @@
       "priority": "NORMAL"
     },
     {
+      "id": "1a34a4429364286629334d6c12c0fd61f0ccc752",
+      "title": "Od ufoludków po ukochane czworonogi. Za nami IX gala konkursu plastycznego „Mój Pupil” (foto)",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSEYxTjFaQV92QVJSdlFlTzBlQUZiMHV6ZHpaNnp1WTFZbFFZRVlIZE5yb1ZOeS1Dc2dfY0I5amJKNzZSNEI0LU1xVW1LSGp2d2UzWXBVek5lMzk5c2dzRUVxNm9XVXpsb2d6LUNZMnNCVzlaSHJueUJ4VUtuVlA3c3gyazN2bms2c2lfUlA0cWVZdHQ3dlNLbWFLeGFoaTQycUtBX0sydWJYLVRlc1pVMGZtNXJqcTNFRVBOTzFjQmFuN3h5b1BtNkx0Rm04LXJiZWNxamx4TTdTeUltbzM4?oc=5",
+      "published": "2026-11-27T08:00",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
       "id": "43325cf3bc1a1c6cf70be2b0672e8f5f8474f1d6",
       "title": "Kalendarz ścienny na 2027 rok – jak wybrać format, układ i rodzaj papieru?",
       "summary": "",
@@ -592,6 +586,16 @@
       "published": "2026-11-27T00:00",
       "source": "rybnik.eu",
       "category": "Edukacja",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "6dfc91046b04b8ba08d821c6cd953857582b571b",
+      "title": "Zmiana w prezydium Rady Miasta Rybnika. Marek Florczyk nowym wiceprzewodniczącym",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNc1gyMUE3YnB5clFZek5wV2lIdDBnaXh1RnduaUF5NVprYjk3OGo3cFUtOF9md1JBZlh3aVNsOEVKaVYxZ2RoUll6cmk1Q2o0MF9iRlIxNk0wNWp0MnpxbTQtVl9EUjN2SV9qckxlT2lmZFhpQkJwN3NjZzZWRlJGNm1fTWUwZ2llMHFtc0NhSEw3UFY1bWhhY1RCMktTZDR0WFlVd1lfa0ZfeVU3d0wtX21FN3Y0eEw3T19CX3ZUbTlybjhDaHY0N1dHTEpaWWpHUkpj?oc=5",
+      "published": "2026-11-26T18:00",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
       "priority": "NORMAL"
     },
     {
@@ -675,16 +679,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "1b413958270d78dae723c0dc5a476e03600ad554",
-      "title": "Związkowcy w PGG powołują sztaby protestacyjno-strajkowe. „Główny powód to kwestia zarobków”",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPX1FMdkpVS0diZFJydVdFdm1fMS1kaDA5ZEpBc2NlZ1NIU3pEUHQ2QmVnbF9qR2ROa2p4aVYyUFJWM0lqV1dFNDV0MnlzM21kRm1zQ3NkLTE0N0xFSi1lUUhjZUlKejlDWVFqbEhOS0Z4SEVzSGZjMHpPbmt0bE1CZl9zR3hWWjVwaDhYLUJQdUpxdFlkSDRMdjRnX0c5c0w5bVByRTVhTjRPRGhOT3YzOVZIZHE1T1RBZ2FhUTFiWGp0cmZLeWNaYllOa2xtUlNKSXJMcTEtUGdyX3o2OFppdQ?oc=5",
-      "published": "2026-11-26T13:30",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "1ff8bb6deee719317c2bf33f3b2e155a3632caa3",
       "title": "Urban Lab w Rybniku: dziś pierwsze szkolenie z ochrony ludności i obrony cywilnej. Czego będzie można się dowiedzieć?",
       "summary": "Jak przygotować dom na sytuację kryzysową, co spakować do plecaka ewakuacyjnego i jak rozpoznać sygnały alarmowe? Tego będą mogli dowiedzieć się mieszkańcy Rybnika podczas bezpłatnych szkoleń z ochrony ludności i obrony cywilnej. Dziś pierwsze spotkanie.",
@@ -732,26 +726,6 @@
       "published": "2026-11-26T10:00",
       "source": "nowiny.pl",
       "category": "Region",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "6941388e094564b048e5d71fb99085745b1bfd32",
-      "title": "Grudzień pełen świątecznych atrakcji w Galerii Wiślanka",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcXU0aXRDWGl5V2pXN0EwRWI0TDRrWUpFZXp5SWl3VEZrY0RsTkE0SVNiQUJMbzA1QWFnS2h5d0d2WjdmZXpRVm4wOG1tcXBKMGZXVEJhY1BkRXdobF9YMzA3MDh0OWVWcG0xZndMNFpoQ3Rid2RmOFhya3dZZEQ1U2twMDV0eWIxM0dXazdIdTVUemxaUXh3REVPWEtDXzFzZDZoYkhPamhxV19uNG5VNHZaQQ?oc=5",
-      "published": "2026-11-26T10:00",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "a291e99081db9a648e4f449562d1a033452a7c08",
-      "title": "Straszki Śląskie znowu na \"Ignacym\". Andrzejkowa zabawa i niesamowity klimat (foto)",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcmxHNnhPV2pORks2NXRIU25RbTZCOWdVNVdzX3hCNHJSMHdFQmF6OVFqWmswUW05N0tWS3J0bUZxbHljdUlTS1BKNlhRWmlPVkoxMWRyWWx2d01FczZQQk11MGc2RGpMUThrQ1RqalM4anVmRTJDemQ1cTZzbGJIMVN3cDFKU1p0NzhDa0RWZHNLYUhyXy1adk9LWFAwdEx4c1Rpc2lRbm14QVhhd0JyQy12a0FJdUhNWnIyTUxycUt2S0dmYUd4bVhrVGVaVzBabGc?oc=5",
-      "published": "2026-11-26T08:00",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
       "priority": "NORMAL"
     },
     {
@@ -935,6 +909,16 @@
       "priority": "NORMAL"
     },
     {
+      "id": "52502ef56309a5d50eb2c873490418d096b73786",
+      "title": "Z Raciborza na rynek niemiecki. Solce przygotowuje zakłady produkcyjne do eksportu",
+      "summary": "W listopadzie na łamach Nowin Dawid Stachniak opisał, dlaczego zakłady z naszego regionu rzadko dostają zapytania z Niemiec. Tym razem o tym, kim jest autor tamtego tekstu i czym zajmuje się jego firma. Solce działa w Raciborzu od listopada 2025 roku i przygotowuje zakłady produkcyjne do sprzedaży…",
+      "link": "https://www.nowiny.pl/wiadomosci/252388-z-raciborza-na-rynek-niemiecki-solce-przygotowuje-zaklady-produkcyjne-do-eksportu.html",
+      "published": "2026-11-23T11:30",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
       "id": "32b0827bb72b6175beca5d2e3686449558deddee",
       "title": "Bezpieczeństwo „Jarmarku u Antoniczka”",
       "summary": "W związku z przewidywaną dużą frekwencją podczas wydarzenia przy Bazylice św. Antoniego oraz na rybnickim rynku, odbyło się spotkanie organizacyjne służb miejskich i porządkowych, na którym ustalono zasady bezpieczeństwa oraz tymczasową organizację ruchu.",
@@ -963,6 +947,16 @@
       "source": "rybnik.com.pl",
       "category": "Wiadomości",
       "priority": "ALERT"
+    },
+    {
+      "id": "b5b43bc96820703a6d2eecff73de5c7c88840083",
+      "title": "Składkę można opłacić z domu. A kto zastąpi rolnika, gdy ten zachoruje?",
+      "summary": "Rozmowa AgroNowin z Tomaszem Ślusarczykiem, prezesem Kasy Rolniczego Ubezpieczenia Społecznego, o sprawach, które można załatwić bez wyjazdu do Raciborza, o tym, czego urząd powinien uczyć się od rolników, i o pomocy, której wciąż brakuje w gospodarstwach rodzinnych.",
+      "link": "https://www.nowiny.pl/wiadomosci/252342-skladke-mozna-oplacic-z-domu-a-kto-zastapi-rolnika-gdy-ten-zachoruje.html",
+      "published": "2026-11-20T11:05",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
     },
     {
       "id": "62318c0b2abfd69c8d35f24e798bcc35b56f2420",
@@ -1160,16 +1154,6 @@
       "summary": "Wydział Geodezji i Kartografii uprzejmie informuje, że w dniach 5–6 listopada br. (czwartek – piątek) nastąpią ograniczenia w bezpośredniej obsłudze klientów wydziału.",
       "link": "https://www.rybnik.eu/dla-mieszkancow/aktualnosci/aktualnosc/przerwa-w-obsludze-klientow-wydzialu-geodezji-i-kartografii-w-dniach-5-6-listopada",
       "published": "2026-11-05T00:00",
-      "source": "rybnik.eu",
-      "category": "Komunikaty",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "e6f6f79cde7ca137971d36b489b7de4035014726",
-      "title": "Jarmark u Antoniczka 2026",
-      "summary": "Legendarny Jarmark u Antoniczka powraca do Rybnika, by od 4 grudnia do 6 stycznia całkowicie odmienić oblicze miasta. Przez ponad miesiąc mieszkańcy i goście będą mogli cieszyć się zimowym miasteczkiem. Na rozpoczęcie - trzy dni pokazów mappingu na wieżach bazyliki.",
-      "link": "https://www.rybnik.eu/dla-mieszkancow/aktualnosci/aktualnosc/jarmark-u-antoniczka-2026",
-      "published": "2026-11-04T00:00",
       "source": "rybnik.eu",
       "category": "Komunikaty",
       "priority": "NORMAL"
