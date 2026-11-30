@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:29:58",
+  "generated_at": "2026-11-30T08:12:20",
   "count": 120,
   "failures": [
     {
@@ -8,6 +8,86 @@
     }
   ],
   "items": [
+    {
+      "id": "868f8b612ba83c22d014d973d8d3c4ff772263a3",
+      "title": "Lekcja motywacji z olimpijczykiem. Janusz Wojnarowicz z wizytą w radlińskiej szkole [ZDJĘCIA]",
+      "summary": "Co pomaga osiągać wyznaczone cele i jak radzić sobie z niepowodzeniami? O tym rozmawiali uczniowie Szkoły Podstawowej nr 1 im. Adama Mickiewicza w Radlinie z Januszem Wojnarowiczem – polskim judoką, olimpijczykiem i sześciokrotnym medalistą mistrzostw Europy.",
+      "link": "https://www.nowiny.pl/wiadomosci/252513-lekcja-motywacji-z-olimpijczykiem-janusz-wojnarowicz-z-wizyta-w-radlinskiej-szkole-zdjecia.html",
+      "published": "2026-11-30T08:06",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "9b3ae9a7714b62bea0e8d39be8cad9ddc11e9f04",
+      "title": "BRUK przyspiesza rozwój. Ponad 60 mln zł inwestycji i nowa hala w Czyżowicach",
+      "summary": "Nowoczesna technologia, większe możliwości produkcyjne i nowe miejsca pracy. BRUK, producent kostki brukowej i wyrobów betonowych z Czyżowic, uruchomił w 2026 roku nową halę produkcyjno-magazynową o powierzchni 3500 m². Inwestycja o wartości przekraczającej 60 mln zł znacząco wzmacnia potencjał…",
+      "link": "https://www.nowiny.pl/wiadomosci/252470-bruk-przyspiesza-rozwoj-ponad-60-mln-zl-inwestycji-i-nowa-hala-w-czyzowicach.html",
+      "published": "2026-11-30T07:30",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "249bd9a6d9183326eede112f0237a58b6d247adc",
+      "title": "Ćwiczenia służb na stacji Rybnik Towarowy. Możliwe utrudnienia",
+      "summary": "Ćwiczenia służb na stacji Rybnik Towarowy. Dziś (30.11) działania, które mają sprawdzić procedury alarmowania, przygotował je Zakład Linii Kolejowych w Tarnowskich Górach.",
+      "link": "https://www.radio90.pl/cwiczenia-sluzb-na-stacji-rybnik-towarowy-mozliwe-utrudnienia.html",
+      "published": "2026-11-30T07:12",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "ALERT"
+    },
+    {
+      "id": "03ab285c837d4ff5728d1a3753f308e7420ab2fe",
+      "title": "Nie masz planów na Sylwestra? Wpadnij do teatru na \"Pojebajke\"",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeDFxWDVxWWh6M0cwXzRUMTExdjlNOElnS0pDV1lQTkJDOFdlRUZCeWdfaExVX2RTT0x2ckQ5ekFud3JUdjl5YWJiZVlkbVg3Vlg0a3pGd3hicjJ1T2tIRWtZcU5oSnhjbXJPUmdZcml5QVdmMlRSNE5EN0FLX2Z4NTYxRm1YYmRFamo2b0NBdW1KZnRPaW95ejFIanowUlN2QldDWVZNOERlSHJCdFJVSHhKdUJNVzJU?oc=5",
+      "published": "2026-11-30T07:00",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "a33c7ec6f1f759c1521b64d274e20c0a378a0376",
+      "title": "Trzy nieopłacone raty i kłopoty z prawem. Policja ostrzega dłużników alimentacyjnych",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOTJDalNJVk9zWnc4bVMwbW5KVXBOX2FDSWl6VmtwUW1DQ3NrcEhfY214ZEgxUXVCREU5NlByRFdaMGViRnZ5VGs4aWU4aG9uTmhXSFg0QVVGdnpseU1sX0VWRHp0bloxRjRwa3hLNXl5Q1h4T3FUSGtvZXlKaVZOTFdqX3NtUDJVVUxCRU9MNEZ0SGV5ZXlqZWJscUY3SzA1MFlYLXNrYVZfMlR5N1BMemJLaXZjM2pqN255QVJMNHFTR0ZmRVdHbFo0bkxYdlJqcnczYUxOLXk?oc=5",
+      "published": "2026-11-30T07:00",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "5e6f2d558c5bf93d8442fdee44bbdcdadaeabc0d",
+      "title": "Plan Urządzenia Lasu w rejonie Rybnika. Ostatni moment na wyrażenie swojej opinii",
+      "summary": "To już ostatnie dni, by zabrać głos w sprawie funkcjonowania lasów Nadleśnictwa Rybnik.",
+      "link": "https://www.radio90.pl/plan-urzadzenia-lasu-w-rejonie-rybnika-ostatni-moment-na-wyrazenie-swojej-opinii.html",
+      "published": "2026-11-30T06:50",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "caef617223b86efac8146431318cdc62a7dd85cd",
+      "title": "Łańce rozświetliły świąteczną choinkę",
+      "summary": "W zimowej aurze, przy blasku świątecznych lampek, ognisku i dźwiękach kolęd, mieszkańcy Łańc po raz drugi wspólnie rozświetlili choinkę w swoim sołectwie. To wyjątkowe wydarzenie, które powoli staje się piękną lokalną tradycją, zgromadziło licznie mieszkańców i pokazało, jak wiele można osiągnąć…",
+      "link": "https://www.nowiny.pl/wiadomosci/252509-lance-rozswietlily-swiateczna-choinke.html",
+      "published": "2026-11-29T22:25",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "c2163db2660ad2b211eea86fe40142be6e7e4f3c",
+      "title": "Od szkolnej pracowni do europejskich mistrzostw? Martyna Kocyła Z „Korfantego” walczy o wyjazd do Düsseldorfu",
+      "summary": "Martyna Kocyła, uczennica klasy technikum o kierunku grafika i poligrafia cyfrowa w Zespole Szkół Nr 2 im. Wojciecha Korfantego w Jastrzębiu-Zdroju, znalazła się w gronie młodych grafików, którzy mogą reprezentować Polskę podczas EuroSkills Düsseldorf 2027. To efekt jej bardzo dobrych występów w…",
+      "link": "https://jastrzebieonline.pl/wiadomosci/252508-od-szkolnej-pracowni-do-europejskich-mistrzostw-martyna-kocyla-z-korfantego-walczy-o-wyjazd-do-dusseldorfu.html",
+      "published": "2026-11-29T21:01",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
     {
       "id": "fb27ff12628705de2317ea64c3adb95e82fbdd06",
       "title": "Cztery medale dżudoków z Rybnika w mistrzostwach Polski U20 w Warszawie",
@@ -74,16 +154,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOencybk5RcFlNNjFhdEtmZE90SDJBNVFmY0o0Ym5PM2hvT2tKd1dpVlZaVkpPOWV5dDRrSlBGWmFJalpnQXBPVzhpdnJiUVhsQlJCMjVPNTVwVzU0bU1oeHVxTXFfdl9qZDhrcU9RMk9oSW1YMGtnRWJieUdjSmlIY3pZNU5UWGFCRFczZUZmWDk?oc=5",
       "published": "2026-11-29T17:46",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "9945229af4304653b9ceacc76fe177c662813c7c",
-      "title": "TS Volley Rybnik: pięciosetowy dreszczowiec w Krośnie",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQU01dFdwRUVwVjdXQ1BjekZCZDNvcUY4b3o0ekFfWllPTEk1WTlwX1R3QUJBVXJITWhYTk5yQTdwUzhSS1BLMWRvNVFZem44N0hwcHgtZlllNkhnYnpDaDVnSmZsYXBwWG1LWU5ZcllHLVVwSjFaYWFDS1pGUFFpczhKRkNCNDllVFpVNTJnNnJQRHhaQTJWSWpOMW8yMWFEU0VQcWlMMEhLbzZKb2Jv?oc=5",
-      "published": "2026-11-29T17:34",
       "source": "rybnik.com.pl",
       "category": "Wiadomości",
       "priority": "NORMAL"
@@ -249,41 +319,21 @@
       "priority": "NORMAL"
     },
     {
-      "id": "f5142534e3da90d3d79bcf3f3a9e00fedec3941c",
-      "title": "Policjant z Krzyżanowic na podium ogólnopolskiego konkursu",
-      "summary": "Młodszy aspirant Tomasz Lamla z Komisariatu Policji w Krzyżanowicach wspólnie z funkcjonariuszem z Siemianowic Śląskich zdobył trzecie miejsce w VI Ogólnopolskim Konkursie dla Policjantów Oskarżycieli Publicznych. W finale rywalizowało 34 policjantów z całej Polski.",
-      "link": "https://www.nowiny.pl/wiadomosci/252466-policjant-z-krzyzanowic-na-podium-ogolnopolskiego-konkursu.html",
-      "published": "2026-11-29T07:25",
-      "source": "nowiny.pl",
-      "category": "Region",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "0d194e42f32975c70b9db309baa0d933187d6b45",
-      "title": "Już jutro ćwiczenia służb w Rybniku. Mieszkańcy proszeni o zachowanie spokoju",
-      "summary": "W poniedziałek 30 listopada na stacji Rybnik Towarowy w Chwałowicach odbędą się ćwiczenia służb. Mieszkańcy mogą spodziewać się wzmożonego ruchu pojazdów ratowniczych oraz czasowych utrudnień drogowych.",
-      "link": "https://www.nowiny.pl/wiadomosci/252463-juz-jutro-cwiczenia-sluzb-w-rybniku-mieszkancy-proszeni-o-zachowanie-spokoju.html",
-      "published": "2026-11-29T06:31",
-      "source": "nowiny.pl",
-      "category": "Region",
-      "priority": "ALERT"
-    },
-    {
-      "id": "986cc54169aba8b5215906c4535676054a994820",
-      "title": "Ulica Gajowa w Żorach zostanie zamknięta w dwóch miejscach. Zmiany od 30 listopada",
-      "summary": "Od poniedziałku, 30 listopada, kierowców i mieszkańców ulicy Gajowej w Żorach czekają utrudnienia. W związku z pracami drogowymi ulica zostanie zamknięta w dwóch miejscach, zmieni się również dojazd do posesji.",
-      "link": "https://ezory.pl/wiadomosci/252420-ulica-gajowa-w-zorach-zostanie-zamknieta-w-dwoch-miejscach-zmiany-od-30-listopada.html",
-      "published": "2026-11-29T05:11",
-      "source": "nowiny.pl",
-      "category": "Region",
-      "priority": "ALERT"
-    },
-    {
       "id": "fed9da03e048270a1072957590b23551efd6950a",
       "title": "„Osiągnęłam to, czego chciałam. Życie spełnione”. Ostatnie pożegnanie wybitnej pianistki śp. Lidii Grychtołówny (foto, wideo)",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPTC16YTdMSy1IMWZYZTV4YUhIYndaZGRxc1U3Vi1fVVVsTUVuRDlLUnplYWo4NEdoM1FabHNSVEVaa0NKLVpRdTVVa29XYlUxTlVGMDM3VENVRHVSR3lDTjVLU2VMdWc0dTVHb204VXV5YlM1M2d1RXlGWi1qbTFDN2lCbGVISkZQUjFVaG1aWmJDbHBnNld6MGZwMlk5c0k5YzdMUk9xZ0pHdGJmOGtmczM5MGpwTmVIWUpCZHhWU01lNlFqTUFFNzhPSGVYT2NkWjdkaU9hTlVOeFVqSzNQZndkWnctNFFhU1VsbmNQajhoWmVEOGszSHZFV3RiX2ZZWUdXRWZxaw?oc=5",
       "published": "2026-11-29T01:18",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "9945229af4304653b9ceacc76fe177c662813c7c",
+      "title": "TS Volley Rybnik: pięciosetowy dreszczowiec w Krośnie",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQU01dFdwRUVwVjdXQ1BjekZCZDNvcUY4b3o0ekFfWllPTEk1WTlwX1R3QUJBVXJITWhYTk5yQTdwUzhSS1BLMWRvNVFZem44N0hwcHgtZlllNkhnYnpDaDVnSmZsYXBwWG1LWU5ZcllHLVVwSjFaYWFDS1pGUFFpczhKRkNCNDllVFpVNTJnNnJQRHhaQTJWSWpOMW8yMWFEU0VQcWlMMEhLbzZKb2Jv?oc=5",
+      "published": "2026-11-28T22:00",
       "source": "rybnik.com.pl",
       "category": "Wiadomości",
       "priority": "NORMAL"
@@ -296,26 +346,6 @@
       "published": "2026-11-28T20:17",
       "source": "rybnik.com.pl",
       "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "afa68bb1fc8d9b4edb0a81825273b4cb62f4bc88",
-      "title": "Osiem drużyn stanęło do walki! Pierwsza edycja GRIGO CUP dostarczyła mnóstwo emocji [ZDJĘCIA]",
-      "summary": "W sobotę, 28 listopada, w hali sportowej w Rudniku odbyła się pierwsza edycja turnieju piłkarskiego GRIGO CUP 2026, organizowanego przez LKS Grzegorzowice. Wydarzenie skierowane było do młodych zawodników z rocznika 2017 i młodszych. Był to dzień pełen sportowych emocji, pięknych bramek, uśmiechów…",
-      "link": "https://www.nowiny.pl/wiadomosci/252498-osiem-druzyn-stanelo-do-walki-pierwsza-edycja-grigo-cup-dostarczyla-mnostwo-emocji-zdjecia.html",
-      "published": "2026-11-28T20:05",
-      "source": "nowiny.pl",
-      "category": "Region",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "37e5778654ce50e1c8c434cfdc70e76aeee14fdf",
-      "title": "169 lat od śmierci poety. W Łubowicach uczcili pamięć jego rodziny [ZDJĘCIA]",
-      "summary": "Pamięć o rodzinie Eichendorffów wciąż jest żywa. 28 listopada 2026 roku na starym cmentarzu w Łubowicach zapłonęły znicze na grobach bliskich Josepha von Eichendorffa. Uczestnicy uroczystości zgromadzili się, by wspólnie pomodlić się i oddać hołd rodzinie, której historia na trwałe wpisała się w…",
-      "link": "https://www.nowiny.pl/wiadomosci/252497-169-lat-od-smierci-poety-w-lubowicach-uczcili-pamiec-jego-rodziny-zdjecia.html",
-      "published": "2026-11-28T19:02",
-      "source": "nowiny.pl",
-      "category": "Region",
       "priority": "NORMAL"
     },
     {
@@ -379,16 +409,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "66996a6f067da14dfc2666fd49b6c64e93f241f7",
-      "title": "Felgi ronal 4x100",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQVI3bWNvRWR4Rjd4Q0lKakFYWmFBdmZnYzZGVW5ENEZSVm5ldVd1QjE3d3MzRlQ0dk5CVDBuQmdTQ24xZVgwUjVNbUhIU3Q2ZS1jYlBDZkw0M1dHZk1LZXQxVTc3TVhDcmxkUkgzNGRwMjJlYjdCXzY1R0R0Vk1tcmNB?oc=5",
-      "published": "2026-11-28T13:15",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "2d66afa75b01510f83f0b87645fd928c5b130030",
       "title": "Odwiedź jej najciekawsze miejsca i zostań jej przyjacielem. Ruszyła akcja turystyczna „Przyjaciel Czerwionki-Leszczyn”",
       "summary": "Podobny projekt realizowany był już w przeszłości - kilkanaście lat temu. Mając w pamięci, jak ciepło został on przyjęty, a także fakt, że do dziś wspomina się go z sentymentem, zdecydowano się do niego wrócić. W Czerwionce-Leszczynach postanowiono zorganizować akcję turystyczną \"Przyjaciel…",
@@ -429,21 +449,21 @@
       "priority": "NORMAL"
     },
     {
-      "id": "7122f5660453ade01c640e0af8f6ffe9f6815dca",
-      "title": "Jaimon Lidsey w liczbach. Jedno zwraca uwagę – NEWS",
+      "id": "bf8992a8e7de9fdb0cf28ae2c87eef4d65180dde",
+      "title": "Niewidzialne zagrożenie pożarem w sezonie grzewczym. Jak skutecznie chronić domowników przed czadem?",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nOHNpdWVaZEZwRXFqVGRMV3pYMDdLRWxCVDVaeTRxUld4NlhTSlNPbVBBVk1nNUU3Tzg2alZhTEtyUzZzb2IySmtxZHVZbDEtcjd1VWFHNndUa1dPV2tYUFZrbzRMTkllTFJtUGZTT0ozWkpXdU9wdk5IRDQ0Mnc?oc=5",
-      "published": "2026-11-27T19:58",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOSUdFbG4xWVRJQ1pwLVc5U2ViTVVGVUNlQUo0SEt6OXRzN1dtcTctY0xTR253YTFxV1lZOU1NaktrNkt1dmVTam01bGllNllGWkozMjlJTDJLQnhQVDl2OWNPUE80ZkJhU2I0RUFlbkFUdHNvNk9DMklFREctOWJYX3VnXzNiMV9iQmRhZWF0XzlyeUhVT29ndl9WRHZMb3hlcUhUV0Q5OGllZWN0bjJ1N2NOYzVOdVozbmU3M2Z1dERYY1JqUXhISm1YcFRyTEZaaUNiZWpLQl95YTBBcTByOFd5ak5aVDRBV1hYZg?oc=5",
+      "published": "2026-11-28T07:00",
       "source": "rybnik.com.pl",
       "category": "Wiadomości",
       "priority": "NORMAL"
     },
     {
-      "id": "12e3d5bd2da4e49eb4608773b8228caf70894254",
-      "title": "IPH ROP przygotowuje biznes na trudne czasy. Ważna konferencja o bezpieczeństwie firm w Rybniku (patronat)",
+      "id": "7122f5660453ade01c640e0af8f6ffe9f6815dca",
+      "title": "Jaimon Lidsey w liczbach. Jedno zwraca uwagę – NEWS",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOOUwyREN1dHdFVUk4ZTgxbnN5Q0x2SENiMm5KdklvbEZMc2Y0Y2ljSXdMc2xrS0VpSnRSbHhHekJpaDFMblpNWmxFelNhVmhYMzg1TktWYTJzbkFnNFhQNE1nWkF0dDhtdHlna0VnVlVQVDBMaXMtNE9YYmdmSWFiTWpQWTFoNWdDenNibHY4ekNOaWFVaEVmRmg1a3I1cWtMaUdtNHFiVldnVWtKMVBmSFk2RGgzdjI5bE8wNE9KRS13bGczSmhKVjVURUd0dnU3U012NHRPSkR0bl8wZnh6VHY5SzY3UDhfcTVYWGxhMEUzZTQ?oc=5",
-      "published": "2026-11-27T17:00",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nOHNpdWVaZEZwRXFqVGRMV3pYMDdLRWxCVDVaeTRxUld4NlhTSlNPbVBBVk1nNUU3Tzg2alZhTEtyUzZzb2IySmtxZHVZbDEtcjd1VWFHNndUa1dPV2tYUFZrbzRMTkllTFJtUGZTT0ozWkpXdU9wdk5IRDQ0Mnc?oc=5",
+      "published": "2026-11-27T19:58",
       "source": "rybnik.com.pl",
       "category": "Wiadomości",
       "priority": "NORMAL"
@@ -455,16 +475,6 @@
       "link": "https://www.radio90.pl/dzieje-sie-w-rybniku-miasto-pozegna-mistrzynie-fortepianu.html",
       "published": "2026-11-27T15:40",
       "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "292ffe4ff890508f824975e809999e222b3f86fc",
-      "title": "Od spadku po „kolekcjonerów”. Dlaczego procedura usuwania wraków trwa tak długo? (foto)",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUU1CYTFmQU9tRTdhWVJSUm9waUN6Tkd2VUlWakN2REJ1SHFnTXlOUmdaSWliaE5KaGZ4dWFOVjV0d2E3RkgtS1l3d29QTTg1Q190SFdldVJEaUdESW9UNV9vYkk0Wkd5WnZ3NzlSSHVaekh6b29pU1ZhSm5haEp6blQ2OVVIdzFVbS1DZ2ZHSWpQZTBic3U3T2lYMFBselhnaElfWEhtN0FTTXdLdWNDTndiZWpjNWRQdDFKbTk1SlNuS2Q2VWxvd2J5UE9YN1BQSWFDZTlB?oc=5",
-      "published": "2026-11-27T15:30",
-      "source": "rybnik.com.pl",
       "category": "Wiadomości",
       "priority": "NORMAL"
     },
@@ -649,26 +659,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "6dfc91046b04b8ba08d821c6cd953857582b571b",
-      "title": "Zmiana w prezydium Rady Miasta Rybnika. Marek Florczyk nowym wiceprzewodniczącym",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNc1gyMUE3YnB5clFZek5wV2lIdDBnaXh1RnduaUF5NVprYjk3OGo3cFUtOF9md1JBZlh3aVNsOEVKaVYxZ2RoUll6cmk1Q2o0MF9iRlIxNk0wNWp0MnpxbTQtVl9EUjN2SV9qckxlT2lmZFhpQkJwN3NjZzZWRlJGNm1fTWUwZ2llMHFtc0NhSEw3UFY1bWhhY1RCMktTZDR0WFlVd1lfa0ZfeVU3d0wtX21FN3Y0eEw3T19CX3ZUbTlybjhDaHY0N1dHTEpaWWpHUkpj?oc=5",
-      "published": "2026-11-26T18:00",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "6dd419465ef57b6de1d59713f8c8585be17ae36a",
-      "title": "Głośne mikołajki w centrum Rybnika! Motomikołaje znów ruszają z akcją charytatywną! (patronat)",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVGNidmNQTkplNDVfbnd4MHRQaTZDeVRXZjdkVDBxd0hTRHNwZ1RWN211RGUtQkFwWlhqRkRkQlE1NnlVVmNocC1QZ2NRXzJsYnV1TGRfOWNIdEszaHZHMGx3SEpuNzBYLWVhYVFBaUwwa2U1NVJGUzlvZGV2TkhSaXR5bUlrVURuWWNtZllhZ2tnSmtFdTdOWHBrZm00d0NZQlBWWUhIVDJaNHVIWXpYTlBPVWpycnVSUmJiVmVfZ1NRak9KNVg0eEU1YklpdFk5VDBUaE5RckJvY2IzOWRJbFh3?oc=5",
-      "published": "2026-11-26T16:30",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "0b9db3f0b7599bfc669ef7f933c3ed5bbc382ed9",
       "title": "KS Jastrzębie-Borynia wygrywa, Volley Rybnik przegrywa. Tak grały siatkarskie drużyny z regionu w II lidze",
       "summary": "Ze zmiennym szczęściem grali siatkarze z Rybnik i Jastrzębia. Wczoraj (25.11) drugoligowcy walczyli w 10. kolejce spotkań tego sezonu. Rybniczanie przegrali, a Jastrzębianie mogli cieszyć się z wygranej.",
@@ -685,16 +675,6 @@
       "link": "https://www.radio90.pl/w-sobote-pogrzeb-lidii-grychtolowny-w-samo-poludnie-msza-w-bazylice-sw-antoniego-w-rybniku.html",
       "published": "2026-11-26T15:10",
       "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "aaba47af4998a14225521d3c27b8de03b6a0a35b",
-      "title": "Koniec pewnej epoki w Rybniku. Burger Heaven zamyka drzwi po 10 latach!",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPako3RUJrbmJzNDUwaFpXRXhVX3lkTlJyNGdxS1gwWDVDRUdzXzJrcVdFVVEwZGJpY1ROSXlSMFp4V1J2ZEhMdGtjUFlCRHBpZXhabGlGZV9GbFVacE42TTVYeTdEcXU2NUtrSmZWeTMyOVh6V2tsZ05tWHJMOGVtX3pNRUVFQzg4RmpzeFR6bTJwV2U5MGo0MW5VVDF1bFJKdkFlMFZJM196Qi1WZktvb1Zibm5WQnhoOE40MHFaSnVLRjdQUmc?oc=5",
-      "published": "2026-11-26T15:00",
-      "source": "rybnik.com.pl",
       "category": "Wiadomości",
       "priority": "NORMAL"
     },
@@ -725,6 +705,16 @@
       "link": "https://www.radio90.pl/swieta-bozego-narodzenia-juz-za-niecaly-miesiac-czy-mieszkancy-regionu-czuja-juz-ich-klimat-sonda.html",
       "published": "2026-11-26T13:55",
       "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "1b413958270d78dae723c0dc5a476e03600ad554",
+      "title": "Związkowcy w PGG powołują sztaby protestacyjno-strajkowe. „Główny powód to kwestia zarobków”",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPX1FMdkpVS0diZFJydVdFdm1fMS1kaDA5ZEpBc2NlZ1NIU3pEUHQ2QmVnbF9qR2ROa2p4aVYyUFJWM0lqV1dFNDV0MnlzM21kRm1zQ3NkLTE0N0xFSi1lUUhjZUlKejlDWVFqbEhOS0Z4SEVzSGZjMHpPbmt0bE1CZl9zR3hWWjVwaDhYLUJQdUpxdFlkSDRMdjRnX0c5c0w5bVByRTVhTjRPRGhOT3YzOVZIZHE1T1RBZ2FhUTFiWGp0cmZLeWNaYllOa2xtUlNKSXJMcTEtUGdyX3o2OFppdQ?oc=5",
+      "published": "2026-11-26T13:30",
+      "source": "rybnik.com.pl",
       "category": "Wiadomości",
       "priority": "NORMAL"
     },
@@ -766,16 +756,6 @@
       "published": "2026-11-26T10:57",
       "source": "rybnik.com.pl",
       "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "4594ea5822ad68c96d5cb1a8f4b336190701a55d",
-      "title": "Zamiast nocy w autokarze – wygodny hotel. To biuro podróży ma zupełnie inny pomysł na wycieczki po Europie",
-      "summary": "Biuro Podróży ARION od ponad trzech dekad układa trasy wycieczek według jednej zasady: noc spędza się w hotelu, nie w autokarze. Brzmi jak drobiazg organizacyjny, a w praktyce zmienia wszystko, komfort, samopoczucie - łącznie z tym, ile się z podróży zapamięta.",
-      "link": "https://www.nowiny.pl/wiadomosci/252352-zamiast-nocy-w-autokarze-wygodny-hotel-to-biuro-podrozy-ma-zupelnie-inny-pomysl-na-wycieczki-po-europie.html",
-      "published": "2026-11-26T10:00",
-      "source": "nowiny.pl",
-      "category": "Region",
       "priority": "NORMAL"
     },
     {
@@ -869,22 +849,32 @@
       "priority": "NORMAL"
     },
     {
-      "id": "5ca25ef1ffc5941c698d25c983b64e5e8b38133d",
-      "title": "Wywóz śmieci w Rybniku będzie droższy? Miasto zaproponowało nową stawkę. Czy przyjmą ją radni?",
-      "summary": "Mieszkańcy Rybnika mogą od nowego roku płacić więcej za wywóz śmieci. Miasto proponuje podwyżkę o 5 złotych miesięcznie od osoby, czyli z 34 do 39 złotych.",
-      "link": "https://www.radio90.pl/wywoz-smieci-w-rybniku-bedzie-drozszy-miasto-zaproponowalo-nowa-stawke-czy-przyjma-ja-radni.html",
-      "published": "2026-11-25T12:50",
-      "source": "Radio 90",
+      "id": "544e777796e5bf40a307a96531fe14f800f2c413",
+      "title": "Pacjenci będą czekać jeszcze dłużej? Dyrekcja i ordynator o kryzysie na rybnickim SOR-ze (wideo)",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbVROZW55M0ZZRVdpcHR5MjZNZGRnLW1hZlhjNUhFUGc2OW9IZHNkWkg4YnVTM21NcW50LXJkMHFpX0NWTlkxWm5sMWNYZ3pLQmRRMkJJYnQ4ZDBHWEpELW1TcC1ZZ3FQd0xfR2FMWW1na3dHenl4b0M5ZERlLTB5Yl9ublU5WEk5MDY4a0xsdUp5cFhGcVBkX0taakxfWVZMaWp1WGFvQ3JQMUhsWEhmdVUwdkxWVklPRG5DeUNURDRmWWdkUDd6QTJmTFpKUzI5Q3dLZFlDdG5uVUVaaGVUeWdHQzJ6Zw?oc=5",
+      "published": "2026-11-25T14:30",
+      "source": "rybnik.com.pl",
       "category": "Wiadomości",
       "priority": "NORMAL"
     },
     {
-      "id": "ef58b720e2eddcb4182ee85978f4b5c8e0a08cf4",
-      "title": "Gala Wolontariuszy Roku 2026. W imieniu zwyciężczyni tytuł odbierała mama. Nagrodzono też uczniów ZSP nr 4 [ZDJĘCIA]",
-      "summary": "Nie odebrała tytułu Wolontariusza Roku, bo miała od wielu miesięcy umówioną wizytę lekarską z niepełnosprawną córką. Elżbieta Golec, prezes Stowarzyszenia Radlińska Przystań pokazała tym samym, że nagrody nie są najważniejsze.",
-      "link": "https://www.radio90.pl/gala-wolontariuszy-roku-2026-w-imieniu-zwyciezczyni-tytul-odbierala-mama-nagrodzono-tez-uczniow-zsp-nr-4-zdjecia.html",
+      "id": "69fca1c4f4d75632b51c1f3592a38e17befaadd0",
+      "title": "UWAGA KONKURS! Ozdoba świąteczna ROW Rybnik. – NEWS",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE10T19qRWl3aFRZUzlFV25nTVh0MDdHYXFycHRhX192dUtoTmlIbzJsV2Y1b2NUX2lhTzdBejRQT24wNGFidjNERnhPVlNHVWpuTTNhd1BkcnYxc19PQUZQSklyeHVRQXBfZ0tBS3BvUmZZOWo4TU1qMzRIRm1HUQ?oc=5",
+      "published": "2026-11-25T12:05",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "3069f668890484bc303b97fe78fa9d0bac0f0226",
+      "title": "Ostatni dzwonek na wakacje składkowe w 2026 roku. Zostało tylko kilka dni",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMENGS001Z1ZSWmluQ1NwQ1hoa1BlMGV3X2tkRnM3VkVKRE1KWlIyS1pxV0pYSnEzYThXek9yaWRmTUNlZXZtcFI4ZWZrdjYwM3g3VHd6eXN4TllkRTVrMDE2aEtCdzlNVGw2bU1YaGFVblRiWnV5SkVYTGxfOFN1OEp6SmJwNDl1V3QwS0VXeVpvWGVidWZ5TnNPWkZ5RGtoYUtralRVd1AtQVg5SGxMNy1wR3R6MUw1X0NIMHJkQ3Y1Mi1HTW5HWS1n?oc=5",
       "published": "2026-11-25T12:00",
-      "source": "Radio 90",
+      "source": "rybnik.com.pl",
       "category": "Wiadomości",
       "priority": "NORMAL"
     },
@@ -1154,6 +1144,16 @@
       "summary": "Ważne informacje dotyczące przedmuchu układu parowego w PGE Nowy Rybnik – możliwy krótkotrwały hałas.",
       "link": "https://www.rybnik.eu/dla-mieszkancow/aktualnosci/aktualnosc/budowa-elektrowni-pge-nowy-rybnik-wchodzi-w-koncowy-etap-realizacji",
       "published": "2026-11-06T00:00",
+      "source": "rybnik.eu",
+      "category": "Komunikaty",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "0db810ce3db231e1a488fb6c91f79980ee872b8e",
+      "title": "Przerwa w obsłudze klientów Wydziału Geodezji i Kartografii w dniach 5-6 listopada",
+      "summary": "Wydział Geodezji i Kartografii uprzejmie informuje, że w dniach 5–6 listopada br. (czwartek – piątek) nastąpią ograniczenia w bezpośredniej obsłudze klientów wydziału.",
+      "link": "https://www.rybnik.eu/dla-mieszkancow/aktualnosci/aktualnosc/przerwa-w-obsludze-klientow-wydzialu-geodezji-i-kartografii-w-dniach-5-6-listopada",
+      "published": "2026-11-05T00:00",
       "source": "rybnik.eu",
       "category": "Komunikaty",
       "priority": "NORMAL"

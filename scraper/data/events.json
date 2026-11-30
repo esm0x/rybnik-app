@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:28:28",
+  "generated_at": "2026-11-30T08:10:26",
   "sources": [
     "DK Boguszowice",
     "DK Chwałowice",
@@ -7,20 +7,9 @@
     "biletyna.pl",
     "iRybnik"
   ],
-  "count": 119,
+  "count": 118,
   "failures": [],
   "events": [
-    {
-      "id": "iryb-matka-spektakl-teatru-na-pol-w-rybniku",
-      "title": "MATKA. – spektakl Teatru Na Pół w Rybniku",
-      "category": "Spektakl",
-      "start": "2026-11-29T18:00",
-      "end": null,
-      "venue": "Teatr Ziemi Rybnickiej",
-      "description": "W listopadzie Teatr Na Pół pokaże w Rybniku spektakl „Matka” na podstawie dramatu Stanisława Ignacego Witkiewicza. To oniryczna opowieść o lękach matki Węgorzewskiej, w której absurd spotyka się z dotkliwymi pytaniami o miłość, troskę i granice wsparcia. Miejsca dla widzów zostaną przygotowane na scenie. Spektakl łączy elementy absurdu z emocjonalną opowieścią o relacji matki i dziecka. Najświeższe wiadomości z Rybnika czekają na stronie głównej irybnik.pl , a koncerty, spotkania i imprezy na najbliższe dni – w kalendarzu wydarzeń . Na scenie wystąpią aktorki i aktorzy Teatru Na Pół. Reżyserię i ruch sceniczny przygotowali Patrycja Paczos oraz Mateusz Zbigniew Suchan. Za muzykę, światło i multimedia odpowiada Piotr Tkocz, a kostiumy zaprojektowała Paulina Da-Via. Plakat stworzyła Hanna Szulik.",
-      "sourceName": "iRybnik",
-      "sourceUrl": "https://irybnik.pl/wydarzenie/matka-spektakl-teatru-na-pol-w-rybniku"
-    },
     {
       "id": "tzr-labirynt-fauna",
       "title": "Labirynt Fauna",
@@ -284,17 +273,6 @@
       "description": "Ho, ho, ho! Mikołaj już szykuje sanie i wkrótce zawita do Chwałowic. Zapraszamy wszystkie dzieci wraz z rodzicami na wyjątkowe popołudnie pełne magii, niespodzianek i świątecznej atmosfery! 6 grudnia 2026 r. (niedziela) w Domu Kultury w Rybniku-Chwałowicach.",
       "sourceName": "DK Chwałowice",
       "sourceUrl": "https://www.dkchwalowice.pl/?news=52473"
-    },
-    {
-      "id": "bilnya-mikolaj-w-domu-kultury-niedobczyce-202612060900",
-      "title": "Mikołaj w Domu Kultury Niedobczyce",
-      "category": "DlaDzieci",
-      "start": "2026-12-06T09:00",
-      "end": "2026-12-06T11:00",
-      "venue": "Dom Kultury Niedobczyce, ul. Barbary 23",
-      "description": null,
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/dla-dzieci/Mikolaj-w-Domu-Kultury-Niedobczyce-w-Rybniku?eid=716120#opis"
     },
     {
       "id": "dk-bog-11161-bilety-wyprzedane-spotkanie-z-mikolajem-trzy-godziny-do-wyboru-1",
@@ -834,6 +812,17 @@
       "description": "Zapraszamy na KULTOWĄ świąteczną komedię familijną. Nowy Jork, święta i chłopiec, którego naprawdę nie warto zostawiać bez opieki! Miał być rodzinny wyjazd na Florydę, słońce i wspólnie spędzony czas. Jednak wystarczyło jedno lotniskowe zamieszanie, by nasz mały bohater zamiast pod palmami wylądował w samym sercu Nowego Jorku. I wcale nie zamierza rozpaczać! Luksusowy hotel, świątecznie udekorowane ulice, wielkomiejskie atrakcje i karta kredytowa taty. Wszystko zapowiada się znakomicie. Przynajmniej do chwili, gdy na jego drodze ponownie pojawiają się dwaj wyjątkowo niezdarni włamywacze. Rozpoczyna się seria zabawnych nieporozumień, szalonych pościgów i pomysłowych pułapek, które wystawią cierpliwość przestępców na ciężką próbę. Zapraszamy na film, do którego chętnie wracają kolejne pokolenia widzów, a znajomość zakończenia wcale nie przeszkadza w świetnej zabawie. Zachęcamy do wspólnego seansu dzieci, rodziców i dziadków. To doskonała okazja, by najmłodsi odkryli filmowy klasyk, a dorośli przypomnieli sobie, dlaczego pewien rezolutny chłopak od lat niepodzielnie rządzi świątecznym zamieszaniem. Wstęp wolny.",
       "sourceName": "DK Boguszowice",
       "sourceUrl": "https://dkboguszowice.pl/wydarzenie/poranek-z-zefirkiem-kultowy-sam-w-wielkim-miescie/"
+    },
+    {
+      "id": "bilnya-galeria-sztuki-rzeczna-202612191100",
+      "title": "Galeria Sztuki Rzeczna",
+      "category": "Wystawa",
+      "start": "2026-12-19T11:00",
+      "end": "2026-12-19T12:30",
+      "venue": "Galeria Sztuki \"Rzeczna\", Rzeczna 1",
+      "description": null,
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/wystawa/Galeria-Sztuki-Rzeczna?eid=726902#opis"
     },
     {
       "id": "iryb-krolewna-sniezka-i-siedmiu-rybnickich-krasnoludkow-wraca-na",
