@@ -1,80 +1,29 @@
 {
-  "generated_at": "2026-12-01T01:55:20",
+  "generated_at": "2026-12-02T02:13:23",
   "sources": [
     "DK Boguszowice",
     "DK Chwałowice",
     "TZR",
-    "biletyna.pl",
     "iRybnik"
   ],
-  "count": 120,
-  "failures": [],
+  "count": 98,
+  "failures": [
+    {
+      "source": "biletyna.pl",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://biletyna.pl/Rybnik"
+    }
+  ],
   "events": [
     {
-      "id": "iryb-festiwal-grzanca-w-rybniku",
-      "title": "Festiwal Grzańca w Rybniku",
-      "category": "Festiwal",
-      "start": "2026-12-01T00:00",
-      "end": null,
-      "venue": "Rybnik",
-      "description": "Przez cały grudzień centrum Rybnika zamieni się w miejsce spotkań przy świątecznych napojach i rozgrzewających specjałach. W Festiwalu Grzańca weźmie udział 11 lokali gastronomicznych, które przygotują ofertę dla mieszkańców i gości. Wydarzenie potrwa od 1 do 31 grudnia 2026 roku . Odbędzie się na Rynku, deptaku i przyległych ulicach w centrum Rybnika . Świąteczne smaki wracają - Rybnicki Festiwal Grzańca zaprasza przedsiębiorców Więcej lokalnych informacji z Rybnika jest na irybnik.pl . Sprawdź też, co dzieje się w najbliższych dniach – wydarzenia i imprezy zbieramy na irybnik.pl/wydarzenie .",
-      "sourceName": "iRybnik",
-      "sourceUrl": "https://irybnik.pl/wydarzenie/festiwal-grzanca-w-rybniku"
-    },
-    {
-      "id": "bilnya-galeria-sztuki-rzeczna-202612010900",
-      "title": "Galeria Sztuki Rzeczna",
-      "category": "Wystawa",
-      "start": "2026-12-01T09:00",
-      "end": "2026-12-01T10:30",
-      "venue": "Galeria Sztuki \"Rzeczna\", Rzeczna 1",
-      "description": null,
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/wystawa/Galeria-Sztuki-Rzeczna?eid=725612#opis"
-    },
-    {
-      "id": "iryb-spotkanie-autorskie-szyfry-rybnik",
-      "title": "Spotkanie autorskie: „Szyfry. Rybnik”",
-      "category": "Warsztaty",
-      "start": "2026-12-01T17:00",
-      "end": null,
-      "venue": "Rybnik",
-      "description": "Rybnik stanie się scenerią detektywistycznej przygody dla młodych czytelników. O książce „Szyfry. Rybnik” opowiedzą jej autorki, Anna Sokół i Bogna Brewczyk, podczas spotkania w Powiatowej i Miejskiej Bibliotece Publicznej. Codziennie nowe informacje z Rybnika publikujemy na irybnik.pl . Planujesz wolny czas? Aktualne wydarzenia i imprezy znajdziesz zawsze na irybnik.pl/wydarzenie . Będzie to okazja do poznania autorek książki i rozmowy o ich detektywistycznej opowieści osadzonej w Rybniku. „Szyfry. Rybnik” jest przeznaczona dla dzieci od 10 lat, a także dla młodszych czytelników, którzy będą poznawać ją wspólnie z rodzicami. Annę Sokół i Bognę Brewczyk będzie można spotkać także 2 grudnia o godz. 16:00 w księgarni „Orbita”.",
-      "sourceName": "iRybnik",
-      "sourceUrl": "https://irybnik.pl/wydarzenie/spotkanie-autorskie-szyfry-rybnik"
-    },
-    {
-      "id": "bilnya-galeria-sztuki-rzeczna-202612020900",
-      "title": "Galeria Sztuki Rzeczna",
-      "category": "Wystawa",
-      "start": "2026-12-02T09:00",
-      "end": "2026-12-02T10:30",
-      "venue": "Galeria Sztuki \"Rzeczna\", Rzeczna 1",
-      "description": null,
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/wystawa/Galeria-Sztuki-Rzeczna?eid=725682#opis"
-    },
-    {
-      "id": "bilnya-koncert-symfoniczny-przeboje-muzyki-symfonicznej-202612021800",
-      "title": "Koncert symfoniczny „Przeboje muzyki symfonicznej”",
+      "id": "tzr-koncert-symfoniczny-przeboje-muzyki-symfonicznej",
+      "title": "Koncert symfoniczny: Przeboje Muzyki Symfonicznej",
       "category": "Koncert",
       "start": "2026-12-02T18:00",
-      "end": "2026-12-02T19:30",
-      "venue": "Teatr Ziemi Rybnickiej, ul. Plac Teatralny im. Kazimierza Kutza 1",
-      "description": "🎻 Daj się porwać największym arcydziełom muzyki symfonicznej! Usłysz pełną elegancji kompozycję Mozarta, nastrojowe dzieła Ravela i monumentalne „Bolero” w wykonaniu znakomitych solistów i orkiestry. ✨.",
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/koncert/Koncert-symfoniczny-Przeboje-muzyki-symfonicznej?eid=721147#opis"
-    },
-    {
-      "id": "bilnya-galeria-sztuki-rzeczna-202612030900",
-      "title": "Galeria Sztuki Rzeczna",
-      "category": "Wystawa",
-      "start": "2026-12-03T09:00",
-      "end": "2026-12-03T10:30",
-      "venue": "Galeria Sztuki \"Rzeczna\", Rzeczna 1",
-      "description": null,
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/wystawa/Galeria-Sztuki-Rzeczna?eid=725696#opis"
+      "end": null,
+      "venue": "Teatr Ziemi Rybnickiej",
+      "description": "Wybitni pedagodzy Akademii Muzycznej w Katowicach i młodzi wirtuozi Szkoły Szafranków na jednej scenie! Zapraszamy na koncert „Przeboje muzyki symfonicznej”.",
+      "sourceName": "TZR",
+      "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/koncert-symfoniczny-przeboje-muzyki-symfonicznej.html"
     },
     {
       "id": "iryb-mlodzi-swiadomi-w-rybniku-badania-i-porady-dla-mieszkancow",
@@ -110,15 +59,15 @@
       "sourceUrl": "https://irybnik.pl/wydarzenie/dzien-gornika-barborka-w-zabytkowej-kopalni-ignacy-program"
     },
     {
-      "id": "bilnya-galeria-sztuki-rzeczna-202612041100",
-      "title": "Galeria Sztuki Rzeczna",
-      "category": "Wystawa",
-      "start": "2026-12-04T11:00",
-      "end": "2026-12-04T12:30",
-      "venue": "Galeria Sztuki \"Rzeczna\", Rzeczna 1",
-      "description": null,
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/wystawa/Galeria-Sztuki-Rzeczna?eid=725697#opis"
+      "id": "iryb-otwarcie-lodowiska-syntetycznego-na-rynku-w-rybniku",
+      "title": "Otwarcie lodowiska syntetycznego na rynku w Rybniku",
+      "category": "Impreza",
+      "start": "2026-12-04T14:00",
+      "end": null,
+      "venue": "Rybnik",
+      "description": "Lodowisko syntetyczne na rynku w Rybniku rozpocznie działalność w piątek, 4 grudnia 2026 roku, o godz. 14:00. Z obiektu będą mogły korzystać osoby chcące jeździć na łyżwach. Lodowisko będzie czynne w dni powszednie oraz w weekendy, a wejście odbywać się będzie w 30-minutowych sesjach. Rynek w Rybniku zamieni się w taflę. Zimowa jazda rusza 4 grudnia Więcej aktualności z Rybnika znajdziesz na stronie głównej irybnik.pl , a wydarzenia i imprezy na najbliższe dni zawsze na irybnik.pl/wydarzenie . W dni powszednie lodowisko będzie czynne w godz. 14:00–21:00 , a w soboty i niedziele w godz. 10:00–21:00 . Korzystanie z obiektu odbywać się będzie w 30-minutowych sesjach .",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/otwarcie-lodowiska-syntetycznego-na-rynku-w-rybniku"
     },
     {
       "id": "dk-chw-koncert-koledowy-studia-wokalnego-20261204",
@@ -147,9 +96,9 @@
       "title": "Selfie, czyli miłość na pstryk!",
       "category": "Spektakl",
       "start": "2026-12-04T19:00",
-      "end": "2026-12-04T20:30",
+      "end": null,
       "venue": "Teatr Ziemi Rybnickiej",
-      "description": "Co może wyniknąć z zetknięcia się dwóch sąsiadujących mieszkańców wielkiego blokowiska, opanowanych kryzysem samotności? W jednym mieszka Brygida – bojowo nastawiona singielka z córką, a w drugim Gerard – samotny ojciec rozczarowany kobietami. Oboje pielęgnują stereotypy, dopóki sprawy sercowe ich dorosłych dzieci nie każą wyjść z okopów i stanąć twarzą w twarz z własnymi uprzedzeniami.",
+      "description": "UWAGA! W dniach 4–6 grudnia, w związku z organizacją Jarmarku u Antoniczka, w centrum Rybnika należy spodziewać się dużych utrudnień w ruchu, zamknięć ulic i problemów z parkowaniem. W tych dniach wybierasz się na spektakl lub koncert do Teatru Ziemi Rybnickiej? Wyjedź wcześniej i zaplanuj dodatkowy czas na dojazd!",
       "sourceName": "TZR",
       "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/selfie-czyli-milosc-na-pstryk.html"
     },
@@ -163,28 +112,6 @@
       "description": "5 grudnia w Czerwionce odbędzie się mikołajkowy turniej piłkarski połączony z obchodami 80-lecia LKS Ruch Stanowice. Wydarzenie będzie okazją do sportowej rywalizacji dla najmłodszych zawodników. Zbiórka dla druha Tomka z OSP Olszowice. Pomoc dla strażaka Najświeższe wiadomości z Rybnika czekają na stronie głównej irybnik.pl , a koncerty, spotkania i imprezy na najbliższe dni – w kalendarzu wydarzeń . Turniej jest przeznaczony dla drużyn z rocznika 2020. LKS Ruch Stanowice zaprasza do udziału wszystkie drużyny.",
       "sourceName": "iRybnik",
       "sourceUrl": "https://irybnik.pl/wydarzenie/mikolaj-z-ruchem-turniej-80-lecia-lks-ruch-stanowice"
-    },
-    {
-      "id": "bilnya-galeria-sztuki-rzeczna-202612051100",
-      "title": "Galeria Sztuki Rzeczna",
-      "category": "Wystawa",
-      "start": "2026-12-05T11:00",
-      "end": "2026-12-05T12:30",
-      "venue": "Galeria Sztuki \"Rzeczna\", Rzeczna 1",
-      "description": null,
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/wystawa/Galeria-Sztuki-Rzeczna?eid=726648#opis"
-    },
-    {
-      "id": "bilnya-rodzinna-sobota-w-rzecznej-z-architektura-202612051130",
-      "title": "Rodzinna sobota w Rzecznej z architekturą",
-      "category": "DlaDzieci",
-      "start": "2026-12-05T11:30",
-      "end": "2026-12-05T13:00",
-      "venue": "Galeria Sztuki \"Rzeczna\", Rzeczna 1",
-      "description": null,
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/inne/Rodzinna-sobota-w-Rzecznej-z-architektura?eid=726909#opis"
     },
     {
       "id": "iryb-riftbound-tcg-summoner-skirmish-radiance-i-w-rybniku",
@@ -215,20 +142,9 @@
       "start": "2026-12-05T18:00",
       "end": null,
       "venue": "Teatr Ziemi Rybnickiej",
-      "description": "UNIVERSE w Teatrze Ziemi Rybnickiej! „Tacy byliśmy”, „Wołanie przez ciszę”, „W perły zmienić deszcz”, „Tyle chciałem Ci dać”, „Mr. Lennon”… Zapraszamy na koncert zespołu UNIVERSE – grupy, której muzyka od ponad czterdziestu lat łączy kolejne pokolenia słuchaczy. UNIVERSE powstał w 1982 roku z inicjatywy Mirosława Breguły i Henryka Czicha. 14 albumów, ponad 150 piosenek, setki koncertów i rzesze wiernych fanów – zarówno w Polsce, jak i poza jej granicami – to część historii zespołu. Na koncertach UNIVERSE wracają największe przeboje, ale także mniej znane piosenki, które warto odkryć na nowo. To muzyczna podróż do lat 80. i 90., pełna znanych melodii, wspólnego śpiewania, wspomnień i wzruszeń.",
+      "description": "UWAGA! W dniach 4–6 grudnia, w związku z organizacją Jarmarku u Antoniczka, w centrum Rybnika należy spodziewać się dużych utrudnień w ruchu, zamknięć ulic i problemów z parkowaniem. W tych dniach wybierasz się na spektakl lub koncert do Teatru Ziemi Rybnickiej? Wyjedź wcześniej i zaplanuj dodatkowy czas na dojazd! UNIVERSE w Teatrze Ziemi Rybnickiej! „Tacy byliśmy”, „Wołanie przez ciszę”, „W perły zmienić deszcz”, „Tyle chciałem Ci dać”, „Mr. Lennon”… Zapraszamy na koncert zespołu UNIVERSE – grupy, której muzyka od ponad czterdziestu lat łączy kolejne pokolenia słuchaczy. UNIVERSE powstał w 1982 roku z inicjatywy Mirosława Breguły i Henryka Czicha. 14 albumów, ponad 150 piosenek, setki koncertów i rzesze wiernych fanów – zarówno w Polsce, jak i poza jej granicami – to część historii zespołu. Na koncertach UNIVERSE wracają największe przeboje, ale także mniej znane piosenki, które warto odkryć na nowo. To muzyczna podróż do lat 80. i 90., pełna znanych melodii, wspólnego śpiewania, wspomnień i wzruszeń.",
       "sourceName": "TZR",
       "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/koncert-zespolu-universe-rejestracja-przez-telewizje-tvs.html"
-    },
-    {
-      "id": "bilnya-universe-202612051800",
-      "title": "Universe",
-      "category": "Koncert",
-      "start": "2026-12-05T18:00",
-      "end": "2026-12-05T19:30",
-      "venue": "Teatr Ziemi Rybnickiej, ul. Plac Teatralny im. Kazimierza Kutza 1",
-      "description": "🔥Universe! Dołącz do nas, aby wspólnie świętować magię muzyki i tworzyć niezapomniane wspomnienia. Zakup bilet i przygotuj się na niezapomnianą podróż muzyczną podczas koncertu zespołu Universe ‼️🎶.",
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/koncert/Universe?eid=697526#opis"
     },
     {
       "id": "iryb-dragon-horrorscope-catharsis-hellkat-w-rybniku",
@@ -275,17 +191,6 @@
       "sourceUrl": "https://dkboguszowice.pl/wydarzenie/spotkanie-z-mikolajem/"
     },
     {
-      "id": "bilnya-galeria-sztuki-rzeczna-202612061100",
-      "title": "Galeria Sztuki Rzeczna",
-      "category": "Wystawa",
-      "start": "2026-12-06T11:00",
-      "end": "2026-12-06T12:30",
-      "venue": "Galeria Sztuki \"Rzeczna\", Rzeczna 1",
-      "description": null,
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/wystawa/Galeria-Sztuki-Rzeczna?eid=726673#opis"
-    },
-    {
       "id": "iryb-22-bieg-barborkowy-w-rybniku-uliczny-start-na-10-km-juz-6-gr",
       "title": "22. Bieg Barbórkowy w Rybniku. Uliczny start na 10 km już 6 grudnia",
       "category": "Sport",
@@ -314,7 +219,7 @@
       "start": "2026-12-06T15:30",
       "end": "2026-12-06T18:30",
       "venue": "Teatr Ziemi Rybnickiej",
-      "description": "Pani domu jest tylko jedna – to wystrzałowa farsa mistrza gatunku Marca Camolettiego w tłumaczeniu Bartosza Wierzbięty ( Pomoc Domowa, Boeing Boeing ). Kolejna część przygód Nadii – szalonej Pomocy Domowej, która tym razem stanie się… aktorką! Miejsce akcji to domek letniskowy pewnego producenta filmowego, który przez przypadek zaprosi na weekend swoją żonę, kochankę i najlepszego przyjaciela. By ratować sytuację Nadia stanie się kochanką, a prawdziwa kochanka dostanie do rąk… mopa! Producent filmowy będzie w potrzasku, choć jak się okaże, nie tylko on skrywać będzie miłosne tajemnice… Kto jest kim? Czy romans się wyda? Kto kogo zdradza i czy Nadia znów uratuje sytuację? Tego dowiecie się oglądając „Pani domu jest tylko jedna”! Czas umili Wam gwiazdorska obsada! Nadia: Dominika Gwit / Paweł Koślik Nadia2: Agata Załęcka / Michalina Sosna Joanna: Daria Widawska / Monika Mariotti Robert: Wojtek Medyński / Piotr Ligienza Tomek: Dawid Dziarkowski / Michał Mikolajczak",
+      "description": "UWAGA! W dniach 4–6 grudnia, w związku z organizacją Jarmarku u Antoniczka, w centrum Rybnika należy spodziewać się dużych utrudnień w ruchu, zamknięć ulic i problemów z parkowaniem. W tych dniach wybierasz się na spektakl lub koncert do Teatru Ziemi Rybnickiej? Wyjedź wcześniej i zaplanuj dodatkowy czas na dojazd! Pani domu jest tylko jedna – to wystrzałowa farsa mistrza gatunku Marca Camolettiego w tłumaczeniu Bartosza Wierzbięty ( Pomoc Domowa, Boeing Boeing ). Kolejna część przygód Nadii – szalonej Pomocy Domowej, która tym razem stanie się… aktorką! Miejsce akcji to domek letniskowy pewnego producenta filmowego, który przez przypadek zaprosi na weekend swoją żonę, kochankę i najlepszego przyjaciela. By ratować sytuację Nadia stanie się kochanką, a prawdziwa kochanka dostanie do rąk… mopa! Producent filmowy będzie w potrzasku, choć jak się okaże, nie tylko on skrywać będzie miłosne tajemnice… Kto jest kim? Czy romans się wyda? Kto kogo zdradza i czy Nadia znów uratuje sytuację? Tego dowiecie się oglądając „Pani domu jest tylko jedna”! Czas umili Wam gwiazdorska obsada! Nadia: Dominika Gwit / Paweł Koślik Nadia2: Agata Załęcka / Michalina Sosna Joanna: Daria Widawska / Monika Mariotti Robert: Wojtek Medyński / Piotr Ligienza Tomek: Dawid Dziarkowski / Michał Mikolajczak",
       "sourceName": "TZR",
       "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/pani-domu-jest-tylko-jedna.html"
     },
@@ -330,17 +235,6 @@
       "sourceUrl": "https://irybnik.pl/wydarzenie/mikolajki-w-cafe-kuznia-spotkanie-z-mikolajem"
     },
     {
-      "id": "bilnya-mikolajki-w-chwalowicach-2026-202612061730",
-      "title": "Mikołajki w Chwałowicach 2026",
-      "category": "DlaDzieci",
-      "start": "2026-12-06T17:30",
-      "end": "2026-12-06T19:00",
-      "venue": "Dom Kultury w Rybniku - Chwałowicach, ul. 1 Maja 91B",
-      "description": null,
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/kabaret/Mikolajki-w-Chwalowicach-2026?eid=715412#opis"
-    },
-    {
       "id": "iryb-mikolajki-pokaz-iluzjonistyczny-sebko-elf-i-spotkanie-z-miko",
       "title": "Mikołajki – pokaz iluzjonistyczny „Sebko elf” i spotkanie z Mikołajem",
       "category": "Impreza",
@@ -350,17 +244,6 @@
       "description": "Mikołajki w Rybniku-Chwałowicach będą okazją do wspólnej zabawy dzieci i rodziców. W programie znalazły się iluzjonistyczne show, spotkanie ze Świętym Mikołajem oraz dodatkowe atrakcje w Domu Kultury i przed jego wejściem. Wydarzenie odbędzie się 6 grudnia 2026 roku w Domu Kultury w Rybniku-Chwałowicach przy ul. 1 Maja 91b, 44-206 Rybnik . Główna część rozpocznie się o godz. 17:30 w sali widowiskowej. Najświeższe wiadomości z Rybnika czekają na stronie głównej irybnik.pl , a koncerty, spotkania i imprezy na najbliższe dni – w kalendarzu wydarzeń . O godz. 17:30 dzieci i ich opiekunowie obejrzą pokaz iluzjonistyczny „Sebko elf” , a następnie spotkają się z Mikołajem. Każde dziecko otrzyma upominek.",
       "sourceName": "iRybnik",
       "sourceUrl": "https://irybnik.pl/wydarzenie/mikolajki-pokaz-iluzjonistyczny-sebko-elf-i-spotkanie-z-mikolajem"
-    },
-    {
-      "id": "bilnya-mikolajki-z-mazoretkami-202612061830",
-      "title": "Mikołajki z Mażoretkami",
-      "category": "DlaDzieci",
-      "start": "2026-12-06T18:30",
-      "end": "2026-12-06T20:30",
-      "venue": "Klub Kultury Harcówka, ul. Zakątek 19",
-      "description": null,
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/dla-dzieci/Mikolajki-z-Mazoretkami?eid=725142#opis"
     },
     {
       "id": "tzr-jarmark-u-antoniczka-zespol-remedium",
@@ -389,7 +272,7 @@
       "title": "W tym kraju nie ma dobrych mężczyzn",
       "category": "Film",
       "start": "2026-12-07T15:30",
-      "end": "2026-12-07T17:00",
+      "end": null,
       "venue": "Teatr Ziemi Rybnickiej",
       "description": "Naru, jedyna operatorka kamery w głównej stacji telewizyjnej w Kabulu, zmaga się z walką o opiekę nad trzyletnim synem. Po odejściu od niewiernego męża jest przekonana, że w jej kraju nie istnieją \"dobrzy mężczyźni\". Jej przekonanie zostaje jednak zachwiane, gdy Qodrat, najważniejszy reporter Kabul TV, proponuje jej wspólną pracę. W miarę jak para przemieszcza się po mieście, relacjonując jego ostatnie dni względnej wolności, między nimi rodzi się napięcie i bliskość. Naru zaczyna kwestionować własne przekonania - czy naprawdę nie ma już dobrych mężczyzn?",
       "sourceName": "TZR",
@@ -407,17 +290,6 @@
       "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/tony.html"
     },
     {
-      "id": "bilnya-galeria-sztuki-rzeczna-202612080900",
-      "title": "Galeria Sztuki Rzeczna",
-      "category": "Wystawa",
-      "start": "2026-12-08T09:00",
-      "end": "2026-12-08T10:30",
-      "venue": "Galeria Sztuki \"Rzeczna\", Rzeczna 1",
-      "description": null,
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/wystawa/Galeria-Sztuki-Rzeczna?eid=726683#opis"
-    },
-    {
       "id": "dk-bog-11176-tu-kino-swiat-chiary-seans-dla-szkol-podstawowych",
       "title": "Tu Kino: Świat Chiary - seans dla szkół podstawowych",
       "category": "Film",
@@ -433,7 +305,7 @@
       "title": "Akademia Pogodnego Umysłu",
       "category": "Inne",
       "start": "2026-12-08T11:30",
-      "end": "2026-12-08T13:00",
+      "end": null,
       "venue": "Teatr Ziemi Rybnickiej",
       "description": null,
       "sourceName": "TZR",
@@ -451,17 +323,6 @@
       "sourceUrl": "https://www.dkchwalowice.pl/?news=52438"
     },
     {
-      "id": "bilnya-galeria-sztuki-rzeczna-202612090900",
-      "title": "Galeria Sztuki Rzeczna",
-      "category": "Wystawa",
-      "start": "2026-12-09T09:00",
-      "end": "2026-12-09T10:30",
-      "venue": "Galeria Sztuki \"Rzeczna\", Rzeczna 1",
-      "description": null,
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/wystawa/Galeria-Sztuki-Rzeczna?eid=726684#opis"
-    },
-    {
       "id": "tzr-barbara-kowalczyk",
       "title": "Barbara Kowalczyk",
       "category": "Wystawa",
@@ -477,22 +338,11 @@
       "title": "Nie ma duchów w mieszkaniu na Dobrej",
       "category": "Film",
       "start": "2026-12-10T08:15",
-      "end": "2026-12-10T09:45",
+      "end": null,
       "venue": "Teatr Ziemi Rybnickiej",
       "description": "Co nam mówią duchy z naszej przeszłości? O fundamentach tożsamości. Wykład wprowadzający: Łukasz Tura.",
       "sourceName": "TZR",
       "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/nie-ma-duchow-w-mieszkaniu-na-dobrej.html"
-    },
-    {
-      "id": "bilnya-galeria-sztuki-rzeczna-202612100900",
-      "title": "Galeria Sztuki Rzeczna",
-      "category": "Wystawa",
-      "start": "2026-12-10T09:00",
-      "end": "2026-12-10T10:30",
-      "venue": "Galeria Sztuki \"Rzeczna\", Rzeczna 1",
-      "description": null,
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/wystawa/Galeria-Sztuki-Rzeczna?eid=726686#opis"
     },
     {
       "id": "iryb-koncert-terapeutyczny-w-rybniku",
@@ -504,28 +354,6 @@
       "description": "Wieczór z kamertonami, misami kryształowymi, głosem i handpanem może być okazją, by na chwilę zwolnić i skupić się na dźwiękach. Koncert Terapeutyczny odbędzie się 10 grudnia w Uzdrowisku Rybnik — sprawdź, czy to forma relaksu dla Ciebie. Najświeższe wiadomości z Rybnika czekają na stronie głównej irybnik.pl , a koncerty, spotkania i imprezy na najbliższe dni – w kalendarzu wydarzeń . Podczas koncertu Aleksander Czekański, terapeuta pracujący z częstotliwościami i pasjonat dźwięków oraz rytmów, wykorzysta kamertony, własny głos, misy kryształowe i handpan. Poszczególne sekwencje spotkania są starannie przemyślane, a dźwiękowa sesja może być sposobem na odpoczynek i uważniejsze wsłuchanie się w siebie. Prowadzący opisuje pracę z uzdrawiającymi częstotliwościami jako swoją dwunastoletnią praktykę i uzupełnienie konwencjonalnego leczenia. Doświadczenia uczestników mogą być różne — koncert nie zastępuje opieki medycznej.",
       "sourceName": "iRybnik",
       "sourceUrl": "https://irybnik.pl/wydarzenie/koncert-terapeutyczny-w-rybniku"
-    },
-    {
-      "id": "bilnya-lukasz-kaczmarczyk-stand-up-przerwa-techniczna-202612101900",
-      "title": "Łukasz Kaczmarczyk stand-up - Przerwa techniczna",
-      "category": "Kabaret",
-      "start": "2026-12-10T19:00",
-      "end": "2026-12-10T21:00",
-      "venue": "Klub Odyseja, Raciborska 9",
-      "description": "😂🎤 Łukasz Kaczmarczyk z Kabaretu Młodych Panów zaprasza na \"Przerwę Techniczną\" – nowy stand-up pełen błyskotliwego humoru i życiowych obserwacji! Absurd codzienności w najlepszym wydaniu. Nie przegap tej dawki śmiechu! 🎟️🤣.",
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/stand-up/Lukasz-Kaczmarczyk?eid=696696#opis"
-    },
-    {
-      "id": "bilnya-galeria-sztuki-rzeczna-202612111100",
-      "title": "Galeria Sztuki Rzeczna",
-      "category": "Wystawa",
-      "start": "2026-12-11T11:00",
-      "end": "2026-12-11T12:30",
-      "venue": "Galeria Sztuki \"Rzeczna\", Rzeczna 1",
-      "description": null,
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/wystawa/Galeria-Sztuki-Rzeczna?eid=726687#opis"
     },
     {
       "id": "dk-chw-swiateczna-plejada-fajnych-filmow-20261211",
@@ -583,33 +411,22 @@
       "sourceUrl": "https://dkboguszowice.pl/wydarzenie/ceramiczne-pierniki-rodzinne-warsztaty-swiateczne/"
     },
     {
-      "id": "bilnya-galeria-sztuki-rzeczna-202612121100",
-      "title": "Galeria Sztuki Rzeczna",
-      "category": "Wystawa",
-      "start": "2026-12-12T11:00",
-      "end": "2026-12-12T12:30",
-      "venue": "Galeria Sztuki \"Rzeczna\", Rzeczna 1",
-      "description": null,
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/wystawa/Galeria-Sztuki-Rzeczna?eid=726688#opis"
-    },
-    {
-      "id": "bilnya-rubinowe-gody-202612121700",
+      "id": "tzr-rubinowe-gody",
       "title": "Rubinowe Gody",
       "category": "Spektakl",
       "start": "2026-12-12T17:00",
-      "end": "2026-12-12T18:30",
-      "venue": "Teatr Ziemi Rybnickiej, ul. Plac Teatralny im. Kazimierza Kutza 1",
-      "description": "🎭💍 \"Rubinowe Gody\" – komedia o małżeństwie, które na 40. rocznicę ślubu wplątuje się w intrygę na szczytach władzy! 🔥 Tajemnice, polityka i miłość w najlepszym wydaniu. Nie przegap tej ekscytującej historii! 🎟️.",
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/spektakl/Rubinowe-Gody?eid=716105#opis"
+      "end": null,
+      "venue": "Teatr Ziemi Rybnickiej",
+      "description": "\"Rubinowe Gody\" – komedia o małżeństwie, które na 40. rocznicę ślubu wplątuje się w intrygę na szczytach władzy! Tajemnice, polityka i miłość w najlepszym wydaniu. Nie przegap tej ekscytującej historii!",
+      "sourceName": "TZR",
+      "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/rubinowe-gody.html"
     },
     {
       "id": "iryb-spektakl-wilijo-na-poziomie-650",
       "title": "Spektakl „Wilijo na poziomie 650”",
       "category": "Spektakl",
       "start": "2026-12-12T18:00",
-      "end": "2026-12-12T19:30",
+      "end": null,
       "venue": "Dom Kultury Rybnik-Chwałowice",
       "description": "O wydarzeniach historycznych można opowiadać przez pryzmat ludzi, których dotknęły. Spektakl „Wilijo na poziomie 650” przybliży strajk podziemny w KWK Piast w grudniu 1981 roku oraz jego konsekwencje dla górników i ich rodzin. Przedstawienie zostanie wystawione w sobotę 12 grudnia 2026 roku o godz. 18:00 w Domu Kultury w Rybniku-Chwałowicach przy ul. 1 Maja 91b. Bilety kosztują 45 zł , a z Rybką 36 zł . Można je kupić w kasie domu kultury oraz w sprzedaży internetowej. Więcej lokalnych informacji z Rybnika jest na irybnik.pl . Sprawdź też, co dzieje się w najbliższych dniach – wydarzenia i imprezy zbieramy na irybnik.pl/wydarzenie .",
       "sourceName": "iRybnik",
@@ -638,17 +455,6 @@
       "sourceUrl": "https://irybnik.pl/wydarzenie/kalwi-remi-electro-club-hits-w-rybniku"
     },
     {
-      "id": "bilnya-galeria-sztuki-rzeczna-202612131100",
-      "title": "Galeria Sztuki Rzeczna",
-      "category": "Wystawa",
-      "start": "2026-12-13T11:00",
-      "end": "2026-12-13T12:30",
-      "venue": "Galeria Sztuki \"Rzeczna\", Rzeczna 1",
-      "description": null,
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/wystawa/Galeria-Sztuki-Rzeczna?eid=726706#opis"
-    },
-    {
       "id": "iryb-otwarcie-nowej-siedziby-filii-nr-18-w-rybniku",
       "title": "Otwarcie nowej siedziby Filii nr 18 w Rybniku",
       "category": "Impreza",
@@ -664,7 +470,7 @@
       "title": "Osiecka Królową Piosenki: koncert w Rybniku",
       "category": "Koncert",
       "start": "2026-12-13T18:07",
-      "end": "2026-12-13T20:07",
+      "end": null,
       "venue": "Klub Odyseja",
       "description": "Piosenki Agnieszki Osieckiej zabrzmią w kameralnej odsłonie w Klubie Odyseja w Rybniku. W programie znajdą się utwory znane z interpretacji m.in. Maryli Rodowicz, Marka Grechuty, Edyty Geppert i Skaldów. Data: 13 grudnia 2026 roku (niedziela), godz. 18:07 Miejsce: Klub Odyseja, Rybnik Bilety: dostępne w serwisach KupBilecik, Biletyna i Biletomat. Ceny nie podano. Codziennie nowe informacje z Rybnika publikujemy na irybnik.pl . Planujesz wolny czas? Aktualne wydarzenia i imprezy znajdziesz zawsze na irybnik.pl/wydarzenie . Podczas koncertu zabrzmią utwory, które przed laty wykonywali m.in. Edmund Fetting, Krystyna Janda, Łucja Prus i Seweryn Krajewski. To muzyczna podróż przez piosenki pełne charakterystycznych tekstów i melodii, które na stałe zapisały się w polskiej kulturze.",
       "sourceName": "iRybnik",
@@ -675,7 +481,7 @@
       "title": "Nikt nie wie",
       "category": "Film",
       "start": "2026-12-14T15:30",
-      "end": "2026-12-14T17:51",
+      "end": null,
       "venue": "Teatr Ziemi Rybnickiej",
       "description": "Czworo dzieci mieszka z matką w małym mieszkaniu. Żadne z nich nie zna swojego ojca. Mimo, iż dzieci są w wieku szkolnym, nigdy nie chodziły do szkoły. Pewnego dnia matka odchodzi, pozostawiając po sobie jedynie trochę pieniędzy i liścik, w którym prosi 12 letniego Akirę, aby zaopiekował się swoim młodszym rodzeństwem. Rozpoczyna się walka dzieci o przetrwanie, pełna współczucia i nadziei.",
       "sourceName": "TZR",
@@ -693,17 +499,6 @@
       "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/nasza-rewolucja.html"
     },
     {
-      "id": "bilnya-galeria-sztuki-rzeczna-202612150900",
-      "title": "Galeria Sztuki Rzeczna",
-      "category": "Wystawa",
-      "start": "2026-12-15T09:00",
-      "end": "2026-12-15T10:30",
-      "venue": "Galeria Sztuki \"Rzeczna\", Rzeczna 1",
-      "description": null,
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/wystawa/Galeria-Sztuki-Rzeczna?eid=726898#opis"
-    },
-    {
       "id": "iryb-4-rybnickie-forum-naukowe-bitwa-o-umysly-wojna-kognitywna-w",
       "title": "4. Rybnickie Forum Naukowe: Bitwa o umysły – wojna kognitywna w XXI wieku",
       "category": "Impreza",
@@ -715,48 +510,15 @@
       "sourceUrl": "https://irybnik.pl/wydarzenie/4-rybnickie-forum-naukowe-bitwa-o-umysly-wojna-kognitywna-w-xxi-wieku"
     },
     {
-      "id": "bilnya-galeria-sztuki-rzeczna-202612160900",
-      "title": "Galeria Sztuki Rzeczna",
-      "category": "Wystawa",
-      "start": "2026-12-16T09:00",
-      "end": "2026-12-16T10:30",
-      "venue": "Galeria Sztuki \"Rzeczna\", Rzeczna 1",
-      "description": null,
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/wystawa/Galeria-Sztuki-Rzeczna?eid=726899#opis"
-    },
-    {
       "id": "iryb-zdolni-i-skromni-nowe-skecze-w-chwalowicach",
       "title": "Zdolni i Skromni: nowe skecze w Chwałowicach",
       "category": "Impreza",
       "start": "2026-12-16T18:00",
-      "end": "2026-12-16T19:30",
+      "end": null,
       "venue": "Dom Kultury Rybnik-Chwałowice",
       "description": "Zdolni i Skromni przyjadą do Rybniku-Chwałowic, by sprawdzić premierowe skecze przed publicznością. To część przygotowań do dużego projektu telewizyjnego, więc można się spodziewać świeżych pomysłów, muzyki i sporej dawki scenicznego chaosu. 16 grudnia 2026 roku (środa), godz. 18:00 Dom Kultury w Rybniku-Chwałowicach Codziennie nowe informacje z Rybnika publikujemy na irybnik.pl . Planujesz wolny czas? Aktualne wydarzenia i imprezy znajdziesz zawsze na irybnik.pl/wydarzenie . Zanim kabaret zaprezentuje swój duży projekt telewizyjny, jego członkowie spędzą kilka dni w górskim domku, pracując nad nowym materiałem. Potem przyjdzie pora na sprawdzian przed żywą widownią — to już trzecie takie testy w tym roku.",
       "sourceName": "iRybnik",
       "sourceUrl": "https://irybnik.pl/wydarzenie/zdolni-i-skromni-nowe-skecze-w-chwalowicach"
-    },
-    {
-      "id": "bilnya-galeria-sztuki-rzeczna-202612170900",
-      "title": "Galeria Sztuki Rzeczna",
-      "category": "Wystawa",
-      "start": "2026-12-17T09:00",
-      "end": "2026-12-17T10:30",
-      "venue": "Galeria Sztuki \"Rzeczna\", Rzeczna 1",
-      "description": null,
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/wystawa/Galeria-Sztuki-Rzeczna?eid=726900#opis"
-    },
-    {
-      "id": "bilnya-galeria-sztuki-rzeczna-202612181100",
-      "title": "Galeria Sztuki Rzeczna",
-      "category": "Wystawa",
-      "start": "2026-12-18T11:00",
-      "end": "2026-12-18T12:30",
-      "venue": "Galeria Sztuki \"Rzeczna\", Rzeczna 1",
-      "description": null,
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/wystawa/Galeria-Sztuki-Rzeczna?eid=726901#opis"
     },
     {
       "id": "dk-bog-11145-ogolnopolski-konkurs-plastyczny-moj-przyjaciel-wyobraznia",
@@ -812,28 +574,6 @@
       "description": "Zapraszamy na KULTOWĄ świąteczną komedię familijną. Nowy Jork, święta i chłopiec, którego naprawdę nie warto zostawiać bez opieki! Miał być rodzinny wyjazd na Florydę, słońce i wspólnie spędzony czas. Jednak wystarczyło jedno lotniskowe zamieszanie, by nasz mały bohater zamiast pod palmami wylądował w samym sercu Nowego Jorku. I wcale nie zamierza rozpaczać! Luksusowy hotel, świątecznie udekorowane ulice, wielkomiejskie atrakcje i karta kredytowa taty. Wszystko zapowiada się znakomicie. Przynajmniej do chwili, gdy na jego drodze ponownie pojawiają się dwaj wyjątkowo niezdarni włamywacze. Rozpoczyna się seria zabawnych nieporozumień, szalonych pościgów i pomysłowych pułapek, które wystawią cierpliwość przestępców na ciężką próbę. Zapraszamy na film, do którego chętnie wracają kolejne pokolenia widzów, a znajomość zakończenia wcale nie przeszkadza w świetnej zabawie. Zachęcamy do wspólnego seansu dzieci, rodziców i dziadków. To doskonała okazja, by najmłodsi odkryli filmowy klasyk, a dorośli przypomnieli sobie, dlaczego pewien rezolutny chłopak od lat niepodzielnie rządzi świątecznym zamieszaniem. Wstęp wolny.",
       "sourceName": "DK Boguszowice",
       "sourceUrl": "https://dkboguszowice.pl/wydarzenie/poranek-z-zefirkiem-kultowy-sam-w-wielkim-miescie/"
-    },
-    {
-      "id": "bilnya-galeria-sztuki-rzeczna-202612191100",
-      "title": "Galeria Sztuki Rzeczna",
-      "category": "Wystawa",
-      "start": "2026-12-19T11:00",
-      "end": "2026-12-19T12:30",
-      "venue": "Galeria Sztuki \"Rzeczna\", Rzeczna 1",
-      "description": null,
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/wystawa/Galeria-Sztuki-Rzeczna?eid=726902#opis"
-    },
-    {
-      "id": "bilnya-rodzinne-soboty-w-rzecznej-202612191130",
-      "title": "Rodzinne soboty w Rzecznej",
-      "category": "DlaDzieci",
-      "start": "2026-12-19T11:30",
-      "end": "2026-12-19T13:00",
-      "venue": "Galeria Sztuki \"Rzeczna\", Rzeczna 1",
-      "description": null,
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/inne/Rodzinne-soboty-w-Rzecznej?eid=726910#opis"
     },
     {
       "id": "iryb-krolewna-sniezka-i-siedmiu-rybnickich-krasnoludkow-wraca-na",
@@ -1043,6 +783,17 @@
       "description": "Tak rozpoczyna się Nowy Rok. Niepowtarzalny wieczór, najlepsze muzyczne widowisko, które pokochała publiczność z całego świata! Jedyna na świecie Orkiestra Księżniczek Światowy hit już w Polsce Ponad 1 000 000 sprzedanych biletów Noworoczny Koncert Wiedeński Orkiestry Księżniczek to wyjątkowe wydarzenie, które łączy ponadczasową muzykę, światowej klasy solistów, zachwycające choreografie, humor i spektakularną oprawę sceniczną. Rozpocznij Nowy Rok koncertem, który pozostaje w pamięci na długo. To nie jest zwykły koncert. To muzyczne widowisko, które od lat zachwyca publiczność w całej Polsce i sprawia, że Nowy Rok zaczyna się naprawdę wyjątkowo. Jeżeli będzie to Twoje pierwsze spotkanie z Orkiestrą Księżniczek, przygotuj się na wieczór pełen emocji, wzruszeń i niezapomnianych chwil. Jeżeli byłeś już z nami wcześniej, wiesz, że Noworoczny Koncert Wiedeński to wydarzenie, którego po prostu nie można przegapić. To właśnie pierwsza część, od której rozpoczyna się muzyczny świat Orkiestry Księżniczek. Nie czekaj! Najlepsze miejsca znikają jako pierwsze.",
       "sourceName": "TZR",
       "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/orkiestra-ksiezniczek-noworoczny-koncert-wiedenski.html"
+    },
+    {
+      "id": "dk-bog-11240-galeria-pod-oknem-final-konkursu-moj-przyjaciel-wyobraznia-i-wer",
+      "title": "Galeria Pod Oknem | Finał konkursu „Mój Przyjaciel Wyobraźnia” i wernisaż wystawy",
+      "category": "Wystawa",
+      "start": "2027-01-15T16:00",
+      "end": "2027-01-15T17:00",
+      "venue": "Dom Kultury Boguszowice",
+      "description": "15 stycznia 2027 roku zapraszamy do Galerii Pod Oknem na wernisaż wystawy prac konkursowych, podczas którego będziemy mieli okazję zajrzeć do niezwykłych światów stworzonych przez dzieci i młodzież z całej Polski. Wyobraźnia nie zna granic. Nie potrzebuje instrukcji obsługi, pozwolenia dorosłych ani mapy, żeby zabrać nas w najbardziej nieprawdopodobne miejsca. Czy ma skrzydła, futro albo kilka par oczu? A może wcale nie przypomina żadnej znanej nam postaci? Odpowiedzi na te pytania poszukali uczestnicy Ogólnopolskiego Konkursu Plastycznego „MÓJ PRZYJACIEL WYOBRAŹNIA”, zorganizowanego przez Dom Kultury w Rybniku-Boguszowicach. Na wystawie zaprezentowane zostaną prace młodych twórców, którzy za pomocą rysunku, malarstwa i grafiki podjęli próbę przedstawienia czegoś, czego przecież nie da się zobaczyć ani dotknąć – własnej wyobraźni. Jedni stworzyli fantastyczne postacie, inni niezwykłe krainy, jeszcze inni spojrzeli na temat zupełnie inaczej. Bo w tym konkursie najważniejsze były oryginalność, samodzielność i odwaga w pokazywaniu własnego świata. Uroczyste rozstrzygnięcie konkursu! Wernisaż będzie również okazją do ogłoszenia wyników i wręczenia nagród laureatom Ogólnopolskiego Konkursu Plastycznego „MÓJ PRZYJACIEL WYOBRAŹNIA”. Nagrody rzeczowe i dyplomy otrzymają zdobywcy trzech pierwszych miejsc w każdej z czterech kategorii wiekowych: przedszkola (4–6 lat), klasy I–III, IV–VI oraz VII–VIII szkół podstawowych. To szczególny moment dla młodych artystów, których pomysłowość, talent i twórcza odwaga zasługują na uwagę i uznanie. Do udziału w wernisażu serdecznie zapraszamy uczestników konkursu, ich rodziny, nauczycieli, opiekunów oraz wszystkich miłośników sztuki. Bo czasem najciekawsze obrazy powstają wtedy, kiedy przestajemy pytać „czy tak można?”, a zaczynamy sprawdzać „a co, jeśli…?”. Informacje organizacyjne: Data: 15 stycznia 2027 r. (piątek), godz. 16.00 Miejsce: Galeria Pod Oknem, Dom Kultury w Rybniku-Boguszowicach Adres: Plac Pokoju 1, 44-253 Rybnik Serdecznie zapraszamy!",
+      "sourceName": "DK Boguszowice",
+      "sourceUrl": "https://dkboguszowice.pl/wydarzenie/galeria-pod-oknem-final-konkursu-moj-przyjaciel-wyobraznia-i-wernisaz-wystawy/"
     },
     {
       "id": "tzr-carrantuohill-40-lat-minelo-i-gramy-dalej",
@@ -1285,6 +1036,17 @@
       "description": "Brawurowa komedia pomyłek o miłości, ambicjach i… bardzo rodzinnych interesach.",
       "sourceName": "TZR",
       "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/krolowe-zycia.html"
+    },
+    {
+      "id": "tzr-ira-romantycznie",
+      "title": "IRA - Romantycznie",
+      "category": "Koncert",
+      "start": "2027-02-14T17:00",
+      "end": null,
+      "venue": "Teatr Ziemi Rybnickiej",
+      "description": "IRA ROMANTYCZNIE- to najnowsza trasa koncertowa jednego z najważniejszych zespołów polskiego rocka. Każdy, kto choć raz był na koncercie Iry, wie, jak magiczną i gorącą atmosferę mają ich występy. Tym razem grupa zaprezentuje delikatniejsze i bardziej liryczne oblicze. Podczas tego wyjątkowego koncertu, usłyszeć będzie można największe przeboje zespołu w zaskakujących aranżacjach. Nie zabraknie również utworów, które od lat rozgrzewają serca muzyków. Od wielu lat Ira zajmuje miejsce w czołówce najlepiej prezentujących się na żywo formacji w naszym kraju. Każdy, kto choć raz był na ich koncercie , wie, jak magiczną i gorącą atmosferę mają te występy. Warto sprawdzić osobiście jak brzmi romantyczne oblicze Iry..",
+      "sourceName": "TZR",
+      "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/ira-romantycznie.html"
     },
     {
       "id": "dk-bog-11233-scena-doroslego-widza-gola-baba-momodram-joanny-szczepkowskiej",
