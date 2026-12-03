@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-02T02:13:47",
+  "generated_at": "2026-12-03T07:09:14",
   "gtfs_url": "https://raw.githubusercontent.com/esm0x/miasto-engine/main/data/rybnik/gtfs.zip",
   "attachment_id": null,
-  "valid_from": "2026-11-21",
+  "valid_from": "2026-12-01",
   "valid_to": "2027-12-31",
   "stop_count": 622,
   "route_count": 44,
-  "sha256": "f2fecd06359347943aaf505b7d97683da390023de557c2a2de1d0d6785f64fc3",
+  "sha256": "fa6f96a564cb750c71b51d516acebb5ef2b32b50c35e837ceec3fb624705261a",
   "editions": [
-    "gtfs-kmr.zip?v=1795170722"
+    "gtfs-kmr.zip?v=1796196775"
   ],
   "failures": []
 }
