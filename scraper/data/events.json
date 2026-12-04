@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:07:26",
+  "generated_at": "2026-12-04T07:53:29",
   "sources": [
     "DK Boguszowice",
     "DK Chwałowice",
@@ -7,7 +7,7 @@
     "biletyna.pl",
     "iRybnik"
   ],
-  "count": 188,
+  "count": 181,
   "failures": [
     {
       "source": "DK Niedobczyce",
@@ -15,83 +15,6 @@
     }
   ],
   "events": [
-    {
-      "id": "bilnya-galeria-sztuki-rzeczna-202612030900",
-      "title": "Galeria Sztuki Rzeczna",
-      "category": "Wystawa",
-      "start": "2026-12-03T09:00",
-      "end": "2026-12-03T10:30",
-      "venue": "Galeria Sztuki \"Rzeczna\", Rzeczna 1",
-      "description": null,
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/wystawa/Galeria-Sztuki-Rzeczna?eid=725696#opis"
-    },
-    {
-      "id": "iryb-mlodzi-swiadomi-w-rybniku-badania-i-porady-dla-mieszkancow",
-      "title": "„Młodzi Świadomi” w Rybniku – badania i porady dla mieszkańców",
-      "category": "Impreza",
-      "start": "2026-12-03T09:00",
-      "end": null,
-      "venue": "Teatr Ziemi Rybnickiej",
-      "description": "Bezpłatne badania profilaktyczne i wiedza o zdrowiu będą tematem wydarzenia „Młodzi Świadomi”, na które zaproszeni są mieszkańcy Rybnika. Uczestnicy będą mogli sprawdzić wybrane aspekty swojego zdrowia i dowiedzieć się, gdzie szukać wsparcia. Spotkanie zaplanowano na 3 grudnia 2026 roku , w godzinach 9:00–15:00 . Wydarzenie odbędzie się przy ul. 3 Maja 29 w Rybniku . Wykłady dla uczniów szkół ponadpodstawowych zaplanowano w Teatrze Ziemi Rybnickiej . Więcej lokalnych informacji z Rybnika jest na irybnik.pl . Sprawdź też, co dzieje się w najbliższych dniach – wydarzenia i imprezy zbieramy na irybnik.pl/wydarzenie . Mieszkańcy będą mogli skorzystać z dobrowolnego, bezpłatnego i anonimowego badania przesiewowego w kierunku HIV , a także z analizy składu ciała. Na miejscu będzie można uzyskać informacje dotyczące profilaktyki, zdrowia psychicznego oraz dostępnych form pomocy.",
-      "sourceName": "iRybnik",
-      "sourceUrl": "https://irybnik.pl/wydarzenie/mlodzi-swiadomi-w-rybniku-badania-i-porady-dla-mieszkancow"
-    },
-    {
-      "id": "iryb-kiermasz-pelen-dobra-w-rybnik-plaza",
-      "title": "Kiermasz Pełen Dobra w Rybnik Plaza",
-      "category": "Impreza",
-      "start": "2026-12-03T10:00",
-      "end": null,
-      "venue": "Rybnik",
-      "description": "Kiermasz Pełen Dobra odbędzie się 3 grudnia 2026 roku w centrum handlowym Rybnik Plaza w Rybniku. Wydarzenie jest organizowane z myślą o pacjentach Klinicznego Szpitala Psychiatrycznego w Rybniku. W godzinach 10:00–18:00 na poziomie 0 będzie można obejrzeć i kupić rękodzieło, skorzystać z konsultacji psychologicznych oraz uzyskać wsparcie socjalne. Konsultacje psychologiczne zaplanowano w godzinach 12:00–15:00. Więcej lokalnych informacji z Rybnika jest na irybnik.pl . Sprawdź też, co dzieje się w najbliższych dniach – wydarzenia i imprezy zbieramy na irybnik.pl/wydarzenie . Podczas wydarzenia w Rybnik Plaza dostępne będą prace i rękodzieło. Kiermasz połączy świąteczny charakter z działaniami na rzecz pacjentów Klinicznego Szpitala Psychiatrycznego w Rybniku. Formularz wymaga JavaScriptu — napisz do nas na adres podany niżej.",
-      "sourceName": "iRybnik",
-      "sourceUrl": "https://irybnik.pl/wydarzenie/kiermasz-pelen-dobra-w-rybnik-plaza"
-    },
-    {
-      "id": "iryb-spotkanie-z-sebastianem-staszewskim-lewandowski-prawdziwy",
-      "title": "Spotkanie z Sebastianem Staszewskim. „Lewandowski. Prawdziwy”",
-      "category": "Impreza",
-      "start": "2026-12-03T18:00",
-      "end": null,
-      "venue": "Rybnik",
-      "description": "Spotkanie z publicystą sportowym Sebastianem Staszewskim odbędzie się 3 grudnia 2026 roku o godz. 18:00 w Rybniku. Wydarzenie jest skierowane do osób zainteresowanych literaturą sportową i piłką nożną. Rozmowa będzie dotyczyć książki „Lewandowski. Prawdziwy”, Roberta Lewandowskiego oraz kulis wielkiego futbolu. Spotkanie poprowadzi Marcin Mońka. Więcej lokalnych informacji z Rybnika jest na irybnik.pl . Sprawdź też, co dzieje się w najbliższych dniach – wydarzenia i imprezy zbieramy na irybnik.pl/wydarzenie . Sebastian Staszewski opowie o powstawaniu biografii „Lewandowski. Prawdziwy” oraz o jej bohaterze. Wśród tematów znajdą się wizerunek Roberta Lewandowskiego, jego sportowa ambicja i dążenie do doskonałości, a także sukces, cena sławy i próba poznania człowieka poza boiskiem. Rozmowę poprowadzi Marcin Mońka . Sebastian Staszewski jest publicystą sportowym, scenarzystą i autorem książek. Był redaktorem naczelnym TVP Sport, współpracował z największymi mediami sportowymi w Polsce i wielokrotnie relacjonował piłkarskie mistrzostwa Europy oraz mistrzostwa świata. Napisał między innymi książkę „Tajemnice Kadry” o kulisach reprezentacji Adama Nawałki oraz autobiografię Sławomira Peszki „Peszkografia”.",
-      "sourceName": "iRybnik",
-      "sourceUrl": "https://irybnik.pl/wydarzenie/spotkanie-z-sebastianem-staszewskim-lewandowski-prawdziwy"
-    },
-    {
-      "id": "iryb-rybnik-nauka-i-luzne-granie-w-warhammera-40000",
-      "title": "[RYBNIK] Nauka i luźne granie w Warhammera 40000",
-      "category": "Impreza",
-      "start": "2026-12-03T18:00",
-      "end": null,
-      "venue": "Rybnik",
-      "description": "W Rybniku odbędzie się spotkanie poświęcone nauce i swobodnej rozgrywce w Warhammera 40000. Wydarzenie jest skierowane do osób, które chcą poprowadzić armię w świecie gry i rozegrać partie przy przygotowanych stołach. Spotkanie zaplanowano na 3 grudnia 2026 roku w godzinach 18:00–21:00. Na miejscu będą dostępne profesjonalne maty, oznaczenia misji i tereny zgodne z aktualnymi formatami WTC. [RYBNIK] Nauka i luźne granie w Warhammera 40 000 — Jaskinia Trolla Więcej lokalnych informacji z Rybnika jest na irybnik.pl . Sprawdź też, co dzieje się w najbliższych dniach – wydarzenia i imprezy zbieramy na irybnik.pl/wydarzenie . Spotkanie będzie poświęcone nauce i swobodnemu graniu w Warhammera 40000. Uczestnicy będą mogli poprowadzić swoje armie w realiach mrocznego 42. millennium.",
-      "sourceName": "iRybnik",
-      "sourceUrl": "https://irybnik.pl/wydarzenie/rybnik-nauka-i-luzne-granie-w-warhammera-40000"
-    },
-    {
-      "id": "iryb-25-edycja-akcji-charytatywnej-czapka-sw-mikolaja-w-rybniku",
-      "title": "25. edycja Akcji Charytatywnej „Czapka św. Mikołaja” w Rybniku",
-      "category": "Impreza",
-      "start": "2026-12-04T00:00",
-      "end": null,
-      "venue": "Rybnik",
-      "description": "25. edycja Akcji Charytatywnej „Czapka św. Mikołaja” rozpocznie się 4 grudnia 2026 roku podczas Jarmarku u Antoniczka w Rybniku. Wolontariusze Młodzieżowej Rady Miasta będą zbierać dary dla seniorów, osób i rodzin w trudnej sytuacji, osób zagrożonych wykluczeniem społecznym oraz osób w kryzysie bezdomności. W ramach akcji można przekazać między innymi żywność z długim terminem przydatności, chemię domową, kosmetyki, zabawki i karmę dla zwierząt. Najświeższe wiadomości z Rybnika czekają na stronie głównej irybnik.pl , a koncerty, spotkania i imprezy na najbliższe dni – w kalendarzu wydarzeń . Wolontariusze będą kwestować podczas Jarmarku u Antoniczka w dniach 4–6 grudnia . Zebrane dary trafią do osób i rodzin potrzebujących wsparcia. „Czapka św. Mikołaja” w Rybniku po raz 25. Pomoc także dla zwierząt",
-      "sourceName": "iRybnik",
-      "sourceUrl": "https://irybnik.pl/wydarzenie/25-edycja-akcji-charytatywnej-czapka-sw-mikolaja-w-rybniku"
-    },
-    {
-      "id": "iryb-rybnik-w-swiatecznym-klimacie",
-      "title": "Rybnik w świątecznym klimacie",
-      "category": "Impreza",
-      "start": "2026-12-04T00:00",
-      "end": null,
-      "venue": "Bazylika św. Antoniego w Rybniku",
-      "description": "Grudniowe centrum Rybnika wypełnią świąteczne jarmarki, rodzinne atrakcje i muzyka lokalnych wykonawców. Wydarzeniom towarzyszyć będzie Festiwal Grzańca, a na fasadzie bazyliki św. Antoniego zaplanowano mapping. Wydarzenie rozpocznie się 4 grudnia 2026 roku w centrum Rybnika. Obejmie rynek, rejon bazyliki św. Antoniego, deptak i przyległe ulice. W przekazanych informacjach nie podano godziny rozpoczęcia. Więcej aktualności z Rybnika znajdziesz na stronie głównej irybnik.pl , a wydarzenia i imprezy na najbliższe dni zawsze na irybnik.pl/wydarzenie . W programie znajdą się stoiska z rękodziełem i regionalnymi produktami, a także atrakcje dla rodzin. Na wydarzeniu wystąpią lokalni muzycy. Jednym z punktów będzie mapping wyświetlany na fasadzie bazyliki św. Antoniego.",
-      "sourceName": "iRybnik",
-      "sourceUrl": "https://irybnik.pl/wydarzenie/rybnik-w-swiatecznym-klimacie"
-    },
     {
       "id": "iryb-dzien-gornika-barborka-w-zabytkowej-kopalni-ignacy-program",
       "title": "Dzień Górnika – Barbórka w Zabytkowej Kopalni Ignacy: program",
