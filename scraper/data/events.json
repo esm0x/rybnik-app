@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:53:29",
+  "generated_at": "2026-12-04T20:46:31",
   "sources": [
     "DK Boguszowice",
     "DK Chwałowice",
@@ -7,7 +7,7 @@
     "biletyna.pl",
     "iRybnik"
   ],
-  "count": 181,
+  "count": 201,
   "failures": [
     {
       "source": "DK Niedobczyce",
@@ -15,72 +15,6 @@
     }
   ],
   "events": [
-    {
-      "id": "iryb-dzien-gornika-barborka-w-zabytkowej-kopalni-ignacy-program",
-      "title": "Dzień Górnika – Barbórka w Zabytkowej Kopalni Ignacy: program",
-      "category": "Impreza",
-      "start": "2026-12-04T07:00",
-      "end": null,
-      "venue": "Rybnik",
-      "description": "Barbórka w Zabytkowej Kopalni Ignacy połączy górnicze tradycje z muzyką, śląskimi pieśniami i wspólnym świętowaniem. Choć w Ignacym nie wydobywa się już węgla, 4 grudnia zabrzmi orkiestra, odbędzie się uroczysta msza, a popołudnie wypełnią występy artystyczne. Data: 4 grudnia 2026 roku (piątek), godz. 7:00–19:00 Miejsce: Zabytkowa Kopalnia Ignacy, ul. Ignacego Mościckiego 3, 44-273 Rybnik Wstęp: wolny Codziennie nowe informacje z Rybnika publikujemy na irybnik.pl . Planujesz wolny czas? Aktualne wydarzenia i imprezy znajdziesz zawsze na irybnik.pl/wydarzenie . W programie znalazły się zarówno tradycyjne elementy Barbórki, jak i popołudniowe występy muzyczne. Zaproszeni są górnicy, ich rodziny, sąsiedzi i wszyscy mieszkańcy. Szczęść Boże!",
-      "sourceName": "iRybnik",
-      "sourceUrl": "https://irybnik.pl/wydarzenie/dzien-gornika-barborka-w-zabytkowej-kopalni-ignacy-program"
-    },
-    {
-      "id": "bilnya-galeria-sztuki-rzeczna-202612041100",
-      "title": "Galeria Sztuki Rzeczna",
-      "category": "Wystawa",
-      "start": "2026-12-04T11:00",
-      "end": "2026-12-04T12:30",
-      "venue": "Galeria Sztuki \"Rzeczna\", Rzeczna 1",
-      "description": null,
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/wystawa/Galeria-Sztuki-Rzeczna?eid=725697#opis"
-    },
-    {
-      "id": "iryb-otwarcie-lodowiska-syntetycznego-na-rynku-w-rybniku",
-      "title": "Otwarcie lodowiska syntetycznego na rynku w Rybniku",
-      "category": "Impreza",
-      "start": "2026-12-04T14:00",
-      "end": null,
-      "venue": "Rybnik",
-      "description": "Lodowisko syntetyczne na rynku w Rybniku rozpocznie działalność w piątek, 4 grudnia 2026 roku, o godz. 14:00. Z obiektu będą mogły korzystać osoby chcące jeździć na łyżwach. Lodowisko będzie czynne w dni powszednie oraz w weekendy, a wejście odbywać się będzie w 30-minutowych sesjach. Rynek w Rybniku zamieni się w taflę. Zimowa jazda rusza 4 grudnia Więcej aktualności z Rybnika znajdziesz na stronie głównej irybnik.pl , a wydarzenia i imprezy na najbliższe dni zawsze na irybnik.pl/wydarzenie . W dni powszednie lodowisko będzie czynne w godz. 14:00–21:00 , a w soboty i niedziele w godz. 10:00–21:00 . Korzystanie z obiektu odbywać się będzie w 30-minutowych sesjach .",
-      "sourceName": "iRybnik",
-      "sourceUrl": "https://irybnik.pl/wydarzenie/otwarcie-lodowiska-syntetycznego-na-rynku-w-rybniku"
-    },
-    {
-      "id": "iryb-cyberpunk-tcg-night-city-brawl-w-rybniku-nauka-i-turniej-z-p",
-      "title": "Cyberpunk TCG Night City Brawl w Rybniku. Nauka i turniej z proxami",
-      "category": "Impreza",
-      "start": "2026-12-04T16:30",
-      "end": null,
-      "venue": "Rybnik",
-      "description": "4 grudnia 2026 roku w Rybniku odbędzie się Cyberpunk TCG Night City Brawl, wydarzenie poświęcone karciance Cyberpunk. Program obejmuje naukę gry oraz turniej, w którym dozwolone będą proxy. Spotkanie rozpocznie się o godz. 16:30 przy ul. Tadeusza Kościuszki 44. Wstęp jest bezpłatny. Więcej aktualności z Rybnika znajdziesz na stronie głównej irybnik.pl , a wydarzenia i imprezy na najbliższe dni zawsze na irybnik.pl/wydarzenie . Turniej będzie rozgrywany w formacie BO3 , a uczestnicy będą mogli korzystać z proxy. Każda osoba biorąca udział otrzyma Night City Brawl Pack . Nagrodą za pierwsze miejsce będzie Champion Pack . Formularz wymaga JavaScriptu — napisz do nas na adres podany niżej.",
-      "sourceName": "iRybnik",
-      "sourceUrl": "https://irybnik.pl/wydarzenie/cyberpunk-tcg-night-city-brawl-w-rybniku-nauka-i-turniej-z-proxami"
-    },
-    {
-      "id": "dk-chw-koncert-koledowy-studia-wokalnego-20261204",
-      "title": "Koncert kolędowy studia wokalnego",
-      "category": "Koncert",
-      "start": "2026-12-04T17:00",
-      "end": null,
-      "venue": "Dom Kultury Rybnik-Chwałowice",
-      "description": "W piątek 4 grudnia 2026 r. o 17:00 zapraszamy na \"Koncert kolędowy Studia Wokalnego\". Wstęp wolny.",
-      "sourceName": "DK Chwałowice",
-      "sourceUrl": "https://www.dkchwalowice.pl/?news=52573"
-    },
-    {
-      "id": "iryb-rybnik-final-fantasy-tcg-pokaz-gry-nauki-i-luzne-granie",
-      "title": "[RYBNIK] Final Fantasy TCG - Pokaz gry, nauki i luźne granie",
-      "category": "Impreza",
-      "start": "2026-12-04T17:00",
-      "end": null,
-      "venue": "Rybnik",
-      "description": "W Rybniku odbędzie się spotkanie poświęcone karciance Final Fantasy TCG, obejmujące pokaz gry, naukę zasad i rozgrywki demonstracyjne. Wydarzenie jest przeznaczone także dla osób, które dopiero poznają tę grę. Spotkanie zaplanowano na 4 grudnia 2026 roku (piątek) w godzinach 17:00–21:00 . Final Fantasy TCG w Rybniku: pokaz gry, nauka zasad i luźne granie Codziennie nowe informacje z Rybnika publikujemy na irybnik.pl . Planujesz wolny czas? Aktualne wydarzenia i imprezy znajdziesz zawsze na irybnik.pl/wydarzenie . W programie spotkania w Rybniku przewidziano pokaz Final Fantasy TCG oraz naukę zasad. Uczestnicy będą mogli wziąć udział w rozgrywkach demonstracyjnych i luźnym graniu.",
-      "sourceName": "iRybnik",
-      "sourceUrl": "https://irybnik.pl/wydarzenie/rybnik-final-fantasy-tcg-pokaz-gry-nauki-i-luzne-granie"
-    },
     {
       "id": "iryb-santorini-grecka-biesiada-barborkowa-w-rybniku",
       "title": "Santorini - Grecka Biesiada Barbórkowa w Rybniku",
@@ -108,7 +42,7 @@
       "title": "Rybnik – Selfie, czyli miłość na pstryk!",
       "category": "Impreza",
       "start": "2026-12-04T19:00",
-      "end": "2026-12-04T20:30",
+      "end": null,
       "venue": "Teatr Ziemi Rybnickiej",
       "description": "4 grudnia 2026 roku w Teatrze Ziemi Rybnickiej odbędzie się komedia „Selfie, czyli miłość na pstryk!”. Spektakl opowiada o samotnych rodzicach i ich dorosłych dzieciach, których perypetie związane z randkowaniem prowadzą do serii nieporozumień. Wydarzenie jest propozycją dla osób zainteresowanych komedią o relacjach, uprzedzeniach i świecie randek online. Wystąpią między innymi Magdalena Stużyńska, Krystian Wieczorkowski i Michał Królikowski. Codziennie nowe informacje z Rybnika publikujemy na irybnik.pl . Planujesz wolny czas? Aktualne wydarzenia i imprezy znajdziesz zawsze na irybnik.pl/wydarzenie . Akcja komedii rozgrywa się wśród mieszkańców sąsiadujących mieszkań na wielkim blokowisku. Brygida, samotna matka i zdecydowana singielka, oraz Gerard, ojciec rozczarowany dotychczasowymi relacjami z kobietami, próbują wpływać na życie uczuciowe swoich dorosłych dzieci. Ich plany prowadzą do internetowych nieporozumień, które komplikują relacje między obiema rodzinami. Julia, córka Brygidy, ma trzydzieści lat, woli książki od Facebooka i nigdy nie zrobiła sobie selfie. Z kolei Gerard chce pomóc synowi odnaleźć miłość. Zderzenie ich rodzicielskich pomysłów z randkowaniem online uruchamia komiczną serię pomyłek i konfrontuje bohaterów z własnymi stereotypami.",
       "sourceName": "iRybnik",
@@ -775,6 +709,17 @@
       "sourceUrl": "https://irybnik.pl/wydarzenie/podaruj-dzieciom-rodzinne-swieta-w-rybniku"
     },
     {
+      "id": "iryb-co-jak-i-gdzie-konferencja-o-mlodziezy-w-instytucji-kultury",
+      "title": "„Co, jak i gdzie?” – konferencja o młodzieży w instytucji kultury w Rybniku",
+      "category": "Impreza",
+      "start": "2026-12-11T10:00",
+      "end": null,
+      "venue": "Powiatowa i Miejska Biblioteka Publiczna w Rybniku",
+      "description": "11 grudnia 2026 roku w Powiatowej i Miejskiej Bibliotece Publicznej im. Konstantego Prusa w Rybniku odbędzie się konferencja „Co, jak i gdzie? Młodzież w instytucji kultury”. Spotkanie jest skierowane szczególnie do pracowników zaprzyjaźnionych bibliotek z regionu. W programie znalazły się wystąpienie dr Olgi Napiontek oraz dwa panele dyskusyjne z udziałem praktyków i młodych osób. Jak biblioteki mogą lepiej trafiać do młodych? Rybnik zaprasza na rozmowę Więcej lokalnych informacji z Rybnika jest na irybnik.pl . Sprawdź też, co dzieje się w najbliższych dniach – wydarzenia i imprezy zbieramy na irybnik.pl/wydarzenie . Konferencja będzie poświęcona tworzeniu i promowaniu wydarzeń dla młodzieży w instytucjach kultury. Odbędzie się w ramach projektu „Bookstagram. Biblioteka dla młodych”.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/co-jak-i-gdzie-konferencja-o-mlodziezy-w-instytucji-kultury-w-rybniku"
+    },
+    {
       "id": "bilnya-galeria-sztuki-rzeczna-202612111100",
       "title": "Galeria Sztuki Rzeczna",
       "category": "Wystawa",
@@ -1358,6 +1303,17 @@
       "sourceUrl": "https://irybnik.pl/wydarzenie/noc-after-dark-sobota-18-w-rybniku"
     },
     {
+      "id": "bilnya-galeria-sztuki-rzeczna-202612201100",
+      "title": "Galeria Sztuki Rzeczna",
+      "category": "Wystawa",
+      "start": "2026-12-20T11:00",
+      "end": "2026-12-20T12:30",
+      "venue": "Galeria Sztuki \"Rzeczna\", Rzeczna 1",
+      "description": null,
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/wystawa/Galeria-Sztuki-Rzeczna?eid=726903#opis"
+    },
+    {
       "id": "tzr-najdrozszy-122026",
       "title": "Najdroższy",
       "category": "Spektakl",
@@ -1897,15 +1853,15 @@
       "sourceUrl": "https://dkboguszowice.pl/wydarzenie/koncert-noworoczny-w-parafii-pw-swietego-jozefa-w-klokocinie/"
     },
     {
-      "id": "tzr-krolowe-zycia",
+      "id": "bilnya-krolowe-zycia-202701311530",
       "title": "Królowe życia",
       "category": "Spektakl",
       "start": "2027-01-31T15:30",
-      "end": "2027-01-31T18:30",
-      "venue": "Teatr Ziemi Rybnickiej",
-      "description": "Brawurowa komedia pomyłek o miłości, ambicjach i… bardzo rodzinnych interesach.",
-      "sourceName": "TZR",
-      "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/krolowe-zycia.html"
+      "end": "2027-01-31T17:00",
+      "venue": "Teatr Ziemi Rybnickiej, ul. Plac Teatralny im. Kazimierza Kutza 1",
+      "description": "🎭 Brawurowa komedia pomyłek o miłości i biznesie! Dwaj wspólnicy chcą sprzedać firmę Niemcom, ale żony mają inne plany... 😂 Seria nieporozumień zmienia nudne małżonki w pewne siebie kobiety fatalne! 💃 Porcja śmiechu gwarantowana! ✨.",
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/spektakl/Krolowe-zycia?eid=720311#opis"
     },
     {
       "id": "dk-bog-11249-koncert-noworoczny-w-parafii-pw-sw-anny-w-swierklanach",
@@ -1934,22 +1890,66 @@
       "title": "Mietek Szcześniak - Czarno na białym",
       "category": "Koncert",
       "start": "2027-02-12T19:00",
-      "end": null,
+      "end": "2027-02-12T20:30",
       "venue": "Teatr Ziemi Rybnickiej",
       "description": "Koncert, który czarno na białym pokazuje, że Mietek Szcześniak cały czas jest w doskonałej wokalnej formie. Czego można się spodziewać? Szlachetnego popu harmonijnie łączącego się z elementami jazzu, soulu oraz motywami folkowymi. A do tego zespół instrumentalny, subtelna gra świateł… krótko mówiąc: widowisko!",
       "sourceName": "TZR",
       "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/mietek-szczesniak-czarno-na-bialym.html"
     },
     {
+      "id": "bilnya-marcin-zbigniew-wojciech-bez-nazwisk-prosze-202702122015",
+      "title": "Marcin Zbigniew Wojciech - \"Bez nazwisk proszę\"",
+      "category": "Kabaret",
+      "start": "2027-02-12T20:15",
+      "end": "2027-02-12T21:45",
+      "venue": "inoWino Świerklaniec, Jana III Sobieskiego 9",
+      "description": "🎤 Marcin Zbigniew Wojciech – mistrz humoru z 36 MLN wyświetleń na YouTube! Błyskotliwe żarty, celne puenty i energia, która rozbawi Cię do łez. 😂🔥 Nie przegap tego show i baw się na żywo! 🎟️🎭.",
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/stand-up/Marcin-Zbigniew-Wojciech/Bez-nazwisk-prosze?eid=727998#opis"
+    },
+    {
+      "id": "bilnya-historie-milosne-202702131600",
+      "title": "Historie miłosne",
+      "category": "Spektakl",
+      "start": "2027-02-13T16:00",
+      "end": "2027-02-13T17:30",
+      "venue": "Teatr Ziemi Rybnickiej, ul. Plac Teatralny im. Kazimierza Kutza 1",
+      "description": "❤️ Trzy pary, trzy etapy miłości i spotkanie, które nie jest przypadkowe. Błyskotliwa komedia o związkach, błędach i bliskości bawi, zaskakuje i przypomina, co naprawdę liczy się w relacjach. 🎭✨.",
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/spektakl/Historie-milosne?eid=726009#opis"
+    },
+    {
       "id": "tzr-ira-romantycznie",
       "title": "IRA - Romantycznie",
       "category": "Koncert",
       "start": "2027-02-14T17:00",
-      "end": null,
+      "end": "2027-02-14T18:30",
       "venue": "Teatr Ziemi Rybnickiej",
       "description": "IRA ROMANTYCZNIE- to najnowsza trasa koncertowa jednego z najważniejszych zespołów polskiego rocka. Każdy, kto choć raz był na koncercie Iry, wie, jak magiczną i gorącą atmosferę mają ich występy. Tym razem grupa zaprezentuje delikatniejsze i bardziej liryczne oblicze. Podczas tego wyjątkowego koncertu, usłyszeć będzie można największe przeboje zespołu w zaskakujących aranżacjach. Nie zabraknie również utworów, które od lat rozgrzewają serca muzyków. Od wielu lat Ira zajmuje miejsce w czołówce najlepiej prezentujących się na żywo formacji w naszym kraju. Każdy, kto choć raz był na ich koncercie , wie, jak magiczną i gorącą atmosferę mają te występy. Warto sprawdzić osobiście jak brzmi romantyczne oblicze Iry..",
       "sourceName": "TZR",
       "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/ira-romantycznie.html"
+    },
+    {
+      "id": "bilnya-ai-love-you-czyli-terapia-malzenska-xxi-wieku-202702192000",
+      "title": "\"AI LOVE YOU\" - czyli terapia małżeńska XXI wieku",
+      "category": "Spektakl",
+      "start": "2027-02-19T20:00",
+      "end": "2027-02-19T21:20",
+      "venue": "Dom Kultury w Rybniku - Chwałowicach, ul. 1 Maja 91B",
+      "description": null,
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/spektakl/AI-LOVE-YOU-czyli-terapia-malzenska-XXI-wieku?eid=719244#opis"
+    },
+    {
+      "id": "bilnya-sztywny-pal-azji-202702262000",
+      "title": "Sztywny Pal Azji",
+      "category": "Koncert",
+      "start": "2027-02-26T20:00",
+      "end": "2027-02-26T21:30",
+      "venue": "Klub Odyseja, Raciborska 9",
+      "description": "🎤 Koncert legendarnej grupy Sztywny Pal Azji - nie przegap tego niezapomnianego wydarzenia muzycznego! Kup bilet już teraz! 🎶🎸.",
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/koncert/Sztywny-Pal-Azji?eid=722959#opis"
     },
     {
       "id": "dk-bog-11233-scena-doroslego-widza-gola-baba-momodram-joanny-szczepkowskiej",
@@ -1967,7 +1967,7 @@
       "title": "Między łóżkami",
       "category": "Spektakl",
       "start": "2027-03-02T19:00",
-      "end": null,
+      "end": "2027-03-02T20:30",
       "venue": "Teatr Ziemi Rybnickiej",
       "description": "„Między łóżkami” to pełna humoru komedia o seksie, miłości i małomiasteczkowym życiu. Spektakl w reżyserii Artura Barcisia nieprzerwanie od premiery w 2015 roku cieszy się popularnością i przyciąga do teatru tłumy widzów. Za produkcję odpowiedzialny jest Teatr Gudejko, znany z takich przebojów jak „Nerwica natręctw”, „Goło i wesoło” i „Berek, czyli upiór w moherze”.",
       "sourceName": "TZR",
@@ -1996,15 +1996,235 @@
       "sourceUrl": "https://dkboguszowice.pl/wydarzenie/dzien-kobiet-z-joanna-koroniewska-i-maciejem-dowborem-2/"
     },
     {
+      "id": "bilnya-babski-comber-2027-niedobczyce-202704021800",
+      "title": "Babski Comber 2027 Niedobczyce",
+      "category": "Kabaret",
+      "start": "2027-04-02T18:00",
+      "end": "2027-04-02T21:00",
+      "venue": "Dom Kultury Niedobczyce w Rybniku - Sala widowiskowa, ul. Barbary 23",
+      "description": null,
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/kabaret/Babski-Comber-2027-Dom-Kultury-Niedobczyce?eid=721514#opis"
+    },
+    {
+      "id": "bilnya-michal-bajor-jeszcze-202704021900",
+      "title": "Michał Bajor - \"JESZCZE...\"",
+      "category": "Koncert",
+      "start": "2027-04-02T19:00",
+      "end": "2027-04-02T20:30",
+      "venue": "Teatr Ziemi Rybnickiej, ul. Plac Teatralny im. Kazimierza Kutza 1",
+      "description": "🎤 Michał Bajor zaprasza na koncert „JESZCZE...” – wieczór pełen muzycznych emocji, wzruszeń, humoru i zaskakujących interpretacji! Usłysz najnowsze utwory artysty oraz dobrze znane przeboje. ✨.",
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/koncert/Michal-Bajor/Jeszcze?eid=726558#opis"
+    },
+    {
+      "id": "bilnya-babski-comber-2027-niedobczyce-202704031800",
+      "title": "Babski Comber 2027 Niedobczyce",
+      "category": "Kabaret",
+      "start": "2027-04-03T18:00",
+      "end": "2027-04-03T21:00",
+      "venue": "Dom Kultury Niedobczyce w Rybniku - Sala widowiskowa, ul. Barbary 23",
+      "description": null,
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/kabaret/Babski-Comber-2027-Dom-Kultury-Niedobczyce?eid=721516#opis"
+    },
+    {
       "id": "tzr-gra-w-randki-komedia-petera-quiltera",
       "title": "Gra w randki. Komedia Petera Quiltera",
       "category": "Spektakl",
       "start": "2027-04-04T15:30",
-      "end": null,
+      "end": "2027-04-04T17:00",
       "venue": "Teatr Ziemi Rybnickiej",
       "description": "Czy po trzydziestu latach małżeństwa można jeszcze nauczyć się randkowania? Richard i Julia postanowili to sprawdzić. Niedawno się rozwiedli, ale wciąż pozostają przyjaciółmi i… wzajemnie pomagają sobie znaleźć nowych partnerów. Brzmi rozsądnie? Być może. W praktyce okazuje się jednak, że miłość, sentyment i randki w ciemno potrafią stworzyć mieszankę wybuchową!",
       "sourceName": "TZR",
       "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/gra-w-randki-komedia-petera-quiltera.html"
+    },
+    {
+      "id": "bilnya-babski-comber-2027-niedobczyce-202704041800",
+      "title": "Babski Comber 2027 Niedobczyce",
+      "category": "Kabaret",
+      "start": "2027-04-04T18:00",
+      "end": "2027-04-04T21:00",
+      "venue": "Dom Kultury Niedobczyce w Rybniku - Sala widowiskowa, ul. Barbary 23",
+      "description": null,
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/kabaret/Babski-Comber-2027-Dom-Kultury-Niedobczyce?eid=721553#opis"
+    },
+    {
+      "id": "bilnya-babski-comber-2027-niedobczyce-202704081800",
+      "title": "Babski Comber 2027 Niedobczyce",
+      "category": "Kabaret",
+      "start": "2027-04-08T18:00",
+      "end": "2027-04-08T21:00",
+      "venue": "Dom Kultury Niedobczyce w Rybniku - Sala widowiskowa, ul. Barbary 23",
+      "description": null,
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/kabaret/Babski-Comber-2027-Dom-Kultury-Niedobczyce?eid=721556#opis"
+    },
+    {
+      "id": "bilnya-babski-comber-2027-niedobczyce-202704091800",
+      "title": "Babski Comber 2027 Niedobczyce",
+      "category": "Kabaret",
+      "start": "2027-04-09T18:00",
+      "end": "2027-04-09T21:00",
+      "venue": "Dom Kultury Niedobczyce w Rybniku - Sala widowiskowa, ul. Barbary 23",
+      "description": null,
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/kabaret/Babski-Comber-2027-Dom-Kultury-Niedobczyce?eid=721517#opis"
+    },
+    {
+      "id": "bilnya-babski-comber-2027-niedobczyce-202704101800",
+      "title": "Babski Comber 2027 Niedobczyce",
+      "category": "Kabaret",
+      "start": "2027-04-10T18:00",
+      "end": "2027-04-10T21:00",
+      "venue": "Dom Kultury Niedobczyce w Rybniku - Sala widowiskowa, ul. Barbary 23",
+      "description": null,
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/kabaret/Babski-Comber-2027-Dom-Kultury-Niedobczyce?eid=721519#opis"
+    },
+    {
+      "id": "bilnya-babski-comber-2027-niedobczyce-202704111800",
+      "title": "Babski Comber 2027 Niedobczyce",
+      "category": "Kabaret",
+      "start": "2027-04-11T18:00",
+      "end": "2027-04-11T21:00",
+      "venue": "Dom Kultury Niedobczyce w Rybniku - Sala widowiskowa, ul. Barbary 23",
+      "description": null,
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/kabaret/Babski-Comber-2027-Dom-Kultury-Niedobczyce?eid=721559#opis"
+    },
+    {
+      "id": "bilnya-bartosz-gajda-po-lecie-stand-up-nowy-program-202704121900",
+      "title": "Bartosz Gajda - \"PO LECIE\" - stand up NOWY PROGRAM",
+      "category": "Kabaret",
+      "start": "2027-04-12T19:00",
+      "end": "2027-04-12T20:30",
+      "venue": "inoWino Świerklaniec, Jana III Sobieskiego 9",
+      "description": "😂⏳ Czas leci jak szalony? To idealny moment na solidną dawkę śmiechu! Bartosz Gajda wraca z nowym stand-upem – inteligentny humor, absurd i zero zbędnych wulgaryzmów. Przyjdź i pośmiej się z życia, zanim znów przyspieszy 🎤✨🎟️.",
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/stand-up/Bartosz-Gajda/po-lecie?eid=713645#opis"
+    },
+    {
+      "id": "bilnya-babski-comber-2027-niedobczyce-202704161800",
+      "title": "Babski Comber 2027 Niedobczyce",
+      "category": "Kabaret",
+      "start": "2027-04-16T18:00",
+      "end": "2027-04-16T21:00",
+      "venue": "Dom Kultury Niedobczyce w Rybniku - Sala widowiskowa, ul. Barbary 23",
+      "description": null,
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/kabaret/Babski-Comber-2027-Dom-Kultury-Niedobczyce?eid=721520#opis"
+    },
+    {
+      "id": "bilnya-babski-comber-2027-niedobczyce-202704171800",
+      "title": "Babski Comber 2027 Niedobczyce",
+      "category": "Kabaret",
+      "start": "2027-04-17T18:00",
+      "end": "2027-04-17T21:00",
+      "venue": "Dom Kultury Niedobczyce w Rybniku - Sala widowiskowa, ul. Barbary 23",
+      "description": null,
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/kabaret/Babski-Comber-2027-Dom-Kultury-Niedobczyce?eid=721530#opis"
+    },
+    {
+      "id": "bilnya-babski-comber-2027-niedobczyce-202704181800",
+      "title": "Babski Comber 2027 Niedobczyce",
+      "category": "Kabaret",
+      "start": "2027-04-18T18:00",
+      "end": "2027-04-18T21:00",
+      "venue": "Dom Kultury Niedobczyce w Rybniku - Sala widowiskowa, ul. Barbary 23",
+      "description": null,
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/kabaret/Babski-Comber-2027-Dom-Kultury-Niedobczyce?eid=721560#opis"
+    },
+    {
+      "id": "bilnya-babski-comber-2027-niedobczyce-202704231800",
+      "title": "Babski Comber 2027 Niedobczyce",
+      "category": "Kabaret",
+      "start": "2027-04-23T18:00",
+      "end": "2027-04-23T21:00",
+      "venue": "Dom Kultury Niedobczyce w Rybniku - Sala widowiskowa, ul. Barbary 23",
+      "description": null,
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/kabaret/Babski-Comber-2027-Dom-Kultury-Niedobczyce?eid=721532#opis"
+    },
+    {
+      "id": "bilnya-babski-comber-2027-niedobczyce-202704241800",
+      "title": "Babski Comber 2027 Niedobczyce",
+      "category": "Kabaret",
+      "start": "2027-04-24T18:00",
+      "end": "2027-04-24T21:00",
+      "venue": "Dom Kultury Niedobczyce w Rybniku - Sala widowiskowa, ul. Barbary 23",
+      "description": null,
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/kabaret/Babski-Comber-2027-Dom-Kultury-Niedobczyce?eid=721534#opis"
+    },
+    {
+      "id": "bilnya-babski-comber-2027-niedobczyce-202704251800",
+      "title": "Babski Comber 2027 Niedobczyce",
+      "category": "Kabaret",
+      "start": "2027-04-25T18:00",
+      "end": "2027-04-25T21:00",
+      "venue": "Dom Kultury Niedobczyce w Rybniku - Sala widowiskowa, ul. Barbary 23",
+      "description": null,
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/kabaret/Babski-Comber-2027-Dom-Kultury-Niedobczyce?eid=721568#opis"
+    },
+    {
+      "id": "bilnya-babski-comber-2027-niedobczyce-202704281800",
+      "title": "Babski Comber 2027 Niedobczyce",
+      "category": "Kabaret",
+      "start": "2027-04-28T18:00",
+      "end": "2027-04-28T21:00",
+      "venue": "Dom Kultury Niedobczyce w Rybniku - Sala widowiskowa, ul. Barbary 23",
+      "description": null,
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/kabaret/Babski-Comber-2027-Dom-Kultury-Niedobczyce?eid=721576#opis"
+    },
+    {
+      "id": "bilnya-babski-comber-2027-niedobczyce-202704291800",
+      "title": "Babski Comber 2027 Niedobczyce",
+      "category": "Kabaret",
+      "start": "2027-04-29T18:00",
+      "end": "2027-04-29T21:00",
+      "venue": "Dom Kultury Niedobczyce w Rybniku - Sala widowiskowa, ul. Barbary 23",
+      "description": null,
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/kabaret/Babski-Comber-2027-Dom-Kultury-Niedobczyce?eid=721579#opis"
+    },
+    {
+      "id": "bilnya-babski-comber-2027-niedobczyce-202704301800",
+      "title": "Babski Comber 2027 Niedobczyce",
+      "category": "Kabaret",
+      "start": "2027-04-30T18:00",
+      "end": "2027-04-30T21:00",
+      "venue": "Dom Kultury Niedobczyce w Rybniku - Sala widowiskowa, ul. Barbary 23",
+      "description": null,
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/kabaret/Babski-Comber-2027-Dom-Kultury-Niedobczyce?eid=721536#opis"
+    },
+    {
+      "id": "bilnya-kabaret-paranienormalni-w-nowym-programie-2027-202710091600",
+      "title": "Kabaret Paranienormalni - w nowym programie 2027",
+      "category": "Kabaret",
+      "start": "2027-10-09T16:00",
+      "end": "2027-10-09T17:30",
+      "venue": "Dom Kultury w Rybniku Boguszowicach, Plac Pokoju 1",
+      "description": null,
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/kabaret/Kabaret-Paranienormalni/w-nowym-programie?eid=718872#opis"
+    },
+    {
+      "id": "bilnya-nutkosfera-cezik-dzieciom-202712031700",
+      "title": "NutkoSfera - CeZik dzieciom",
+      "category": "DlaDzieci",
+      "start": "2027-12-03T17:00",
+      "end": "2027-12-03T18:20",
+      "venue": "Dom Kultury w Rybniku Boguszowicach, Plac Pokoju 1",
+      "description": "🪐Aby poznać lepiej duże i \"Małe ciała niebieskie\"🚀 oraz dowiedzieć się, czemu samolot lata, statek pływa, Słońce świeci a głowa myśli, spotkaj się z nami podczas wyjątkowego koncertu👨🏻‍🚀 Zabierz ze sobą uśmiech i dołącz do wspólnej zabawy! 👉🏻🎫.",
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/dla-dzieci/NutkoSfera-Cezik-dzieciom?eid=676715#opis"
     }
   ]
 }
