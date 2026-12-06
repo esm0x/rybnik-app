@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T07:42:46",
-  "count": 60,
+  "generated_at": "2026-12-05T20:28:12",
+  "count": 68,
   "failures": [],
   "teams": [
     {
@@ -859,6 +859,22 @@
       "url": null
     },
     {
+      "id": "row-kobiety-2027-04-10-rio-pielgrzymowice-k",
+      "teamId": "row-kobiety",
+      "competition": "Kolejka 10",
+      "date": "2027-04-10",
+      "time": null,
+      "home": "Rio Pielgrzymowice (k)",
+      "away": "ROW Rybnik (k)",
+      "isHome": false,
+      "homeScore": null,
+      "awayScore": null,
+      "scoreNote": null,
+      "status": "SCHEDULED",
+      "stage": "REGULAR",
+      "url": null
+    },
+    {
       "id": "row-1964-2027-04-17-stal-brzeg",
       "teamId": "row-1964",
       "competition": "III liga, Kolejka 27",
@@ -875,6 +891,22 @@
       "url": null
     },
     {
+      "id": "row-kobiety-2027-04-17-tecza-wielowies-k",
+      "teamId": "row-kobiety",
+      "competition": "Kolejka 11",
+      "date": "2027-04-17",
+      "time": null,
+      "home": "ROW Rybnik (k)",
+      "away": "Tęcza Wielowieś (k)",
+      "isHome": true,
+      "homeScore": null,
+      "awayScore": null,
+      "scoreNote": null,
+      "status": "SCHEDULED",
+      "stage": "REGULAR",
+      "url": null
+    },
+    {
       "id": "row-1964-2027-04-24-lks-goczalkowice-zdroj",
       "teamId": "row-1964",
       "competition": "III liga, Kolejka 28",
@@ -883,6 +915,22 @@
       "home": "ROW 1964 Rybnik",
       "away": "LKS Goczałkowice Zdrój",
       "isHome": true,
+      "homeScore": null,
+      "awayScore": null,
+      "scoreNote": null,
+      "status": "SCHEDULED",
+      "stage": "REGULAR",
+      "url": null
+    },
+    {
+      "id": "row-kobiety-2027-04-24-swd-wodzislaw-slaski-k",
+      "teamId": "row-kobiety",
+      "competition": "Kolejka 12",
+      "date": "2027-04-24",
+      "time": null,
+      "home": "SWD Wodzisław Śląski (k)",
+      "away": "ROW Rybnik (k)",
+      "isHome": false,
       "homeScore": null,
       "awayScore": null,
       "scoreNote": null,
@@ -923,6 +971,22 @@
       "url": null
     },
     {
+      "id": "row-kobiety-2027-05-08-tygryski-swietochlowice-k",
+      "teamId": "row-kobiety",
+      "competition": "Kolejka 13",
+      "date": "2027-05-08",
+      "time": null,
+      "home": "Tygryski Świętochłowice (k)",
+      "away": "ROW Rybnik (k)",
+      "isHome": false,
+      "homeScore": null,
+      "awayScore": null,
+      "scoreNote": null,
+      "status": "SCHEDULED",
+      "stage": "REGULAR",
+      "url": null
+    },
+    {
       "id": "row-1964-2027-05-12-polonia-nysa",
       "teamId": "row-1964",
       "competition": "III liga, Kolejka 31",
@@ -955,6 +1019,22 @@
       "url": null
     },
     {
+      "id": "row-kobiety-2027-05-15-plomien-kuznica-marianowa-czestochowa-k",
+      "teamId": "row-kobiety",
+      "competition": "Kolejka 14",
+      "date": "2027-05-15",
+      "time": null,
+      "home": "ROW Rybnik (k)",
+      "away": "Płomień Kuźnica Marianowa (Częstochowa) (k)",
+      "isHome": true,
+      "homeScore": null,
+      "awayScore": null,
+      "scoreNote": null,
+      "status": "SCHEDULED",
+      "stage": "REGULAR",
+      "url": null
+    },
+    {
       "id": "row-1964-2027-05-22-mks-kluczbork",
       "teamId": "row-1964",
       "competition": "III liga, Kolejka 33",
@@ -971,6 +1051,22 @@
       "url": null
     },
     {
+      "id": "row-kobiety-2027-05-22-rekord-ii-bielsko-biala-k",
+      "teamId": "row-kobiety",
+      "competition": "Kolejka 15",
+      "date": "2027-05-22",
+      "time": null,
+      "home": "Rekord II Bielsko-Biała (k)",
+      "away": "ROW Rybnik (k)",
+      "isHome": false,
+      "homeScore": null,
+      "awayScore": null,
+      "scoreNote": null,
+      "status": "SCHEDULED",
+      "stage": "REGULAR",
+      "url": null
+    },
+    {
       "id": "row-1964-2027-05-29-miedz-ii-legnica",
       "teamId": "row-1964",
       "competition": "III liga, Kolejka 34",
@@ -978,6 +1074,38 @@
       "time": null,
       "home": "ROW 1964 Rybnik",
       "away": "Miedź II Legnica",
+      "isHome": true,
+      "homeScore": null,
+      "awayScore": null,
+      "scoreNote": null,
+      "status": "SCHEDULED",
+      "stage": "REGULAR",
+      "url": null
+    },
+    {
+      "id": "row-kobiety-2027-06-05-wisla-skoczow-k",
+      "teamId": "row-kobiety",
+      "competition": "Kolejka 17",
+      "date": "2027-06-05",
+      "time": null,
+      "home": "Wisła Skoczów (k)",
+      "away": "ROW Rybnik (k)",
+      "isHome": false,
+      "homeScore": null,
+      "awayScore": null,
+      "scoreNote": null,
+      "status": "SCHEDULED",
+      "stage": "REGULAR",
+      "url": null
+    },
+    {
+      "id": "row-kobiety-2027-06-12-ap-ii-zory-k",
+      "teamId": "row-kobiety",
+      "competition": "Kolejka 18",
+      "date": "2027-06-12",
+      "time": null,
+      "home": "ROW Rybnik (k)",
+      "away": "AP II Żory (k)",
       "isHome": true,
       "homeScore": null,
       "awayScore": null,
