@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T20:29:20",
+  "generated_at": "2026-12-07T08:02:01",
   "count": 120,
   "failures": [
     {
@@ -8,6 +8,76 @@
     }
   ],
   "items": [
+    {
+      "id": "86d048eed2c4a2c4fda853ddca182e0041b1f208",
+      "title": "Gołoledź na Śląsku. Synoptycy ponownie ostrzegają przed marznącymi opadami",
+      "summary": "Przed marznącymi opadami ostrzegają kolejny raz synoptycy. Wydali ostrzeżenie pierwszego stopnia dotyczące całego województwa śląskiego. Obowiązuje ono już od wczoraj, a niebezpieczne zjawisko może utrzymywać się do godziny 15:00 dzisiaj.",
+      "link": "https://www.radio90.pl/gololedz-na-slasku-synoptycy-ponownie-ostrzegaja-przed-marznacymi-opadami.html",
+      "published": "2026-12-07T06:12",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "ALERT"
+    },
+    {
+      "id": "b4956bc99bb85510bef657e5d1661dfb0032c710",
+      "title": "Mikołaje opanowały ulice Rybnika! Za nami II Bieg Mikołajkowy z Iluminacjami (foto)",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVUtmanIyOGZmTk9EaWFWc1BHNlZtVnhybTBYaUw3WlE4VXRNR2tlajB4eVVXSG9kMGFSZzVTWXp4TXNKZGZSckZVWWg5a0lpWjhTV09yS0pLOVA1bUx1YUUxaFRJWnlsak5XVHhkaVVGSzRQWmtyOEhHbXhFbzVPRmF6NnpYZ1JmbEZpUjZCVjRLNkk1NjFsVEFGZi1WOTVhOEtkZGIzWThEYTlHQzB5QXB2ZDIzZnI4RG4xUFNTZUctZkFlenROZGRXTHlOdjFGSFVaOTNWcw?oc=5",
+      "published": "2026-12-07T00:47",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "c73f7b3998d4f3a4a1883804211be9d0cd483857",
+      "title": "Co powstaje za zamkniętą bramą w Bziu?",
+      "summary": "Pod wysokim dachem dawnej hali przemysłowej w Bziu nie słychać huku maszyn. Zamiast tego nad betonową posadzką krążą drony, między przeszkodami ścigają się modele samochodów, a operator siedzący w fotelu z kierownicą steruje pojazdem znajdującym się gdzie indziej. To nietypowe miejsce ma łączyć…",
+      "link": "https://jastrzebieonline.pl/wiadomosci/252670-co-powstaje-za-zamknieta-brama-w-bziu.html",
+      "published": "2026-12-06T23:59",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "cfc4358b9e84037e9e94d1fdb196f43135fa1147",
+      "title": "wiadomości, baza firm i ogłoszenia • Portal",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92ei1ZdWQwUDJRM2E5OW1UZ2hHTzFnaktfSzBOOFFONWd5cFlKdHhBZVVTSFNrR01iOFJha2wwWkNTWnE0T01pZ3NGUWgtMVV5M2dpREdxWWNILXBBRVVYb1p3TlFZYTduTENPWDhjYjZoVXlQNU93UjFfdw?oc=5",
+      "published": "2026-12-06T23:05",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "a1187030b135425a54122ad5132bb1d68b102403",
+      "title": "Futsal wrócił do Wodzisławia. Emocje, kibice i 19 bramek w meczu Interu z Rozbarkiem [ZDJĘCIA]",
+      "summary": "Futsal w Wodzisławiu Śląskim przyciągnął kibiców. Około 50 osób oglądało spotkanie Poltent Interu Krostoszowice z GKS-em Rozbark Bytom, w którym nie brakowało bramek i sportowych emocji. Gospodarze przegrali 8:11, ale tego dnia ważne było nie tylko końcowe rozstrzygnięcie.",
+      "link": "https://sport.nowiny.pl/sport/252680-futsal-wrocil-do-wodzislawia-emocje-kibice-i-19-bramek-w-meczu-interu-z-rozbarkiem-zdjecia.html",
+      "published": "2026-12-06T21:50",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "c706ec095ebf2d034c16aa7bfa066fc6edb25c18",
+      "title": "732 osoby na mecie, 126 górników na trasie. Tak pobiegli w Rybniku [ZDJĘCIA]",
+      "summary": "Ponad 860 zgłoszonych, 732 osoby na mecie i 126 górników wśród uczestników. 22. Bieg Barbórkowy w Rybniku miał zarówno sportowe emocje, jak i charakterystyczną górniczą oprawę. Siódmy raz zwyciężył Mateusz Mrówka, który przy okazji ustanowił nowy rekord trasy.",
+      "link": "https://www.nowiny.pl/wiadomosci/252679-732-osoby-na-mecie-126-gornikow-na-trasie-tak-pobiegli-w-rybniku-zdjecia.html",
+      "published": "2026-12-06T21:30",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "1aa9c617f71ab343c45d3f49cca288d4ceabde23",
+      "title": "II Bieg Mikołajkowy z Iluminacjami w Rybniku",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdVNMZ1MxbkpiaDJnV2hpWXA1SVc0YmExdmVNM2NRVGt2UTVSdDhhN1c2d2d6dHNMM2xMU1NfMzRlY1p2OWRTTHFocXk5Rm4yV1BSazNqQmczRWtIX0R4TFlPUzJhckVPWjNwdFNLcU1oVXBBclp1MktqR0xtVENvaFprbWRzSGY4YmZxdFducmh0RlFaWk96SkNINk94WVppdDZtQWNUX1FQSDg4NHZRc29KQVQxNTBtNEN3TzRyT1dUcldWVGh5cVRR?oc=5",
+      "published": "2026-12-06T20:29",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
     {
       "id": "4055b9d9f339a4c9ac5865f4b6ede416e2b03084",
       "title": "Dwa dni świątecznych atrakcji w Krzanowicach [ZDJĘCIA]",
@@ -59,10 +129,10 @@
       "priority": "NORMAL"
     },
     {
-      "id": "2c5b801a5e22c1110ea3715580ecbd6f55996616",
-      "title": "Mikołajki w Rydułtowach. Święty Mikołaj odwiedził mieszkańców, a choinka rozbłysła na rynku [ZDJĘCIA]",
-      "summary": "Rydułtowy wypełniły świąteczna atmosfera i mikołajkowa radość. W niedzielę, 6 grudnia, ulicami miasta przejechała bryczka Świętego Mikołaja, a mieszkańcy spotkali się na rynku, gdzie odbyło się uroczyste rozświetlenie miejskiej choinki.",
-      "link": "https://www.nowiny.pl/wiadomosci/252676-mikolajki-w-rydultowach-swiety-mikolaj-odwiedzil-mieszkancow-a-choinka-rozblysla-na-rynku-zdjecia.html",
+      "id": "13c376da1f43072397ee8be04dc22a598f99577e",
+      "title": "Rydułtowy: mikołaj odwiedził mieszkańców, a choinka rozbłysła na rynku [ZDJĘCIA]",
+      "summary": "Rydułtowy wypełniły świąteczna atmosfera i mikołajkowa radość. W niedzielę, 6 grudnia, ulicami miasta przejechała bryczka świętego mikołaja, a mieszkańcy spotkali się na rynku, gdzie odbyło się uroczyste rozświetlenie miejskiej choinki.",
+      "link": "https://www.nowiny.pl/wiadomosci/252676-rydultowy-mikolaj-odwiedzil-mieszkancow-a-choinka-rozblysla-na-rynku-zdjecia.html",
       "published": "2026-12-06T19:21",
       "source": "nowiny.pl",
       "category": "Region",
@@ -119,6 +189,16 @@
       "priority": "NORMAL"
     },
     {
+      "id": "a126ddca5093cfb7c446eb4411739b290abd77ac",
+      "title": "22. Bieg Barbórkowy za nami! Mglista aura nie zatrzymała biegaczy w Rybniku (foto)",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTFd5WDFOSjZRREhTaVZxYkwxOHcway1rRTdMRGlacy15UGFhOGxfbUdmazA2eTF1LWRFQnhvWWRuRjJuTHk4VjdvbUtKV2RTRHpoYmZ1b3plcWZsdnlBdFNNZGdmcVlLbEpzaTVCbzBJNFNxTUZlVlJHbV9PU2dubWcyal9yWW56T0ljM1hBcGVBS2w4bVBJUzBkUjhfa3NENnQ4N1FRVVlXME1uV05OY1pZczFLb0RvQlNsRktPejZCRC1oT1c5MFdsWnRkTncybU1peA?oc=5",
+      "published": "2026-12-06T18:57",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
       "id": "08f63ca6b73f31b3ce7b31d8feb9fc20c2aa575b",
       "title": "Wielki jarmark w małych Kokoszycach. Rękodzieło, lokalni wystawcy i świąteczne ciężarówki [ZDJĘCIA]",
       "summary": "W niedzielę, 6 grudnia, Kokoszyce wypełniły się świąteczną atmosferą za sprawą Adwentowego Jarmarku. Wydarzenie przyciągnęło mieszkańców, którzy mogli wspólnie poczuć magię zbliżających się świąt, skorzystać z przygotowanych atrakcji i znaleźć niepowtarzalne upominki dla najbliższych.",
@@ -159,16 +239,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "f67cd90efe499ba6defa478a80522e772695d051",
-      "title": "22. Bieg Barbórkowy za nami! Mglista aura nie zatrzymała biegaczy w Rybniku (foto)",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZVRuV3hyazV2ampPOVpNS1c0T2JjMHRJNi1vZURweTVjNnpKQmZvUDJ4dXZTbzdwV3hQSmxBb1JYNGlORjY1WHdjVzdLTks1d0M1QW5hYnpNczctbWVtRmEyZzVadXlTSWNlVFFhQUZUMkhZQXZJd3BVaVB2ZGROZkoybGpUWkNUSDhCN3JTcWZrVkJkNUlqZTdjcE8teGxuNm1VTEtNUUlpVm9GaUFHclc0NXBWVDJGcGpYaU1HcWpuc2hfU1UyRXJvWGY5V0ctbUFFWA?oc=5",
-      "published": "2026-12-06T18:02",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "e1c8aa0dfee00e7198fd1f2576f35f21ab0589ce",
       "title": "Wybieg dla psów blisko szkoły. To dzieło pomysłowej młodzieży",
       "summary": "W Rybniku psy mają nowy wybieg tuż przy szkole. Powstał przy Zespole Szkół nr 5 i będą z niego korzystać zarówno uczniowie kształcący się na techników weterynarii, jak i mieszkańcy okolicy ze swoimi pupilami.",
@@ -199,23 +269,13 @@
       "priority": "NORMAL"
     },
     {
-      "id": "1fdb7f729206c0a64ce70d979390cf69bf9e88cf",
-      "title": "Kopalnia fedrowała tylko 7 lat. Historia KWK Fryderyk w Gorzyczkach spisana przez Andrzeja Adamczyka",
-      "summary": "Choć kopalnia ta pracowała tylko przez 7 lat, do dziś pozostawiła po sobie m.in. osiedle w Kolonii Fryderyk, willę dyrektora oraz inne elementy infrastruktury. Jednak, by pamięć o kopalni nie słabła, powstała książka „Kopalnia Fryderyk w Gorzyczkach” autorstwa Andrzeja Adamczyka.",
-      "link": "https://www.nowiny.pl/wiadomosci/252667-kopalnia-fedrowala-tylko-7-lat-historia-kwk-fryderyk-w-gorzyczkach-spisana-przez-andrzeja-adamczyka.html",
-      "published": "2026-12-06T16:37",
-      "source": "nowiny.pl",
-      "category": "Region",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "cc56b2f766fb542ebcd41a6836e4568afebb30f9",
-      "title": "Mikołajkowo-barbórkowa kąpiel z Białym Misiem. Zimno nie odstraszyło morsów [ZDJĘCIA]",
-      "summary": "Częściowo skute lodem lustro wody i temperatura typowa dla początku grudnia nie zniechęciły miłośników zimowych kąpieli. W niedzielne popołudnie członkowie oraz sympatycy Jastrzębskiego Klubu Morsów Biały Miś spotkali się na tradycyjnej kąpieli mikołajkowo-barbórkowej, która odbyła się na terenie…",
-      "link": "https://jastrzebieonline.pl/wiadomosci/252666-mikolajkowo-barborkowa-kapiel-z-bialym-misiem-zimno-nie-odstraszylo-morsow-zdjecia.html",
-      "published": "2026-12-06T15:24",
-      "source": "nowiny.pl",
-      "category": "Region",
+      "id": "b7c40c292418f7d301e2498d4bf2d15c77dcfec6",
+      "title": "22. Bieg Barbórkowy w Rybniku 2026 – zdjęcia i relacja z biegu na 10 km",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcTFWeGJNTFdWRzJQMFpUUDNHTGMzNUczRmxkU3c3NlJSQTlUY1FMdHI5c1ZZaHV1aGpMWXZnNGJYM0hjaUI1RnM3RFk3VVBMcVpoVnVWRTI3WkdaUnN1UjFUNl85MnVvbkc2VW1uenVKd3hDYnc1bkE5YzhIeWptNUdCNTU0MHM0T2daRkplS0VsLWZtcENBMXM2NGl1cC1lZlYwbm03TWRRd2pSZk51SGd5QXRfdkxLWUxsMUJKOGczend5T3I5X1ZDbnBtZw?oc=5",
+      "published": "2026-12-06T16:31",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
       "priority": "NORMAL"
     },
     {
@@ -229,16 +289,6 @@
       "priority": "ALERT"
     },
     {
-      "id": "b7c40c292418f7d301e2498d4bf2d15c77dcfec6",
-      "title": "22. Bieg Barbórkowy w Rybniku 2026 – zdjęcia i relacja z biegu na 10 km",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcTFWeGJNTFdWRzJQMFpUUDNHTGMzNUczRmxkU3c3NlJSQTlUY1FMdHI5c1ZZaHV1aGpMWXZnNGJYM0hjaUI1RnM3RFk3VVBMcVpoVnVWRTI3WkdaUnN1UjFUNl85MnVvbkc2VW1uenVKd3hDYnc1bkE5YzhIeWptNUdCNTU0MHM0T2daRkplS0VsLWZtcENBMXM2NGl1cC1lZlYwbm03TWRRd2pSZk51SGd5QXRfdkxLWUxsMUJKOGczend5T3I5X1ZDbnBtZw?oc=5",
-      "published": "2026-12-06T14:33",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "4f6ab5a40254d50282cb0dad077def9663e1a3e1",
       "title": "Prąd zniknie z gniazdek. Zobacz listę utrudnień dla Rybnika i powiatu",
       "summary": "",
@@ -247,16 +297,6 @@
       "source": "rybnik.com.pl",
       "category": "Wiadomości",
       "priority": "ALERT"
-    },
-    {
-      "id": "1794b500549cc9781a6341ac99775d755c191cf8",
-      "title": "Mikołaj w piłkarskich butach. 32 drużyny i 112 meczów w Łukowie Śląskim [ZDJĘCIA]",
-      "summary": "Piłkarskie Mikołajki w Gaszowicach zapowiadają się wyjątkowo intensywnie. W niedzielę, 6 grudnia, na obiekcie w Łukowie Śląskim odbył się jubileuszowy turniej dzieci i seniorów o Puchar Wójta Gminy Gaszowice. Wydarzenie będzie również inauguracją obchodów 80-lecia klubu, przypadającego na 2027 rok.",
-      "link": "https://sport.nowiny.pl/sport/252665-mikolaj-w-pilkarskich-butach-32-druzyny-i-112-meczow-w-lukowie-slaskim-zdjecia.html",
-      "published": "2026-12-06T12:45",
-      "source": "nowiny.pl",
-      "category": "Region",
-      "priority": "NORMAL"
     },
     {
       "id": "65044699d17da292336c8b2adb79e3a8c2af6f00",
@@ -299,22 +339,22 @@
       "priority": "NORMAL"
     },
     {
-      "id": "b00343ac2247cdda04ee55ef130326270bce5474",
-      "title": "\"Zostań Mikołajem dla Seniora\": radość seniorów MDPS Rybnik (foto) • www.rybnik.com.pl",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc185X050cXNnSzB1cXBxblViaDFPcV9uVEp3Y3lWR1o5bkNLX0JvYlZWZ3JxQTVYNlV1ZE5jMTB6aW1tdzRQLWJxM1hUZDNUdkE4YjZMYzRGZmNDV0NLbEowNXAybGFRU0NnMHVjbzc1UlF6OXZBZE83VldrNmtkSVV2RWl1cjBLNl9IVEJsVm5hZTRYekE2RlZjV0RtQ0E5Y0habXFDRmZLVzZQZzdsZGM3SXVIZjIxR0hXZEpwN2ZEN19ZbGJjR2pQNW5oeXpE?oc=5",
-      "published": "2026-12-06T10:02",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "b85e8346599338fa8f38f73d07b1b11f69b3aca7",
       "title": "Trwa turniej piłkarski w Łukowie Śląskim. Przystąpiło do niego kilkadziesiąt drużyn. To początek obchodów 80-lecia Dębu Gaszowice [ZDJĘCIA]",
       "summary": "Zimowa aura i temperatura w okolicach zera stopni nie są dla nich przeszkodą, by wyjść na boisko i stanąć do rywalizacji. W Łukowie Śląskim odbywa się dziś, w niedzielę (6.12) turniej piłkarski - \"Mikołaj w piłkarskich butach\". Mikołajkowy turniej został zorganizowany z okazji 80-lecia Dębu…",
       "link": "https://www.radio90.pl/trwa-turniej-pilkarski-w-lukowie-slaskim-przystapilo-do-niego-kilkadziesiat-druzyn-to-poczatek-obchodow-80-lecia-debu-gaszowice-zdjecia.html",
       "published": "2026-12-06T10:02",
       "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "b00343ac2247cdda04ee55ef130326270bce5474",
+      "title": "\"Zostań Mikołajem dla Seniora\": radość seniorów MDPS Rybnik (foto) • www.rybnik.com.pl",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc185X050cXNnSzB1cXBxblViaDFPcV9uVEp3Y3lWR1o5bkNLX0JvYlZWZ3JxQTVYNlV1ZE5jMTB6aW1tdzRQLWJxM1hUZDNUdkE4YjZMYzRGZmNDV0NLbEowNXAybGFRU0NnMHVjbzc1UlF6OXZBZE83VldrNmtkSVV2RWl1cjBLNl9IVEJsVm5hZTRYekE2RlZjV0RtQ0E5Y0habXFDRmZLVzZQZzdsZGM3SXVIZjIxR0hXZEpwN2ZEN19ZbGJjR2pQNW5oeXpE?oc=5",
+      "published": "2026-12-06T10:02",
+      "source": "rybnik.com.pl",
       "category": "Wiadomości",
       "priority": "NORMAL"
     },
@@ -459,26 +499,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "37c434956c01c958d0100e3c19466517df183ae7",
-      "title": "Nowy podnośnik na krytej pływalni w Czerwionce-Leszczynach",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVkRIS1pkQndmeHB1MEZveHRjMFQzdzNaR2locUdQOUU3dG9zSERxbnlKTi1DUl96NXF1NXJTQjdwLWJXQmVGdVRsZGN4NEdlMDFTdjZxQkVGV1ZUUEEwd0hmVVhuZENFTUxRcGQyMm1NNDduNGVlNDhjcjZJNWgtWHFpNGpxUm9nZW4wdUNYbGNHLTUybEU4UHpXaTNHVkduNnlTSHFGWURleGRtRU9vbWFmX0NLdjA?oc=5",
-      "published": "2026-12-05T10:00",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "46b972cf62a94dc98ca546ad7ae42edb8e2872d6",
-      "title": "Czwarte miejsce Oliwiera Mutwila w mistrzostwach Polski w Kwidzynie",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQblJQN1BQWGthc2tUUkhqMW4yNVZ0THRzV203aUp2WWYybUpNa29aTUZrVXViMm1zNnAyd2loUG9SUjlXbHFsbGw0MXFOX0tLeVhuSkk0aVQ5WUluRGpIZDc0LUJPSnpMWWM5TEdUckFJWVpQa0JybzNybG54ZnFJQ1NOWkdILXVOWkJobk4zWUNFdVdSUFdOcWFjZHpOTGVNNmt1YTJHMzFJT0lkSnhabFJSMnoyVjBjSV9aOWxtWUhzNVU?oc=5",
-      "published": "2026-12-05T09:27",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "0d6cb641b8d67575635556fd7307b75631b59019",
       "title": "Górnicza tradycja i magia świąt. Za nami koncert barbórkowo-kolędowy w bazylice",
       "summary": "",
@@ -505,16 +525,6 @@
       "link": "https://www.radio90.pl/kuchnia-radia-90-korzenne-ciasto-marchewkowe-z-rodzynkami-i-orzechami.html",
       "published": "2026-12-05T07:06",
       "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "789905baabb876dfdba143af8900204735a5c549",
-      "title": "Świąteczne iluminacje w Rybniku 2026. „Żywa” fasada bazyliki",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPN2t4bTZIa2J3MmhINGlYNTBSZ0ExTUF0bDVUWGJZOEJCbGpIQzNjZVN5b2dhdXpmeDJ3RnEyRDVwR0dpRHh6T2lkTUlvd1NUUjF6SGEyUGdPSG9naE81X1JDdmJIbTc2STQ4M19QSVY4MkJpNVFqNmJLRGhvclM4LTE2UWNxV3IyVHl0YmtrcjBDcG1xSTQ1YTdlLUV5TDhDc1ZOQWJJdGhUWFlfOXlwSU1IckFNZDVCaWlZbGszZDFfZWI4Mm16SzVhRDliRmtHOUE?oc=5",
-      "published": "2026-12-05T07:05",
-      "source": "rybnik.com.pl",
       "category": "Wiadomości",
       "priority": "NORMAL"
     },
@@ -807,16 +817,6 @@
       "source": "Radio 90",
       "category": "Wiadomości",
       "priority": "ALERT"
-    },
-    {
-      "id": "c47287aa3766a24c3bd9283879a1274539508ebb",
-      "title": "INNPRO ROW Rybnik zainauguruje sezon domowym meczem z beniaminkiem. Speedway Ekstraliga przedstawiła terminarz",
-      "summary": "Ważna data dla kibiców żużla: niedziela, 4 kwietnia 2027 roku. Na inaugurację sezonu INNPRO ROW ROW Rybnik w meczu domowym spotka się z beniaminkiem, czyli ekipą Wybrzeża Gdańsk.",
-      "link": "https://www.radio90.pl/innpro-row-rybnik-zainauguruje-sezon-domowym-meczem-z-beniaminkiem-speedway-ekstraliga-przedstawila-terminarz.html",
-      "published": "2026-12-03T18:30",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
     },
     {
       "id": "fe093a0dc8c7ff3c3a6f2e9e74997e6a5dc2137d",
