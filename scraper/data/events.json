@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-08T01:56:24",
+  "generated_at": "2026-12-08T18:14:01",
   "sources": [
     "DK Boguszowice",
     "DK Chwałowice",
     "TZR",
     "biletyna.pl"
   ],
-  "count": 106,
+  "count": 109,
   "failures": [
     {
       "source": "iRybnik",
@@ -18,39 +18,6 @@
     }
   ],
   "events": [
-    {
-      "id": "bilnya-galeria-sztuki-rzeczna-202612080900",
-      "title": "Galeria Sztuki Rzeczna",
-      "category": "Wystawa",
-      "start": "2026-12-08T09:00",
-      "end": "2026-12-08T10:30",
-      "venue": "Galeria Sztuki \"Rzeczna\", Rzeczna 1",
-      "description": null,
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/wystawa/Galeria-Sztuki-Rzeczna?eid=726683#opis"
-    },
-    {
-      "id": "dk-bog-11176-tu-kino-swiat-chiary-seans-dla-szkol-podstawowych",
-      "title": "Tu Kino: Świat Chiary - seans dla szkół podstawowych",
-      "category": "Film",
-      "start": "2026-12-08T09:30",
-      "end": "2026-12-08T11:00",
-      "venue": "Dom Kultury Boguszowice",
-      "description": "Czy można ochronić bliską osobę przed smutkiem, ukrywając przed nią prawdę? Jak odnaleźć poczucie bezpieczeństwa, gdy rodzinny świat zaczyna się zmieniać? „Świat Chiary” to pełna emocji i wrażliwości opowieść o dorastaniu, rodzinnych relacjach oraz próbie zrozumienia zmian, na które nie zawsze mamy wpływ. Dla Chiary Boże Narodzenie od zawsze wiązało się z wizytą u ukochanego dziadka w jego górskim hotelu. Rodzinne spotkania, wspólne tradycje i świąteczna atmosfera dawały dziewczynce poczucie bliskości i bezpieczeństwa. W tym roku wszystko jednak się zmienia. Rodzice Chiary postanawiają się rozwieść, a dziadek, chcąc uchronić wnuczkę przed cierpieniem, prosi, aby zachować tę wiadomość w tajemnicy aż do świąt. Rozpoczyna się historia pełna trudnych decyzji, niewypowiedzianych emocji i rodzinnych napięć. „Świat Chiary” to wartościowy film o zaufaniu, szczerości, akceptacji zmian i sile rodzinnych więzi. Pokazuje, że nawet w obliczu trudnych doświadczeń bliskość, rozmowa i wzajemne zrozumienie pomagają odnaleźć poczucie bezpieczeństwa. Świąteczna sceneria staje się tłem dla uniwersalnej opowieści o potrzebie miłości, przynależności i budowania relacji pomimo życiowych trudności. TU KINO – więcej niż seans filmowy Cykl TU KINO to propozycja edukacji filmowej dla szkół, łącząca starannie wybrane europejskie produkcje z angażującymi prelekcjami. Filmy poruszają tematy bliskie dzieciom i młodzieży, rozwijają empatię, zachęcają do krytycznego myślenia i pomagają lepiej rozumieć emocje oraz relacje międzyludzkie. „Świat Chiary” stanowi doskonały punkt wyjścia do rozmów o zmianach w rodzinie, komunikacji, zaufaniu i radzeniu sobie z trudnymi emocjami. Seans może być wartościowym uzupełnieniem lekcji wychowawczych oraz zajęć poświęconych rozwojowi kompetencji społeczno-emocjonalnych. Informacje organizacyjne Czas trwania filmu: 105 minut Kategoria wiekowa: 9+ Cena biletu: 15 zł / uczeń Warunek organizacji seansu: minimum 100 uczniów łącznie ze wszystkich placówek Liczba miejsc: ograniczona Rezerwacje biletów grupowych: e-mail: to@tuczytamy.pl Telefon: 731 069 311, 697 707 676 Zapraszamy nauczycieli i wychowawców do rezerwacji miejsc dla swoich klas.",
-      "sourceName": "DK Boguszowice",
-      "sourceUrl": "https://dkboguszowice.pl/wydarzenie/tu-kino-swiat-chiary-seans-dla-szkol-podstawowych/"
-    },
-    {
-      "id": "tzr-akademia-pogodnego-umyslu-1226",
-      "title": "Akademia Pogodnego Umysłu",
-      "category": "Inne",
-      "start": "2026-12-08T11:30",
-      "end": "2026-12-08T13:00",
-      "venue": "Teatr Ziemi Rybnickiej",
-      "description": null,
-      "sourceName": "TZR",
-      "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/akademia-pogodnego-umyslu-1226.html"
-    },
     {
       "id": "dk-chw-33-miedzynarodowy-festiwal-koled-i-pastoralek-przesluchania-20261209",
       "title": "33. Międzynarodowy Festiwal Kolęd i Pastorałek | przesłuchania regionalne",
@@ -551,7 +518,7 @@
       "title": "Skrzypek na dachu - wersja filmowa!",
       "category": "Film",
       "start": "2027-01-03T16:00",
-      "end": null,
+      "end": "2027-01-03T19:15",
       "venue": "Teatr Ziemi Rybnickiej",
       "description": "Nagrodzona trzema Oscarami ekranizacja słynnego musicalu. Ubogi Tewje Mleczarz (Topol) mieszka wraz z żoną i trzema córkami w Anatewce, małej wiosce zagubionej gdzieś na rubieżach carskiej Rosji. Zdając sobie sprawę z nieuchronności nadchodzących przemian, Tewje wadzi się z Bogiem w takt sławnej piosenki \"Gdybym był bogaczem\"...",
       "sourceName": "TZR",
@@ -688,6 +655,17 @@
       "description": "Opowieść o pamięci, autorytecie i zmieniających się granicach tego, co uznawane jest za dopuszczalne. Esteban Martínez, uznany reżyser, którego karierę naznaczyły liczne skandale, proponuje swojej córce Emilii rolę w swoim najnowszym projekcie. Nie widzieli się od trzynastu lat i łączy ich trudna wspólna przeszłość. Sorogoyen poprzez ich relację przygląda się mechanizmom funkcjonującym zarówno w rodzinie, jak i w środowisku filmowym. Różnicując formę obrazu i eksperymentując z filmowymi środkami wyrazu, tworzy wielowarstwową opowieść, rozgrywającą się na styku życia i sztuki.",
       "sourceName": "TZR",
       "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/natura-milosci.html"
+    },
+    {
+      "id": "tzr-godej-do-mie-rybnicka-premiera-filmu-w-rezyserii-roberta-talarczyka",
+      "title": "\"Godej do mie\". Rybnicka premiera filmu w reżyserii Roberta Talarczyka",
+      "category": "Film",
+      "start": "2027-01-19T18:00",
+      "end": null,
+      "venue": "Teatr Ziemi Rybnickiej",
+      "description": "„Godej do mie” to intymny dramat psychologiczny, opowiadający o małżeństwie mierzącym się z traumą po stracie dziecka. Podczas gdy Agnieszka zamyka się w sobie, Darek wraca do śląskich korzeni. Próbuje odnaleźć w nich tożsamość, by zbudować siebie na nowo i tym samym uratować relację z żoną. Śląsk jest tutaj równorzędnym bohaterem opowieści – z całą swoją specyfiką, odrębnością i językiem. Tytułowe „GODANIE” symbolizuje głęboką potrzebę porozumienia oraz bliskości. Tragedia prowadzi bohaterów przez bolesny proces konfrontacji z własnym egoizmem, stawiając jednocześnie pytanie, czy ból może stać się szansą na odrodzenie związku. To poruszająca opowieść o godzeniu się z losem, powrocie do korzeni oraz próbie odnalezienia nowego, emocjonalnego języka, na którym małżonkowie mogliby na nowo oprzeć swoje życie.",
+      "sourceName": "TZR",
+      "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/godej-do-mie-rybnicka-premiera-filmu-w-rezyserii-roberta-talarczyka.html"
     },
     {
       "id": "tzr-ballady-rockowe-przy-swiecach-polskie-legendy-najwazniejsze-utwory-polskiego-rocka-w-jednym-koncercie",
@@ -888,6 +866,17 @@
       "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/mietek-szczesniak-czarno-na-bialym.html"
     },
     {
+      "id": "dk-bog-11258-walentynkowe-warsztaty-malowanie-ceramicznych-serc",
+      "title": "Walentynkowe warsztaty - malowanie ceramicznych serc",
+      "category": "Warsztaty",
+      "start": "2027-02-13T10:00",
+      "end": "2027-02-13T11:00",
+      "venue": "Dom Kultury Boguszowice",
+      "description": "Kto powiedział, że walentynki są tylko dla zakochanych? My zdecydowanie wolimy świętować je w szerszym gronie! Zapraszamy na kreatywne spotkanie, podczas którego ceramiczne serca nabiorą kolorów, charakteru i osobistego znaczenia. Pod okiem instruktorki każdy uczestnik ozdobi ceramiczne serce według własnego pomysłu. Romantyczne, zabawne, minimalistyczne czy szalenie kolorowe? Tutaj serce dyktuje warunki! Może powstać wyjątkowy prezent dla ukochanej osoby, mamy, przyjaciółki… albo dla siebie. Bo sobie też warto okazywać miłość! ❤️ Do udziału zapraszamy dorosłych, młodzież oraz dzieci z opiekunami. Singli, pary, przyjaciół i całe rodziny. Nie trzeba mieć doświadczenia, wystarczy ochota na dobrą zabawę, odrobinę relaksu i kreatywne spędzenie czasu. Zamiast kupować gotowe walentynki, stwórzcie własne i od serca! Liczba miejsc jest ograniczona. 💌 Cena: 40 zł od osoby – KUP BILETY!",
+      "sourceName": "DK Boguszowice",
+      "sourceUrl": "https://dkboguszowice.pl/wydarzenie/11258/"
+    },
+    {
       "id": "tzr-ira-romantycznie",
       "title": "IRA - Romantycznie",
       "category": "Koncert",
@@ -899,6 +888,28 @@
       "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/ira-romantycznie.html"
     },
     {
+      "id": "bilnya-erotic-zdroj-czyli-sanatorium-nie-wybacza-202702191700",
+      "title": "Erotic-Zdrój, czyli sanatorium nie wybacza",
+      "category": "Spektakl",
+      "start": "2027-02-19T17:00",
+      "end": "2027-02-19T18:30",
+      "venue": "Teatr Ziemi Rybnickiej, ul. Plac Teatralny im. Kazimierza Kutza 1",
+      "description": "😂❤️ \"Erotic-Zdrój\" to komedia pełna romansu, absurdów i wybuchowego humoru! Sanatoryjne emocje, zaskakujące zwroty akcji i bohaterowie, których nie da się nie pokochać. 💋🎭 Zanurz się w rozrywce, która rozgrzewa i bawi do łez! 🎟️✨.",
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/spektakl/Erotic-Zdroj-czyli-sanatorium-nie-wybacza?eid=729042#opis"
+    },
+    {
+      "id": "bilnya-ai-love-you-czyli-terapia-malzenska-xxi-wieku-202702192000",
+      "title": "\"AI LOVE YOU\" - czyli terapia małżeńska XXI wieku",
+      "category": "Spektakl",
+      "start": "2027-02-19T20:00",
+      "end": "2027-02-19T21:20",
+      "venue": "Dom Kultury w Rybniku - Chwałowicach, ul. 1 Maja 91B",
+      "description": null,
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/spektakl/AI-LOVE-YOU-czyli-terapia-malzenska-XXI-wieku?eid=719244#opis"
+    },
+    {
       "id": "dk-bog-11255-poranek-z-zefirkiem-magia-troche-nie-do-pary-bezplatny-seans-fil",
       "title": "Poranek z Zefirkiem - Magia trochę nie do pary! | Bezpłatny seans filmowy",
       "category": "Film",
@@ -908,6 +919,17 @@
       "description": "Tym razem na naszym dużym ekranie zagości fantastyczna animacja studia Pixar. Jest przezabawna, momentami absurdalna, a pod koniec może się Wam przydać chusteczka. Również dorosłym! Elfy, które jeżdżą samochodami, centaury pracują w policji, a jednorożce grzebią w śmietnikach. …W świecie, w którym kiedyś królowała magia, dziś zdecydowanie wygodniej jest korzystać z elektryczności i smartfonów! Dwaj nastoletni bracia, Ian i Barley, otrzymują niezwykły prezent, dzięki któremu mogą na jeden dzień przywrócić do życia swojego zmarłego tatę. Niestety, zaklęcie udaje się tylko połowicznie… i to dosłownie! Bracia mają zaledwie 24 godziny, by dokończyć czar. Wyruszają więc w podróż pełną magicznych zagadek, nieprzewidzianych komplikacji i przygód, których nie powstydziłby się żaden czarodziej. To piękna opowieść o braterskiej miłości i o tym, że czasem w poszukiwaniu czegoś, czego nam brakuje, odkrywamy, jak wiele już mamy. Zapraszamy całe rodziny na kolejny Poranek z Zefirkiem! WSTĘP WOLNY! Odrobina magii jeszcze nikomu nie zaszkodziła!",
       "sourceName": "DK Boguszowice",
       "sourceUrl": "https://dkboguszowice.pl/wydarzenie/poranek-z-zefirkiem-magia-troche-nie-do-pary-bezplatny-seans-filmowy/"
+    },
+    {
+      "id": "bilnya-sztywny-pal-azji-202702262000",
+      "title": "Sztywny Pal Azji",
+      "category": "Koncert",
+      "start": "2027-02-26T20:00",
+      "end": "2027-02-26T21:30",
+      "venue": "Klub Odyseja, Raciborska 9",
+      "description": "🎤 Koncert legendarnej grupy Sztywny Pal Azji - nie przegap tego niezapomnianego wydarzenia muzycznego! Kup bilet już teraz! 🎶🎸.",
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/koncert/Sztywny-Pal-Azji?eid=722959#opis"
     },
     {
       "id": "dk-bog-11233-scena-doroslego-widza-gola-baba-momodram-joanny-szczepkowskiej",
@@ -985,6 +1007,17 @@
       "description": null,
       "sourceName": "biletyna.pl",
       "sourceUrl": "https://biletyna.pl/kabaret/Babski-Comber-2027-Dom-Kultury-Niedobczyce?eid=721516#opis"
+    },
+    {
+      "id": "bilnya-krzysztof-cugowski-wiek-to-tylko-liczba-202704031800",
+      "title": "Krzysztof Cugowski - Wiek to tylko liczba",
+      "category": "Koncert",
+      "start": "2027-04-03T18:00",
+      "end": "2027-04-03T19:30",
+      "venue": "Teatr Ziemi Rybnickiej, ul. Plac Teatralny im. Kazimierza Kutza 1",
+      "description": "🎤 Krzysztof Cugowski wraca na scenę! \"Wiek to tylko liczba\" to energia, charyzma i ponadczasowe hity w wykonaniu legendy z Zespołem Mistrzów. 🔥 Nie przegap trasy pełnej emocji i muzyki, która łączy pokolenia! 🎶🎟️.",
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/koncert/Krzysztof-Cugowski/Wiek-to-tylko-liczba?eid=729274#opis"
     },
     {
       "id": "tzr-gra-w-randki-komedia-petera-quiltera",
@@ -1163,15 +1196,15 @@
       "sourceUrl": "https://biletyna.pl/kabaret/Babski-Comber-2027-Dom-Kultury-Niedobczyce?eid=721536#opis"
     },
     {
-      "id": "bilnya-kabaret-paranienormalni-w-nowym-programie-2027-202710091600",
-      "title": "Kabaret Paranienormalni - w nowym programie 2027",
+      "id": "bilnya-kabaret-paranienormalni-gilgotki-202710091600",
+      "title": "Kabaret Paranienormalni - Gilgotki",
       "category": "Kabaret",
       "start": "2027-10-09T16:00",
       "end": "2027-10-09T17:30",
       "venue": "Dom Kultury w Rybniku Boguszowicach, Plac Pokoju 1",
       "description": null,
       "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/kabaret/Kabaret-Paranienormalni/w-nowym-programie?eid=718872#opis"
+      "sourceUrl": "https://biletyna.pl/kabaret/Kabaret-Paranienormalni/Gilgotki?eid=718872#opis"
     },
     {
       "id": "bilnya-nutkosfera-cezik-dzieciom-202712031700",
