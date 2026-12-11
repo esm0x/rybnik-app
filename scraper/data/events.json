@@ -1,17 +1,14 @@
 {
-  "generated_at": "2026-12-10T14:24:26",
+  "generated_at": "2026-12-11T09:12:29",
   "sources": [
     "DK Boguszowice",
     "DK Chwałowice",
     "TZR",
-    "biletyna.pl"
+    "biletyna.pl",
+    "iRybnik"
   ],
-  "count": 122,
+  "count": 163,
   "failures": [
-    {
-      "source": "iRybnik",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://irybnik.pl/wydarzenie/"
-    },
     {
       "source": "DK Niedobczyce",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://dkniedobczyce.pl/terminarz/"
@@ -19,15 +16,26 @@
   ],
   "events": [
     {
-      "id": "bilnya-lukasz-kaczmarczyk-stand-up-przerwa-techniczna-202612101900",
-      "title": "Łukasz Kaczmarczyk stand-up - Przerwa techniczna",
-      "category": "Kabaret",
-      "start": "2026-12-10T19:00",
-      "end": "2026-12-10T21:00",
-      "venue": "Klub Odyseja, Raciborska 9",
-      "description": "😂🎤 Łukasz Kaczmarczyk z Kabaretu Młodych Panów zaprasza na \"Przerwę Techniczną\" – nowy stand-up pełen błyskotliwego humoru i życiowych obserwacji! Absurd codzienności w najlepszym wydaniu. Nie przegap tej dawki śmiechu! 🎟️🤣.",
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/stand-up/Lukasz-Kaczmarczyk?eid=696696#opis"
+      "id": "iryb-podaruj-dzieciom-rodzinne-swieta-w-rybniku",
+      "title": "Podaruj dzieciom rodzinne święta w Rybniku",
+      "category": "DlaDzieci",
+      "start": "2026-12-11T10:00",
+      "end": null,
+      "venue": "Rybnik",
+      "description": "Od 11 do 13 grudnia w Rybnik Plaza w Rybniku odbędzie się świąteczna akcja charytatywna na rzecz dzieci, które nie mogą wychowywać się w swoich rodzinach biologicznych, oraz rodzin w trudnej sytuacji. Wydarzenie organizuje stowarzyszenie SOS Wioski Dziecięce. W programie jest poznanie działalności stowarzyszenia i możliwość wsparcia jego podopiecznych. Akcja będzie prowadzona codziennie w godzinach 10:00–20:00. Najświeższe wiadomości z Rybnika czekają na stronie głównej irybnik.pl , a koncerty, spotkania i imprezy na najbliższe dni – w kalendarzu wydarzeń . W Rybnik Plaza będzie można poznać działalność SOS Wiosek Dziecięcych, które zapewniają bezpieczny dom i opiekę dzieciom niemogącym wychowywać się w rodzinach biologicznych. Stowarzyszenie wspiera także rodziny znajdujące się w trudnej sytuacji, by pomagać im pozostać razem. Akcja umożliwia wsparcie dzieci i rodzin objętych pomocą stowarzyszenia. Jej celem jest zwrócenie uwagi na potrzebę bezpieczeństwa, opieki i bliskości rodzinnej.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/podaruj-dzieciom-rodzinne-swieta-w-rybniku"
+    },
+    {
+      "id": "iryb-co-jak-i-gdzie-konferencja-o-mlodziezy-w-instytucji-kultury",
+      "title": "„Co, jak i gdzie?” – konferencja o młodzieży w instytucji kultury w Rybniku",
+      "category": "Impreza",
+      "start": "2026-12-11T10:00",
+      "end": null,
+      "venue": "Powiatowa i Miejska Biblioteka Publiczna w Rybniku",
+      "description": "11 grudnia 2026 roku w Powiatowej i Miejskiej Bibliotece Publicznej im. Konstantego Prusa w Rybniku odbędzie się konferencja „Co, jak i gdzie? Młodzież w instytucji kultury”. Spotkanie jest skierowane szczególnie do pracowników zaprzyjaźnionych bibliotek z regionu. W programie znalazły się wystąpienie dr Olgi Napiontek oraz dwa panele dyskusyjne z udziałem praktyków i młodych osób. Jak biblioteki mogą lepiej trafiać do młodych? Rybnik zaprasza na rozmowę Więcej lokalnych informacji z Rybnika jest na irybnik.pl . Sprawdź też, co dzieje się w najbliższych dniach – wydarzenia i imprezy zbieramy na irybnik.pl/wydarzenie . Konferencja będzie poświęcona tworzeniu i promowaniu wydarzeń dla młodzieży w instytucjach kultury. Odbędzie się w ramach projektu „Bookstagram. Biblioteka dla młodych”.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/co-jak-i-gdzie-konferencja-o-mlodziezy-w-instytucji-kultury-w-rybniku"
     },
     {
       "id": "bilnya-galeria-sztuki-rzeczna-202612111100",
@@ -41,15 +49,59 @@
       "sourceUrl": "https://biletyna.pl/wystawa/Galeria-Sztuki-Rzeczna?eid=726687#opis"
     },
     {
-      "id": "dk-chw-swiateczna-plejada-fajnych-filmow-20261211",
-      "title": "Świąteczna Plejada Fajnych Filmów",
+      "id": "iryb-zielona-transformacja-w-biznesie-finanse-i-kompetencje-przys",
+      "title": "ZIELONA TRANSFORMACJA W BIZNESIE - Finanse i kompetencje przyszłości",
+      "category": "Impreza",
+      "start": "2026-12-11T11:00",
+      "end": null,
+      "venue": "Halo! Rybnik",
+      "description": "11 grudnia 2026 roku w Halo! Rybnik odbędzie się spotkanie informacyjne o finansowaniu rozwoju firm, podnoszeniu kwalifikacji pracowników i zielonej transformacji w biznesie. Wydarzenie jest skierowane do pracodawców, przedsiębiorców, osób poszukujących pracy i wszystkich zainteresowanych rozwojem zawodowym. W programie znalazły się informacje o środkach z Krajowego Funduszu Szkoleniowego, pożyczkach i dotacjach oraz indywidualne konsultacje z doradcami. Spotkanie potrwa od 11:00 do 13:00. Codziennie nowe informacje z Rybnika publikujemy na irybnik.pl . Planujesz wolny czas? Aktualne wydarzenia i imprezy znajdziesz zawsze na irybnik.pl/wydarzenie . Spotkanie organizowane w ramach Dni Pracodawców 2026 będzie poświęcone możliwościom wspierania przedsiębiorstw i rozwoju zawodowego. Uczestnicy poznają zasady przyznawania środków z Krajowego Funduszu Szkoleniowego na rozwój kompetencji pracowników oraz dostępne pożyczki, dotacje i inne formy finansowania dla firm. W programie przewidziano także indywidualne konsultacje z doradcami Powiatowego Urzędu Pracy w Rybniku oraz przedstawicielami Mobilnego Punktu Informacyjnego Funduszy Europejskich . Doradcy PUP będą udzielać informacji o aktualnych ofertach pracy, możliwościach pozyskania pracowników i formach wsparcia zatrudnienia.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/zielona-transformacja-w-biznesie-finanse-i-kompetencje-przyszlosci"
+    },
+    {
+      "id": "iryb-swiateczna-plejada-fajnych-filmow-w-rybniku-chwalowicach",
+      "title": "Świąteczna Plejada Fajnych Filmów w Rybniku-Chwałowicach",
       "category": "Film",
       "start": "2026-12-11T18:00",
       "end": null,
       "venue": "Dom Kultury Rybnik-Chwałowice",
-      "description": "W piątek 11 grudnia o godz. 18:00 zapraszamy na świąteczną Plejadę Fajnych Filmów . Wstęp wolny! Tym razem przeniesiemy się do XIX-wiecznego Londynu, gdzie za sprawą niezwykłych gości pewien zgorzkniały skąpiec odkryje prawdziwy sens Bożego Narodzenia.",
-      "sourceName": "DK Chwałowice",
-      "sourceUrl": "https://www.dkchwalowice.pl/?news=53070"
+      "description": "Świąteczna Plejada Fajnych Filmów odbędzie się 11 grudnia 2026 roku o godz. 18:00 w Domu Kultury w Rybniku-Chwałowicach. W programie jest animacja z 2009 roku w reżyserii Roberta Zemeckisa, inspirowana dziełem Charlesa Dickensa i opowiadająca o przemianie zgorzkniałego skąpca. Widzowie od godz. 17:30 będą mogli skorzystać z kawy, herbaty i słodkiego poczęstunku, a wstęp na wydarzenie jest wolny. Sugerowany wiek widzów to 12 lat. Więcej lokalnych informacji z Rybnika jest na irybnik.pl . Sprawdź też, co dzieje się w najbliższych dniach – wydarzenia i imprezy zbieramy na irybnik.pl/wydarzenie . Film przenosi widzów do XIX-wiecznego Londynu. Za sprawą bożonarodzeniowych duchów skąpiec, który zapomniał o radości świąt, odkrywa dobroć, nadzieję i możliwość zmiany. Animacja jest inspirowana dziełem Charlesa Dickensa. Duchy, Londyn i druga szansa. Grudniowa Plejada Fajnych Filmów wraca",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/swiateczna-plejada-fajnych-filmow-w-rybniku-chwalowicach"
+    },
+    {
+      "id": "iryb-inertia-over-rybnik-ironbound-kingsphere-i-m2r1-w-klubie-ody",
+      "title": "Inertia Over Rybnik – Ironbound, Kingsphere i M2R1 w Klubie Odyseja",
+      "category": "Impreza",
+      "start": "2026-12-11T18:30",
+      "end": null,
+      "venue": "Klub Odyseja",
+      "description": "11 grudnia 2026 roku w rybnickim Klubie Odyseja wystąpią Ironbound, Kingsphere oraz M2R1. Koncert „Inertia Over Rybnik” będzie zwieńczeniem trasy związanej z promocją najnowszego albumu Kingsphere - „Inertia”. Na jednej scenie spotkają się tego wieczoru modern metalcore, klasyczny heavy metal oraz alternatywny i stoner rock. Najświeższe wiadomości z Rybnika czekają na stronie głównej irybnik.pl , a koncerty, spotkania i imprezy na najbliższe dni – w kalendarzu wydarzeń . Program koncertu tworzą trzy zespoły reprezentujące różne odmiany cięższego rockowego i metalowego grania. W Klubie Odyseja wystąpią Kingsphere, Ironbound oraz M2R1 . Dla Kingsphere rybnicki koncert będzie jednocześnie finałem trasy i promocji albumu „Inertia”. Kingsphere to polski zespół modern metalcore działający od 2020 roku. W jego muzyce nowoczesny metalcore łączy się z wpływami melodic death metalu i elektroniką. Charakterystycznymi elementami utworów są ciężkie riffy i breakdowny zestawiane z melodyjnymi refrenami, syntezatorami, gitarowymi harmoniami oraz solówkami.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/inertia-over-rybnik-ironbound-kingsphere-i-m2r1-w-klubie-odyseja"
+    },
+    {
+      "id": "iryb-perkusista-w-rybniku-premiera-stand-upu",
+      "title": "Perkusista w Rybniku: premiera stand-upu",
+      "category": "Kabaret",
+      "start": "2026-12-11T18:30",
+      "end": null,
+      "venue": "Klub Odyseja",
+      "description": "Łukasz Kowalski przyjeżdża do Rybnika z premierą nowego programu „Perkusista”. Wieczór stand-upowy zaplanowano w Klubie Odyseja, a wstęp jest przeznaczony dla osób od 16. roku życia. Więcej aktualności z Rybnika znajdziesz na stronie głównej irybnik.pl , a wydarzenia i imprezy na najbliższe dni zawsze na irybnik.pl/wydarzenie . „Perkusista” to nowy program Łukasza Kowalskiego, prezentowany podczas premierowego wieczoru w Rybniku. To propozycja dla osób, które mają ochotę spędzić wieczór przy stand-upie i poznać premierowy materiał komika. Wydarzenie jest dla osób od 16 lat. Podczas występu nie wolno nagrywać dźwięku ani obrazu. Osoby zakłócające wydarzenie mogą zostać wyproszone bez zwrotu pieniędzy za bilet.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/perkusista-w-rybniku-premiera-stand-upu"
+    },
+    {
+      "id": "iryb-wac-toja-koncert-16-face-2-face-w-rybniku",
+      "title": "WAC TOJA | Koncert +16 | Face 2 Face w Rybniku",
+      "category": "Koncert",
+      "start": "2026-12-11T21:00",
+      "end": null,
+      "venue": "Rybnik",
+      "description": "Koncert WAC TOJA odbędzie się w piątek 11 grudnia 2026 roku o godz. 21:00 w klubie Face 2 Face przy ul. Wiejskiej 1A w Rybniku. Wydarzenie jest przeznaczone dla osób od 16. roku życia, liczonych rocznikowo. Podczas występu na żywo mają zabrzmieć m.in. utwory „Kolejna Noc”, „Kapitan”, „Perfekt”, „Bogota” i „Nasze Lato”. Bilety będą dostępne online oraz przy wejściu, w miarę dostępności. Najświeższe wiadomości z Rybnika czekają na stronie głównej irybnik.pl , a koncerty, spotkania i imprezy na najbliższe dni – w kalendarzu wydarzeń . Głównym punktem wydarzenia będzie występ WAC TOJA na scenie klubu Face 2 Face w Rybniku. W programie są na żywo znane utwory artysty: „Kolejna Noc”, „Kapitan”, „Perfekt”, „Bogota” oraz „Nasze Lato”. Klub ma trzy poziomy, a dostępne strefy są otwierane zależnie od wydarzenia. Na miejscu znajduje się także strefa chillout.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/wac-toja-koncert-16-face-2-face-w-rybniku"
     },
     {
       "id": "dk-chw-jarmark-staroci-i-rekodziela-20261212",
@@ -74,6 +126,17 @@
       "sourceUrl": "https://dkboguszowice.pl/wydarzenie/ceramiczne-pierniki-rodzinne-warsztaty-swiateczne/"
     },
     {
+      "id": "iryb-zawody-ostatniej-szansy-smb-giwera-w-rybniku",
+      "title": "Zawody Ostatniej Szansy SMB GIWERA w Rybniku",
+      "category": "Sport",
+      "start": "2026-12-12T10:00",
+      "end": null,
+      "venue": "Rybnik",
+      "description": "Zawody Ostatniej Szansy SMB GIWERA z Obserwatorem ŚZSS odbędą się 12 grudnia 2026 roku na krytej strzelnicy w Rybniku. Wydarzenie jest skierowane do członków stowarzyszenia i pozostałych uczestników. W programie znalazło się osiem konkurencji pistoletowych, karabinowych i strzelbowych, obejmujących strzelanie statyczne oraz dynamiczne. Zawody potrwają od godz. 10:00 do 14:00. Więcej lokalnych informacji z Rybnika jest na irybnik.pl . Sprawdź też, co dzieje się w najbliższych dniach – wydarzenia i imprezy zbieramy na irybnik.pl/wydarzenie . Zawody zostały wpisane do kalendarza zawodów ŚZSS i odbędą się z udziałem Obserwatora ŚZSS. Program obejmuje osiem konkurencji: Regulamin jest dostępny w dziale „Do pobrania” na stronie giwera.org.pl.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/zawody-ostatniej-szansy-smb-giwera-w-rybniku"
+    },
+    {
       "id": "bilnya-galeria-sztuki-rzeczna-202612121100",
       "title": "Galeria Sztuki Rzeczna",
       "category": "Wystawa",
@@ -85,15 +148,114 @@
       "sourceUrl": "https://biletyna.pl/wystawa/Galeria-Sztuki-Rzeczna?eid=726688#opis"
     },
     {
-      "id": "dk-chw-spektakl-wilijo-na-poziomie-650-20261212",
-      "title": "Spektakl \"Wilijo na poziomie 650\"",
+      "id": "iryb-warsztaty-w-pracowni-dawnego-zielarza-odslona-swiateczna-z-w",
+      "title": "WARSZTATY „W pracowni dawnego zielarza” – odsłona świąteczna z Weroniką Hluchnik w Rybniku",
+      "category": "Warsztaty",
+      "start": "2026-12-12T15:30",
+      "end": null,
+      "venue": "Rybnik",
+      "description": "Świąteczne warsztaty zielarsko-graficzne odbędą się 12 grudnia 2026 roku w Edukatorium Juliusz w Rybniku. Zajęcia są przeznaczone dla dzieci od 7 lat, młodzieży i dorosłych, a poprowadzi je Weronika Hluchnik. W programie znalazły się wizyta na wystawie stałej w zabytkowym budynku Szpitala Juliusza oraz wykonanie własnej strony zielnika techniką graficzną. Więcej lokalnych informacji z Rybnika jest na irybnik.pl . Sprawdź też, co dzieje się w najbliższych dniach – wydarzenia i imprezy zbieramy na irybnik.pl/wydarzenie . Podczas warsztatów uczestnicy poznają pojęcie zielnika i dowiedzą się, kim był Juliusz Roger. Zajęcia obejmą także zwiedzanie wystawy stałej w zabytkowym budynku Szpitala Juliusza. Główną częścią spotkania będzie wykonanie własnej strony zielnika w technice graficznej. Prace powstaną bez użycia narzędzi cyfrowych, a gotowa strona może posłużyć jako świąteczny prezent.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/warsztaty-w-pracowni-dawnego-zielarza-odslona-swiateczna-z-weronika-hluchnik-w-rybniku"
+    },
+    {
+      "id": "iryb-swieto-makowek-w-czerwionce-2026",
+      "title": "Święto Makówek w Czerwionce 2026",
+      "category": "Impreza",
+      "start": "2026-12-12T16:00",
+      "end": null,
+      "venue": "Rybnik",
+      "description": "Święto Makówek odbędzie się 12 grudnia 2026 roku w hali targowej w Czerwionce. Wydarzenie jest skierowane do dzieci i ich opiekunów, a jego rozpoczęcie zaplanowano na około godz. 16:00 . Po życzeniach Burmistrza zostaną wręczone nagrody laureatom konkursu plastycznego „Świąteczna opowieść z Czerwionki-Leszczyn”. 84 dzieci nagrodzonych w świątecznym konkursie plastycznym w Czerwionce-Leszczynach Więcej aktualności z Rybnika znajdziesz na stronie głównej irybnik.pl , a wydarzenia i imprezy na najbliższe dni zawsze na irybnik.pl/wydarzenie . W hali targowej w Czerwionce zaplanowano spotkanie dla dzieci i ich opiekunów. Po życzeniach Burmistrza odbędzie się wręczenie nagród laureatom konkursu plastycznego „Świąteczna opowieść z Czerwionki-Leszczyn”.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/swieto-makowek-w-czerwionce-2026"
+    },
+    {
+      "id": "iryb-rybnik-rubinowe-gody",
+      "title": "Rybnik: Rubinowe Gody",
+      "category": "Impreza",
+      "start": "2026-12-12T17:00",
+      "end": null,
+      "venue": "Teatr Ziemi Rybnickiej",
+      "description": "„Rubinowe Gody” to spektakl teatralny o Grażynie i Marianie, którzy podczas wyjazdu z okazji 40. rocznicy ślubu zostają wplątani w nieoczekiwane zdarzenia. Przedstawienie odbędzie się 12 grudnia 2026 roku w Teatrze Ziemi Rybnickiej. Opowieść łączy wątek małżeńskiej codzienności z tajemniczym gościem, niezręczną sytuacją w hotelu i możliwością politycznego skandalu. W rolach wystąpią aktorzy wymiennie. Najświeższe wiadomości z Rybnika czekają na stronie głównej irybnik.pl , a koncerty, spotkania i imprezy na najbliższe dni – w kalendarzu wydarzeń . Grażyna i Marian wyjeżdżają do luksusowego hotelu, by uczcić 40. rocznicę ślubu. Ich pobyt komplikuje pojawienie się tajemniczego gościa spod łóżka. Portier interpretuje relacje między osobami z pokoju i spod łóżka jako erotyczny trójkąt, co prowadzi do serii niezręcznych sytuacji. Spektakl stawia pytanie, czy małżeństwo z prowincji może nieświadomie wplątać się w polityczny skandal na szczytach władzy. Wątek nieoczekiwanych zdarzeń przeplata się z refleksją o miłości i namiętności, które mogą pojawić się na każdym etapie życia.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/rybnik-rubinowe-gody"
+    },
+    {
+      "id": "iryb-spektakl-wilijo-na-poziomie-650",
+      "title": "Spektakl „Wilijo na poziomie 650”",
       "category": "Spektakl",
       "start": "2026-12-12T18:00",
       "end": "2026-12-12T19:30",
       "venue": "Dom Kultury Rybnik-Chwałowice",
-      "description": "W sobotę 12 grudnia 2026 r. o 18:00 zapraszamy na spektakl Wilijo na poziomie 650 w wykonaniu Teatru dla Dorosłych. Bilety 45 zł/ 36 zł z Rybką są dostępne w kasie domu kultury lub sprzedaży internetowej.",
-      "sourceName": "DK Chwałowice",
-      "sourceUrl": "https://www.dkchwalowice.pl/?news=52364"
+      "description": "O wydarzeniach historycznych można opowiadać przez pryzmat ludzi, których dotknęły. Spektakl „Wilijo na poziomie 650” przybliży strajk podziemny w KWK Piast w grudniu 1981 roku oraz jego konsekwencje dla górników i ich rodzin. Przedstawienie zostanie wystawione w sobotę 12 grudnia 2026 roku o godz. 18:00 w Domu Kultury w Rybniku-Chwałowicach przy ul. 1 Maja 91b. Bilety kosztują 45 zł , a z Rybką 36 zł . Można je kupić w kasie domu kultury oraz w sprzedaży internetowej. Więcej lokalnych informacji z Rybnika jest na irybnik.pl . Sprawdź też, co dzieje się w najbliższych dniach – wydarzenia i imprezy zbieramy na irybnik.pl/wydarzenie .",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/spektakl-wilijo-na-poziomie-650"
+    },
+    {
+      "id": "iryb-szalas-kobiet-krag-kobiet-i-relaksacja-muzykoterapia-glosem",
+      "title": "Szałas Kobiet – Krąg Kobiet i relaksacja Muzykoterapia Głosem w Pracowni z Wyboru w Rybniku",
+      "category": "Impreza",
+      "start": "2026-12-12T18:15",
+      "end": null,
+      "venue": "Rybnik",
+      "description": "Szałas Kobiet, czyli spotkanie w kręgu połączone z relaksacją i muzykoterapią głosem, odbędzie się 12 grudnia 2026 roku w Pracowni z Wyboru w Rybniku. Wydarzenie jest przeznaczone dla kobiet młodych, dorosłych i dojrzałych, które szukają wytchnienia lub chcą spędzić czas w kobiecym gronie. W programie są ćwiczenia oddechowe, dźwięki instrumentów, intuicyjny ruch i swobodna refleksja. Spotkanie rozpocznie się o godz. 18:15. Więcej lokalnych informacji z Rybnika jest na irybnik.pl . Sprawdź też, co dzieje się w najbliższych dniach – wydarzenia i imprezy zbieramy na irybnik.pl/wydarzenie . Spotkanie obejmie praktykę pogłębionego oddechu, relaksację przy dźwiękach oraz intuicyjny ruch, w zakresie wybranym przez uczestniczki. W kręgu będzie też przestrzeń na dzielenie się refleksjami w swobodnej formie. Prowadząca, Mariola Rodzik-Ziemiańska , będzie grać na instrumentach etnicznych i muzykoterapeutycznych, nucić oraz śpiewać. Uczestniczki nie muszą śpiewać ani wykonywać określonych ćwiczeń — mogą po prostu uczestniczyć w spotkaniu i słuchać. Z dźwięków grupy może powstać intuicyjna pieśń.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/szalas-kobiet-krag-kobiet-i-relaksacja-muzykoterapia-glosem-w-pracowni-z-wyboru-w-rybniku"
+    },
+    {
+      "id": "iryb-aiya-swiateczne-w-dziupli",
+      "title": "Aiya świąteczne w Dziupli",
+      "category": "Impreza",
+      "start": "2026-12-12T19:00",
+      "end": null,
+      "venue": "Rybnik",
+      "description": "Koncert duetu Aiya odbędzie się w sobotę 12 grudnia 2026 roku o godz. 19:00 w Dziupli Sowy w Rybniku. W programie znajdą się autorskie utwory, covery oraz piosenki świąteczne, z gitarami i mandoliną. Wstęp na wydarzenie jest bezpłatny. Więcej aktualności z Rybnika znajdziesz na stronie głównej irybnik.pl , a wydarzenia i imprezy na najbliższe dni zawsze na irybnik.pl/wydarzenie . Duet Aiya wykona utwory autorskie, covery i piosenki świąteczne. Występowi towarzyszyć będzie brzmienie gitar i mandoliny. Aiya powstała w 2023 roku. Tworzą ją Agnieszka Żelaśkiewicz i Andrzej Żelaśkiewicz.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/aiya-swiateczne-w-dziupli"
+    },
+    {
+      "id": "iryb-karaoke-w-rybniku",
+      "title": "Karaoke w Rybniku",
+      "category": "Impreza",
+      "start": "2026-12-12T19:00",
+      "end": null,
+      "venue": "Rybnik",
+      "description": "Wieczór karaoke odbędzie się w sobotę 12 grudnia 2026 roku w lokalu W Szynku u Loli przy ul. Budowlanych 44a w Rybniku. Wydarzenie jest przeznaczone dla osób, które chcą śpiewać solo, w duetach lub wspólnie z innymi uczestnikami, niezależnie od umiejętności wokalnych. W programie znajdą się polskie i zagraniczne hity, a także drinki. Początek zaplanowano na godzinę 19:00. Więcej lokalnych informacji z Rybnika jest na irybnik.pl . Sprawdź też, co dzieje się w najbliższych dniach – wydarzenia i imprezy zbieramy na irybnik.pl/wydarzenie . Podczas wieczoru w Rybniku uczestnicy będą mogli zaśpiewać polskie i zagraniczne przeboje. Zaplanowano występy solowe, duety oraz wspólne śpiewanie. Wydarzeniu będą towarzyszyć muzyka i drinki. Karaoke jest otwarte zarówno dla osób pewnie czujących się przy mikrofonie, jak i tych, które śpiewają dla zabawy.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/karaoke-w-rybniku"
+    },
+    {
+      "id": "iryb-the-analogs-rybnik-koncert",
+      "title": "THE ANALOGS Rybnik koncert",
+      "category": "Koncert",
+      "start": "2026-12-12T19:00",
+      "end": null,
+      "venue": "Klub Odyseja, Raciborska 9a, Rybnik",
+      "description": "Rybnik szykuje wieczór z legendą polskiej sceny niezależnej. The Analogs wystąpią w Klubie ODYSEJA już 12 grudnia 2026 roku, łącząc punkrockową energię, melodyjne gitarowe brzmienie i teksty, które zostają w głowie na długo. Warto zarezerwować ten termin, szczególnie jeśli bliskie są Wam mocne koncerty z charakterem. Więcej aktualności z Rybnika znajdziesz na stronie głównej irybnik.pl , a wydarzenia i imprezy na najbliższe dni zawsze na irybnik.pl/wydarzenie . The Analogs działają od ponad trzech dekad i należą do najbardziej aktywnych zespołów polskiej sceny punkrockowej. Ich utwory, takie jak „Dzieciaki Atakujące Policję” , „Co Warte Jest Życie” czy „Pieśń Aniołów” , na stałe zapisały się w historii rodzimego rocka. Choć zespół wyrósł z punk rocka, nigdy nie ograniczał się wyłącznie do jego najbardziej surowej i buntowniczej odsłony. W muzyce The Analogs słychać zarówno ciężar gitar, jak i melodyjność oraz rytmiczne wpływy rhythm and bluesa. Proste, ale wyraziste aranżacje pozwalają mocno wybrzmieć gitarom i przede wszystkim tekstom.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/the-analogs-rybnik-koncert"
+    },
+    {
+      "id": "iryb-kalwi-remi-electro-club-hits-w-rybniku",
+      "title": "Kalwi & REMI | ELECTRO CLUB HITS w Rybniku",
+      "category": "Impreza",
+      "start": "2026-12-12T21:00",
+      "end": null,
+      "venue": "Rybnik",
+      "description": "Kalwi & REMI, twórcy klubowego hitu „Explosion”, wystąpią w Rybniku z setem pełnym electro i tanecznych przebojów. Szykuje się sobotni wieczór z muzyką, którą wielu zna z parkietów i milionów odtworzeń — warto wpisać to wydarzenie w weekendowe plany. Wydarzenie odbędzie się 12 grudnia 2026 roku (sobota) o godz. 21:00 w klubie Face 2 Face przy ul. Wiejskiej 1A w Rybniku . Wstęp kosztuje 40 zł , a wydarzenie jest przeznaczone dla osób od 18. roku życia. Więcej aktualności z Rybnika znajdziesz na stronie głównej irybnik.pl , a wydarzenia i imprezy na najbliższe dni zawsze na irybnik.pl/wydarzenie . Kalwi & REMI kojarzeni są z utworami „Explosion”, „You and I”, „Girls”, „Imagination” i „Unbreakable”. W Face 2 Face czekają trzy poziomy klubu, strefa chillout oraz przestrzenie otwierane zależnie od wydarzenia.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/kalwi-remi-electro-club-hits-w-rybniku"
+    },
+    {
+      "id": "iryb-zimowa-liga-pneumatyczna-runda-i-w-rybniku",
+      "title": "Zimowa Liga Pneumatyczna – runda I w Rybniku",
+      "category": "Sport",
+      "start": "2026-12-13T08:00",
+      "end": null,
+      "venue": "Rybnik",
+      "description": "Pierwsza runda Zimowej Ligi Pneumatycznej odbędzie się 13 grudnia 2026 roku (niedziela) o godz. 08:00 na strzelnicy przy Prostej 11 w Rybniku . Zawody obejmą strzelanie z pistoletu pneumatycznego i karabinu pneumatycznego, po 60 strzałów w każdej konkurencji. Rywalizacja będzie prowadzona z obserwatorem, a starty mogą być wykorzystane do uzyskania licencji na nowy rok. Najświeższe wiadomości z Rybnika czekają na stronie głównej irybnik.pl , a koncerty, spotkania i imprezy na najbliższe dni – w kalendarzu wydarzeń . W pierwszej rundzie ligi zaplanowano dwie konkurencje: Zawody odbędą się z obserwatorem. To ostatnia szansa w klubie na zdobycie startów potrzebnych do licencji na nowy rok.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/zimowa-liga-pneumatyczna-runda-i-w-rybniku"
     },
     {
       "id": "bilnya-galeria-sztuki-rzeczna-202612131100",
@@ -107,15 +269,59 @@
       "sourceUrl": "https://biletyna.pl/wystawa/Galeria-Sztuki-Rzeczna?eid=726706#opis"
     },
     {
-      "id": "bilnya-osiecka-krolowa-piosenki-202612131807",
-      "title": "Osiecka Królową Piosenki",
+      "id": "iryb-warsztaty-pamiatkowy-medalion-rogera-prowadzenie-klaudia-urb",
+      "title": "WARSZTATY | Pamiątkowy medalion Rogera... | prowadzenie: Klaudia Urbańczyk w Rybniku",
+      "category": "Warsztaty",
+      "start": "2026-12-13T12:00",
+      "end": null,
+      "venue": "Rybnik",
+      "description": "13 grudnia 2026 roku w Edukatorium Juliusz w Rybniku odbędą się warsztaty tworzenia pamiątkowego medalionu z mikrohaftem. Zajęcia są przeznaczone dla dzieci od 7. roku życia oraz osób dorosłych. Uczestnicy wykonają motyw skrzydeł motyla z osobistymi inicjałami, a gotową pracę umieszczą w drewnianej ramce, którą można wykorzystać jako naszyjnik lub brelok. Warsztaty poprowadzi Klaudia Urbańczyk z Akademii Samodzielności. Więcej lokalnych informacji z Rybnika jest na irybnik.pl . Sprawdź też, co dzieje się w najbliższych dniach – wydarzenia i imprezy zbieramy na irybnik.pl/wydarzenie . Podczas zajęć uczestnicy wykonają mikrohaft przedstawiający skrzydła motyla z wplecionymi osobistymi inicjałami. Gotowy haft zostanie umieszczony w drewnianej ramce, która może służyć jako naszyjnik albo brelok. Warsztaty poprowadzi Klaudia Urbańczyk z Akademii Samodzielności .",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/warsztaty-pamiatkowy-medalion-rogera-prowadzenie-klaudia-urbanczyk-w-rybniku"
+    },
+    {
+      "id": "iryb-otwarcie-nowej-siedziby-filii-nr-18-w-rybniku",
+      "title": "Otwarcie nowej siedziby Filii nr 18 w Rybniku",
+      "category": "Impreza",
+      "start": "2026-12-13T14:00",
+      "end": null,
+      "venue": "Rybnik",
+      "description": "Nowa siedziba bibliotecznej filii przy ul. Chabrowej stanie się miejscem uroczystego otwarcia połączonego z atrakcjami dla dzieci i dorosłych. W programie znalazły się literacka przygoda, warsztaty, muzyka oraz wystawa multimedialna. Codziennie nowe informacje z Rybnika publikujemy na irybnik.pl . Planujesz wolny czas? Aktualne wydarzenia i imprezy znajdziesz zawsze na irybnik.pl/wydarzenie . Podczas wydarzenia zaplanowano animacje dla dzieci oraz spotkanie z Kubusiem Puchatkiem w ramach literackiej przygody. Uczestnicy będą mogli także wziąć udział w warsztatach z klockami LEGO i wybrać się w muzyczną podróż. Program uzupełnią wystawa multimedialna, kiermasz książek oraz poczęstunek dla gości. Nowa filia biblioteki przy Chabrowej zastąpi dwie wypożyczalnie",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/otwarcie-nowej-siedziby-filii-nr-18-w-rybniku"
+    },
+    {
+      "id": "iryb-cos-z-niczego-zawieszki-do-prezentow-i-wizytowki-na-stol-wig",
+      "title": "Coś z niczego. Zawieszki do prezentów i wizytówki na stół wigilijny w Rybniku",
+      "category": "Impreza",
+      "start": "2026-12-13T15:00",
+      "end": null,
+      "venue": "Halo! Rybnik",
+      "description": "13 grudnia 2026 roku w halo! Rybnik odbędą się świąteczne warsztaty „Coś z niczego” dla osób zainteresowanych rękodziełem, także bez wcześniejszego doświadczenia. Podczas spotkania uczestnicy przygotują świąteczne kartki, zawieszki do prezentów i wizytówki na wigilijny stół. Warsztaty poprowadzi Czesława Brańska. Coś z niczego – jesienne ozdoby w Rybniku Codziennie nowe informacje z Rybnika publikujemy na irybnik.pl . Planujesz wolny czas? Aktualne wydarzenia i imprezy znajdziesz zawsze na irybnik.pl/wydarzenie . Podczas spotkania z cyklu „Coś z niczego” uczestnicy wykonają świąteczne kartki, zawieszki do prezentów oraz wizytówki na wigilijny stół. Zajęcia poprowadzi Czesława Brańska .",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/cos-z-niczego-zawieszki-do-prezentow-i-wizytowki-na-stol-wigilijny-w-rybniku"
+    },
+    {
+      "id": "iryb-osiecka-krolowa-piosenki-koncert-w-rybniku",
+      "title": "Osiecka Królową Piosenki: koncert w Rybniku",
       "category": "Koncert",
       "start": "2026-12-13T18:07",
       "end": "2026-12-13T20:07",
-      "venue": "Klub Odyseja, Raciborska 9",
-      "description": "Najpiękniejsze piosenki Agnieszki Osieckiej w wyjątkowych interpretacjach 🎶✨ Bartosz Baltazar Zbroszczyk zabierze Cię w nastrojową podróż przez ponadczasowe teksty, przy akompaniamencie skrzypiec lub akordeonu 🎻🎹 Zarezerwuj bilet i daj się poruszyć słowem i muzyką! 🎟️💕.",
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/koncert/Osiecka-Krolowa-Piosenki-Bartosz-Baltazar-Zbroszczyk?eid=711396#opis"
+      "venue": "Klub Odyseja",
+      "description": "Piosenki Agnieszki Osieckiej zabrzmią w kameralnej odsłonie w Klubie Odyseja w Rybniku. W programie znajdą się utwory znane z interpretacji m.in. Maryli Rodowicz, Marka Grechuty, Edyty Geppert i Skaldów. Data: 13 grudnia 2026 roku (niedziela), godz. 18:07 Miejsce: Klub Odyseja, Rybnik Bilety: dostępne w serwisach KupBilecik, Biletyna i Biletomat. Ceny nie podano. Codziennie nowe informacje z Rybnika publikujemy na irybnik.pl . Planujesz wolny czas? Aktualne wydarzenia i imprezy znajdziesz zawsze na irybnik.pl/wydarzenie . Podczas koncertu zabrzmią utwory, które przed laty wykonywali m.in. Edmund Fetting, Krystyna Janda, Łucja Prus i Seweryn Krajewski. To muzyczna podróż przez piosenki pełne charakterystycznych tekstów i melodii, które na stałe zapisały się w polskiej kulturze.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/osiecka-krolowa-piosenki-koncert-w-rybniku"
+    },
+    {
+      "id": "iryb-swiateczny-kiermasz-przystani-w-rybniku",
+      "title": "Świąteczny kiermasz „Przystani” w Rybniku",
+      "category": "Impreza",
+      "start": "2026-12-14T09:00",
+      "end": null,
+      "venue": "Rybnik",
+      "description": "Od 14 do 20 grudnia 2026 roku w Rybniku odbędzie się Świąteczny kiermasz „Przystani”, organizowany przez Warsztat Terapii Zajęciowej nr 1 „Przystań”. Wydarzenie ma wesprzeć uczestników warsztatu. Kiermasz będzie działać w kilku punktach miasta, między innymi w Urzędzie Miasta Rybnika i C.H. Focus Mall. Świąteczny kiermasz „Przystani” pojawi się w kilku punktach Rybnika Codziennie nowe informacje z Rybnika publikujemy na irybnik.pl . Planujesz wolny czas? Aktualne wydarzenia i imprezy znajdziesz zawsze na irybnik.pl/wydarzenie . Kiermasz będzie odbywać się w kolejnych lokalizacjach w Rybniku. 18, 19 i 20 grudnia zaplanowano go w C.H. Focus Mall, w godzinach 9:00–21:00 .",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/swiateczny-kiermasz-przystani-w-rybniku"
     },
     {
       "id": "tzr-nikt-nie-wie",
@@ -129,15 +335,37 @@
       "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/nikt-nie-wie.html"
     },
     {
-      "id": "tzr-nasza-rewolucja",
-      "title": "Nasza rewolucja",
-      "category": "Film",
+      "id": "iryb-wernisaz-wystawy-kartka-rybnickiego-artysty-w-rybniku",
+      "title": "Wernisaż wystawy „Kartka Rybnickiego Artysty” w Rybniku",
+      "category": "Wystawa",
+      "start": "2026-12-14T17:30",
+      "end": null,
+      "venue": "Rybnik",
+      "description": "W poniedziałek 14 grudnia 2026 roku o godz. 17:30 w Bibliotece Głównej w Rybniku odbędzie się wernisaż wystawy „Kartka Rybnickiego Artysty”, prezentującej prace lokalnych artystek i artystów. Podczas wydarzenia będzie można zobaczyć oryginalne obrazy oraz ich reprodukcje przygotowane jako świąteczne kartki pocztowe. Prace przedstawiają między innymi baśniowe i wyobrażone oblicza Rybnika. Dochód ze sprzedaży zostanie przeznaczony na wsparcie rybnickiego hospicjum stacjonarnego. Codziennie nowe informacje z Rybnika publikujemy na irybnik.pl . Planujesz wolny czas? Aktualne wydarzenia i imprezy znajdziesz zawsze na irybnik.pl/wydarzenie . Wystawa jest częścią trzeciej edycji akcji „Kartka Rybnickiego Artysty”, do której redakcja „Gazety Rybnickiej” zaprosiła twórczynie i twórców z Rybnika. Ich prace pokazują miasto w baśniowej i wyobrażonej odsłonie: od deptaku z linoskoczkiem na linie między wieżami bazyliki po przytulające się familoki z czerwonej cegły i róże bez kolców. Wśród prezentowanych motywów znajdzie się „Leśne miasto” autorstwa Marii Budny-Malczewskiej , przedstawiające tajemniczą nimfę. Podczas wernisażu będzie można obejrzeć oryginalne obrazy oraz małe reprodukcje w formie świątecznych kartek pocztowych. Dochód z ich sprzedaży wesprze rybnickie hospicjum stacjonarne.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/wernisaz-wystawy-kartka-rybnickiego-artysty-w-rybniku"
+    },
+    {
+      "id": "iryb-meski-krag-masculinum-rybnik-grupa-ii",
+      "title": "Męski Krąg Masculinum Rybnik grupa II",
+      "category": "Impreza",
+      "start": "2026-12-14T18:30",
+      "end": null,
+      "venue": "Rybnik",
+      "description": "14 grudnia 2026 roku w Rybniku odbędzie się spotkanie Męskiego Kręgu Masculinum, przeznaczone dla mężczyzn zainteresowanych szczerymi rozmowami i wspólnym spędzeniem czasu. Uczestnicy będą mogli rozmawiać o swoich doświadczeniach, trudnościach i wątpliwościach, a także pobyć razem w milczeniu. Spotkanie potrwa od 18:30 do 21:30 w Moc Autentyczności przy ul. Rudzkiej 193. Więcej lokalnych informacji z Rybnika jest na irybnik.pl . Sprawdź też, co dzieje się w najbliższych dniach – wydarzenia i imprezy zbieramy na irybnik.pl/wydarzenie . Męski Krąg to kameralne spotkanie mężczyzn oparte na poufności, szacunku i dobrowolności. Rozmowy mogą dotyczyć trudnych spraw, osobistych wątpliwości czy codziennych doświadczeń. Jest też miejsce na śmiech i wspólne milczenie. Udział nie wymaga przygotowania ani zgłaszania konkretnego problemu. Spotkanie poprowadzi Radosław , moderator Męskich Kręgów Fundacji Masculinum. Grupa spotyka się w poniedziałki co trzy tygodnie.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/meski-krag-masculinum-rybnik-grupa-ii"
+    },
+    {
+      "id": "iryb-nasza-rewolucja-w-rybniku",
+      "title": "NASZA REWOLUCJA w Rybniku",
+      "category": "Impreza",
       "start": "2026-12-14T19:00",
       "end": null,
       "venue": "Teatr Ziemi Rybnickiej",
-      "description": "On – żywiołowy, głośny, charyzmatyczny. Ona – odważna, delikatna, pełna ciepła. Bezgranicznie w sobie zakochani i przekonani, że razem mogą zmieniać świat – Jacek i Grażyna Kuroniowie. Rezygnują z prywatności, by oddać życie walce o wolność. Ich mieszkanie staje się \"kwaterą główną\" opozycji; miejscem spotkań ludzi gotowych ryzykować wszystko w imię lepszego jutra. Ale wielka idea oznacza też ogromną cenę: chwile intensywnej intymności przeplatają się z latami rozłąki, kiedy dzielą ich więzienne kraty. Wybuch stanu wojennego zmusza małżonków do podejmowania decyzji, których nikt nie chciałby podejmować. Czy w tak potwornie trudnych czasach miłość może zwyciężyć?",
-      "sourceName": "TZR",
-      "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/nasza-rewolucja.html"
+      "description": "14 grudnia 2026 roku w Rybniku odbędzie się pokaz filmu „NASZA REWOLUCJA”, przeznaczony dla widzów zainteresowanych polskim kinem i historią opozycji. Seans rozpocznie się o godz. 19:00 w Sali Widowiskowej Teatru Ziemi Rybnickiej. Film Piotra Domalewskiego opowiada o Grażynie i Jacku Kuroniach, ich miłości, wspólnej walce o wolność i wpływie tej walki na rodzinę. Więcej lokalnych informacji z Rybnika jest na irybnik.pl . Sprawdź też, co dzieje się w najbliższych dniach – wydarzenia i imprezy zbieramy na irybnik.pl/wydarzenie . Film przedstawia Grażynę i Jacka Kuroniów, którzy otwierają swoje mieszkanie dla osób związanych z opozycją. Opowieść skupia się na ich relacji, wspólnej walce o wolność oraz cenie, jaką zaangażowanie ponosi ich rodzina. „NASZA REWOLUCJA” to polska produkcja z 2026 roku w reżyserii Piotra Domalewskiego . Film trwa 125 minut .",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/nasza-rewolucja-w-rybniku"
     },
     {
       "id": "bilnya-galeria-sztuki-rzeczna-202612150900",
@@ -151,15 +379,15 @@
       "sourceUrl": "https://biletyna.pl/wystawa/Galeria-Sztuki-Rzeczna?eid=726898#opis"
     },
     {
-      "id": "dk-chw-4-rybnickie-forum-naukowe-20261215",
-      "title": "4.Rybnickie Forum Naukowe",
-      "category": "Inne",
+      "id": "iryb-4-rybnickie-forum-naukowe-bitwa-o-umysly-wojna-kognitywna-w",
+      "title": "4. Rybnickie Forum Naukowe: Bitwa o umysły – wojna kognitywna w XXI wieku",
+      "category": "Impreza",
       "start": "2026-12-15T12:00",
       "end": null,
       "venue": "Dom Kultury Rybnik-Chwałowice",
-      "description": "We wtorek 15 grudnia 2026 roku o 12:00 zapraszamy na 4. Rybnickie Forum Naukowe. Wydarzenie dla szkolnych grup zorganizowanych, obowiązują wcześniejsze zgłoszenia, które przyjmuje IV LO im. M. Kopernika w Rybniku.",
-      "sourceName": "DK Chwałowice",
-      "sourceUrl": "https://www.dkchwalowice.pl/?news=52712"
+      "description": "Jak wpływa się na ludzkie myślenie i postrzeganie rzeczywistości? Tematowi wojny kognitywnej w XXI wieku będzie poświęcone 4. Rybnickie Forum Naukowe. Spotkanie skierowane do szkolnych grup zorganizowanych odbędzie się w Domu Kultury w Rybniku-Chwałowicach. Forum zaplanowano na wtorek, 15 grudnia 2026 roku, o godz. 12:00 . Miejscem spotkania będzie Dom Kultury w Rybniku-Chwałowicach przy ul. 1 Maja 91b w Rybniku . Wydarzenie jest przeznaczone dla szkolnych grup zorganizowanych. Udział wymaga wcześniejszego zgłoszenia w IV LO im. M. Kopernika w Rybniku . Więcej aktualności z Rybnika znajdziesz na stronie głównej irybnik.pl , a wydarzenia i imprezy na najbliższe dni zawsze na irybnik.pl/wydarzenie .",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/4-rybnickie-forum-naukowe-bitwa-o-umysly-wojna-kognitywna-w-xxi-wieku"
     },
     {
       "id": "bilnya-galeria-sztuki-rzeczna-202612160900",
@@ -173,15 +401,15 @@
       "sourceUrl": "https://biletyna.pl/wystawa/Galeria-Sztuki-Rzeczna?eid=726899#opis"
     },
     {
-      "id": "dk-chw-zdolni-i-skromni-testy-nowych-skeczy-20261216",
-      "title": "Zdolni i skromni: Testy nowych skeczy",
-      "category": "Inne",
+      "id": "iryb-zdolni-i-skromni-nowe-skecze-w-chwalowicach",
+      "title": "Zdolni i Skromni: nowe skecze w Chwałowicach",
+      "category": "Impreza",
       "start": "2026-12-16T18:00",
       "end": "2026-12-16T19:30",
       "venue": "Dom Kultury Rybnik-Chwałowice",
-      "description": "16 grudnia 2026 roku o 18:00 Zdolni i skromni: Testy nowych skeczy. Bilety wyprzedane.",
-      "sourceName": "DK Chwałowice",
-      "sourceUrl": "https://www.dkchwalowice.pl/?news=52935"
+      "description": "Zdolni i Skromni przyjadą do Rybniku-Chwałowic, by sprawdzić premierowe skecze przed publicznością. To część przygotowań do dużego projektu telewizyjnego, więc można się spodziewać świeżych pomysłów, muzyki i sporej dawki scenicznego chaosu. 16 grudnia 2026 roku (środa), godz. 18:00 Dom Kultury w Rybniku-Chwałowicach Codziennie nowe informacje z Rybnika publikujemy na irybnik.pl . Planujesz wolny czas? Aktualne wydarzenia i imprezy znajdziesz zawsze na irybnik.pl/wydarzenie . Zanim kabaret zaprezentuje swój duży projekt telewizyjny, jego członkowie spędzą kilka dni w górskim domku, pracując nad nowym materiałem. Potem przyjdzie pora na sprawdzian przed żywą widownią — to już trzecie takie testy w tym roku.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/zdolni-i-skromni-nowe-skecze-w-chwalowicach"
     },
     {
       "id": "bilnya-galeria-sztuki-rzeczna-202612170900",
@@ -193,6 +421,28 @@
       "description": null,
       "sourceName": "biletyna.pl",
       "sourceUrl": "https://biletyna.pl/wystawa/Galeria-Sztuki-Rzeczna?eid=726900#opis"
+    },
+    {
+      "id": "iryb-wystawa-rybnik-miasto-z-piernika",
+      "title": "WYSTAWA | Rybnik. Miasto z piernika",
+      "category": "Wystawa",
+      "start": "2026-12-17T09:00",
+      "end": null,
+      "venue": "Rybnik",
+      "description": "W Edukatorium Juliusz w Rybniku odbędzie się wystawa prac konkursowych uczniów Branżowej Szkoły I Stopnia Izby Rzemieślniczej w Rybniku. Ekspozycja będzie prezentowana od 17 grudnia 2026 roku do 10 stycznia 2027 roku, a w dniu otwarcia zaplanowano rozstrzygnięcie konkursu i wręczenie nagród. Główną atrakcją będą miniatury rybnickich budynków, ulic i placów wykonane z piernikowego ciasta. Najświeższe wiadomości z Rybnika czekają na stronie głównej irybnik.pl , a koncerty, spotkania i imprezy na najbliższe dni – w kalendarzu wydarzeń . Ekspozycja prezentuje prace przygotowane w ramach szkolnego konkursu cukierniczego Branżowej Szkoły I Stopnia Izby Rzemieślniczej w Rybniku. Młodzi cukiernicy odtworzyli w pierniku wybrane elementy zabytkowej i współczesnej architektury miasta, w tym budynki, fragmenty ulic oraz place. Przygotowanie miniatur łączyło naukę rzemiosła z pracą twórczą. Uczestnicy dokumentowali wybrane obiekty, wykonywali szkice i poznawali ich architektoniczny charakter.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/wystawa-rybnik-miasto-z-piernika"
+    },
+    {
+      "id": "iryb-spotkanie-z-dr-robertem-kowalczykiem-i-dr-katarzyna-waszynsk",
+      "title": "Spotkanie z dr. Robertem Kowalczykiem i dr Katarzyną Waszyńską w cyklu „Swoją drogą” w Rybniku",
+      "category": "Impreza",
+      "start": "2026-12-17T18:00",
+      "end": null,
+      "venue": "Rybnik",
+      "description": "17 grudnia 2026 roku w Bibliotece Głównej w Rybniku odbędzie się spotkanie z dr Katarzyną Waszyńską i dr. Robertem Kowalczykiem, przeznaczone dla osób zainteresowanych psychologią kryzysu i życiowymi zmianami. Rozmowę w cyklu „Swoją drogą” poprowadzi Lucyna Jarzynka. Jej tematem będzie książka „Całe szczęście to kryzys” oraz sposoby przechodzenia przez trudne doświadczenia i odzyskiwania poczucia siebie. Spotkanie rozpocznie się o godz. 18:00. Najświeższe wiadomości z Rybnika czekają na stronie głównej irybnik.pl , a koncerty, spotkania i imprezy na najbliższe dni – w kalendarzu wydarzeń . Spotkanie z dr Katarzyną Waszyńską i dr. Robertem Kowalczykiem będzie poświęcone psychologicznym aspektom kryzysu. Rozmowa obejmie między innymi zmianę dotychczasowego porządku życia, mierzenie się z cierpieniem, rezygnację z pozornie bezpiecznych schematów oraz poszukiwanie autentyczności. Punktem wyjścia będzie książka „Całe szczęście to kryzys” . Rozmowę poprowadzi Lucyna Jarzynka . Wśród zapowiedzianych tematów znajdą się także odzyskiwanie sprawczości i budowanie samoświadomości w obliczu kryzysów osobistych, relacyjnych oraz partnerskich.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/spotkanie-z-dr-robertem-kowalczykiem-i-dr-katarzyna-waszynska-w-cyklu-swoja-droga-w"
     },
     {
       "id": "bilnya-galeria-sztuki-rzeczna-202612181100",
@@ -215,6 +465,17 @@
       "description": "Dom Kultury w Rybniku-Boguszowicach zaprasza dzieci i młodzież z całej Polski do udziału w konkursie plastycznym „MÓJ PRZYJACIEL WYOBRAŹNIA”. Chcemy zobaczyć świat oczami młodych artystów. Ich pomysły, marzenia, fantastyczne stworzenia i niezwykłe historie. Bez kopiowania cudzych pomysłów i przekonania, że niebieski słoń albo latająca szafa to coś niestosownego. Oferujemy Wam mnóstwo miejsca na własną interpretację! KTO MOŻE WZIĄĆ UDZIAŁ? Zapraszamy przedszkolaki i uczniów szkół podstawowych z całej Polski. Konkurs odbywa się w czterech kategoriach wiekowych: dzieci z przedszkoli (4-6 lat), uczniowie klas I – III, uczniowie klas IV – VI, uczniowie klas VII – VIII. ZADANIE KONKURSOWE Pokaż nam, kim lub czym jest TWÓJ PRZYJACIEL – WYOBRAŹNIA!Możesz go narysować, namalować albo stworzyć z wykorzystaniem różnych technik plastycznych. Może być zabawny, tajemniczy, trochę zwariowany lub zupełnie niepodobny do niczego, co znamy. Najważniejsze, żeby był Twój! Techniki i formaty prac: rysunek, malarstwo, płaskie techniki mieszane – format A3, grafika – format A4 lub A3. Nie dopuszczamy materiałów sypkich ani plasteliny. Każdy uczestnik może zgłosić jedną, samodzielnie wykonaną pracę. Prace stworzone przy użyciu sztucznej inteligencji nie będą brały udziału w konkursie. TERMIN NADSYŁANIA PRAC – 18 GRUDNIA 2026 r. Prace można dostarczyć osobiście lub przesłać pocztą na adres: Dom Kultury w Rybniku-Boguszowicach Plac Pokoju 1, 44-253 Rybnik Z dopiskiem: „MÓJ PRZYJACIEL WYOBRAŹNIA” W przypadku wysyłki decyduje data stempla pocztowego. Do każdej pracy należy dołączyć wypełnioną kartę zgłoszenia, przyklejoną na jej odwrocie. Prosimy nie oprawiać, nie rolować ani nie podklejać prac. NAGRODY I FINAŁ KONKURSU Na zdobywców trzech pierwszych miejsc w każdej kategorii wiekowej czekają nagrody rzeczowe i dyplomy. 15 stycznia 2027 r. w Domu Kultury w Rybniku-Boguszowicach odbędzie się uroczysta prezentacja prac, ogłoszenie wyników i wręczenie nagród. Laureatów poinformujemy drogą mailową. Nagrody nie są wysyłane pocztą. Można będzie je odebrać do 20 marca 2027 r. POBIERZ DOKUMENTY KONKURSOWE: REGULAMIN KONKURSU KARTA ZGŁOSZENIA KONTAKT Z ORGANIZATOREM Dom Kultury w Rybniku-Boguszowicach tel. +48 885 605 588, 32 42 52 016 e-mail: zaopatrzenie@dkboguszowice.pl Rodzice, nauczyciele, wychowawcy – zaproponujcie ten konkurs swoim młodym artystom! Resztą niech się zajmie dziecięca wyobraźnia!",
       "sourceName": "DK Boguszowice",
       "sourceUrl": "https://dkboguszowice.pl/wydarzenie/ogolnopolski-konkurs-plastyczny-moj-przyjaciel-wyobraznia/"
+    },
+    {
+      "id": "iryb-ustawienia-systemowe-praca-grupowa-w-rybniku",
+      "title": "Ustawienia systemowe – praca grupowa w Rybniku",
+      "category": "Impreza",
+      "start": "2026-12-18T17:00",
+      "end": null,
+      "venue": "Rybnik",
+      "description": "W Rybniku odbędą się dwudniowe ustawienia systemowe poświęcone relacjom rodzinnym oraz sytuacjom zawodowym. To forma pracy w grupie, która może pomóc przyjrzeć się powtarzającym się schematom i emocjonalnym uwikłaniom. 18 grudnia 2026 r. (piątek), godz. 17:00 – 19 grudnia 2026 r. (sobota), godz. 17:00 Miejsce: ul. Św. Antoniego 10, 44-200 Rybnik Więcej aktualności z Rybnika znajdziesz na stronie głównej irybnik.pl , a wydarzenia i imprezy na najbliższe dni zawsze na irybnik.pl/wydarzenie . Pełna nazwa wydarzenia to Ustawienia systemowe rodzin, firm i organizacji . Praca grupowa koncentruje się na tym, jak rodzinne doświadczenia, przekonania i lojalności mogą wpływać na obecne życie. Uczestnicy przyglądają się powtarzającym się wzorcom, uznają ich znaczenie i szukają sposobu, by nie przenosić dawnych obciążeń na własną codzienność.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/ustawienia-systemowe-praca-grupowa-w-rybniku"
     },
     {
       "id": "dk-bog-11182-filmowy-zefir-czterogwiazdkowa-komedia-romantyczna",
@@ -261,6 +522,28 @@
       "sourceUrl": "https://biletyna.pl/wystawa/Galeria-Sztuki-Rzeczna?eid=726902#opis"
     },
     {
+      "id": "iryb-warsztaty-godne-swieta-w-rybniku-o-slaskich-tradycjach-bozon",
+      "title": "Warsztaty „Godne święta” w Rybniku o śląskich tradycjach bożonarodzeniowych",
+      "category": "Warsztaty",
+      "start": "2026-12-19T11:00",
+      "end": null,
+      "venue": "Muzeum w Rybniku",
+      "description": "19 grudnia 2026 roku w Muzeum im. o. Emila Drobnego w Rybniku odbędą się rodzinne warsztaty „Godne święta – śląskie tradycje bożonarodzeniowe dawniej i dziś”. Spotkanie będzie okazją do rozmowy o dawnych i współczesnych zwyczajach świątecznych oraz międzypokoleniowej wymiany doświadczeń. W programie znajdzie się wspólne muzykowanie przy kolędach i wykonanie domowego lampionu. Warsztaty są przeznaczone dla dzieci i dorosłych. Codziennie nowe informacje z Rybnika publikujemy na irybnik.pl . Planujesz wolny czas? Aktualne wydarzenia i imprezy znajdziesz zawsze na irybnik.pl/wydarzenie . Warsztaty poprowadzi Marta Konsek-Suchan . Uczestnicy porozmawiają o tym, jak przygotowywano się do Bożego Narodzenia i obchodzono święta dawniej, a jak robi się to współcześnie. Będzie też miejsce na wspomnienia rodzinnych zwyczajów, przekazywanych między pokoleniami. W części muzycznej zaplanowano kolędowanie z instrumentami i przeszkadzajkami. Każdy uczestnik wykona również kolorowy klosz na świeczkę, który posłuży jako domowy lampion.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/warsztaty-godne-swieta-w-rybniku-o-slaskich-tradycjach-bozonarodzeniowych"
+    },
+    {
+      "id": "iryb-rybnik-turniej-mtg-cube-draft",
+      "title": "[RYBNIK] Turniej MTG - Cube Draft",
+      "category": "Sport",
+      "start": "2026-12-19T11:00",
+      "end": null,
+      "venue": "Rybnik",
+      "description": "Turniej Magic: The Gathering w formacie Cube Draft odbędzie się 19 grudnia 2026 roku w sklepie Jaskinia Trolla w Rybniku. Wydarzenie jest przeznaczone dla graczy MTG, a przygotowany przez lokalnego gracza Bzyka zestaw kart obejmuje między innymi motywy Goblinów, kotów, blinkowania i proliferacji. Początek zaplanowano na godzinę 11:00, a limit uczestników wynosi 16 osób. Wpisowe to 20 zł, przeznaczone na nagrody. Więcej aktualności z Rybnika znajdziesz na stronie głównej irybnik.pl , a wydarzenia i imprezy na najbliższe dni zawsze na irybnik.pl/wydarzenie . Zestaw kart przygotował Bzyk , lokalny gracz. Wśród motywów dostępnych w Cube znalazły się: Na miejscu będą dostępne koszulki, podstawowe lądy i tokeny, więc nie trzeba przynosić własnych. Kostki mogą przydać się do prywatnego użytku. W Cube nie ma planeswalkerów, bitew, sag, ekwipunków, aur, pojazdów, kart dwustronnych, kart zakrytych ani kart split. Wykluczono również bezkolorowe koszty z symbolami Diamond i Waste.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/rybnik-turniej-mtg-cube-draft"
+    },
+    {
       "id": "bilnya-rodzinne-soboty-w-rzecznej-202612191130",
       "title": "Rodzinne soboty w Rzecznej",
       "category": "DlaDzieci",
@@ -283,15 +566,37 @@
       "sourceUrl": "https://biletyna.pl/targi/Rybnik-Targi-Terrarystyczne-Exoticarium?eid=729404#opis"
     },
     {
-      "id": "tzr-krolewna-sniezka-i-siedmiu-rybnickich-krasnoludkow-122026",
-      "title": "Królewna Śnieżka i siedmiu rybnickich krasnoludków",
+      "id": "bilnya-krolewna-sniezka-i-7-rybnickich-krasnoludkow-202612191300",
+      "title": "Królewna Śnieżka i 7 rybnickich krasnoludków",
       "category": "Spektakl",
       "start": "2026-12-19T13:00",
+      "end": "2026-12-19T14:30",
+      "venue": "Teatr Ziemi Rybnickiej, ul. Plac Teatralny im. Kazimierza Kutza 1",
+      "description": "Premiera „Królewny Śnieżki i 7 rybnickich krasnoludków” – lokalna bajka z gwiazdami Rybnika! 🎭.",
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/spektakl/Krolewna-Sniezka-i-7-rybnickich-krasnoludkow?eid=722203#opis"
+    },
+    {
+      "id": "iryb-krolewna-sniezka-i-siedmiu-rybnickich-krasnoludkow-wraca-na",
+      "title": "Królewna Śnieżka i siedmiu rybnickich krasnoludków wraca na scenę",
+      "category": "Spektakl",
+      "start": "2026-12-19T16:00",
       "end": "2026-12-19T19:00",
       "venue": "Teatr Ziemi Rybnickiej",
-      "description": "„Królewna Śnieżka i siedmiu rybnickich krasnoludków” w scenariuszu i reżyserii ks. Marka Norasa, na długo pozostanie w naszej pamięci. Na scenie pojawia się kilku znanych rybniczan, na czele z prezydentem Piotrem Kuczerą. Spektaklowi towarzyszy muzyka na żywo w wykonaniu zespołu Carrantuohill, a taneczną oprawę zapewni formacja Salake, zapowiada się więc świetna zabawa.",
-      "sourceName": "TZR",
-      "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/krolewna-sniezka-i-siedmiu-rybnickich-krasnoludkow-122026.html"
+      "description": "Baśń o Śnieżce nabierze w Rybniku lokalnego charakteru: na scenie pojawią się znani rybniczanie, a o muzykę na żywo zadba zespół Carrantuohill. Taneczną energię wniesie formacja Salake. To pomysł na wyjątkowe popołudnie — warto wybrać się na spektakl. Sobota, 19 grudnia 2026 roku, godz. 16:00 Teatr Ziemi Rybnickiej , Plac Teatralny im. Kazimierza Kutza 1, 44-200 Rybnik Sprzedaż biletów rozpocznie się w poniedziałek, 26 października, o godz. 12:00. Po spektaklu będzie można wesprzeć powstające hospicjum w Rybniku. Rybnicka Śnieżka - teatralna baśń z humorem, muzyką na żywo i wsparciem dla hospicjum",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/krolewna-sniezka-i-siedmiu-rybnickich-krasnoludkow-wraca-na-scene"
+    },
+    {
+      "id": "iryb-rybnik-jaskiniowa-wigilijka-w-rybniku",
+      "title": "[RYBNIK] Jaskiniowa Wigilijka w Rybniku",
+      "category": "Impreza",
+      "start": "2026-12-19T17:00",
+      "end": null,
+      "venue": "Rybnik",
+      "description": "Jaskiniowa Wigilijka odbędzie się 19 grudnia 2026 roku w Rybniku. Spotkanie jest przeznaczone dla osób zainteresowanych grami oraz tych, którzy chcą porozmawiać i spędzić czas w hobbystycznym gronie. W programie są planszówki, karcianki, gry bitewne, rozmowy i świąteczny poczęstunek. Wydarzenie rozpocznie się o godz. 17:00 przy ulicy Tadeusza Kościuszki 44. Wigilijka w Jaskini — planszówki, karcianki i świąteczna atmosfera w Rybniku Więcej lokalnych informacji z Rybnika jest na irybnik.pl . Sprawdź też, co dzieje się w najbliższych dniach – wydarzenia i imprezy zbieramy na irybnik.pl/wydarzenie . Podczas spotkania w Rybniku będzie można zagrać w planszówki, karcianki i gry bitewne. Zaplanowano również rozmowy oraz świąteczny poczęstunek.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/rybnik-jaskiniowa-wigilijka-w-rybniku"
     },
     {
       "id": "bilnya-candle-live-music-koncert-przy-swiecach-202612191800",
@@ -303,6 +608,50 @@
       "description": "✨ Koncert instrumentalny przy świecach to wyjątkowe muzyczne przeżycie, które łączy klasykę, jazz, pop i filmowe hity w magicznych aranżacjach 🎻🕯️W blasku świec czeka Cię intymna atmosfera i emocje, które zostają na długo..",
       "sourceName": "biletyna.pl",
       "sourceUrl": "https://biletyna.pl/koncert/Candle-Live-Music-Koncert-przy-swiecach?eid=721984#opis"
+    },
+    {
+      "id": "iryb-koncert-patriotyczny-forteca-i-pozytywka-w-rybniku",
+      "title": "Koncert patriotyczny Forteca i Pozytywka w Rybniku",
+      "category": "Koncert",
+      "start": "2026-12-19T18:00",
+      "end": null,
+      "venue": "Klub Odyseja",
+      "description": "Mocne gitarowe brzmienia i pamięć o wydarzeniach, które na trwałe zapisały się w historii Polski — taki będzie koncert patriotyczny w Klubie Odyseja. 19 grudnia w Rybniku wystąpią Forteca i Pozytywka. Warto spędzić ten wieczór przy muzyce na żywo. Więcej aktualności z Rybnika znajdziesz na stronie głównej irybnik.pl , a wydarzenia i imprezy na najbliższe dni zawsze na irybnik.pl/wydarzenie . Koncert upamiętni stan wojenny — jedno z najtrudniejszych wydarzeń w powojennej historii Polski. Na scenie pojawią się Pozytywka i Forteca, a w programie znajdą się bezkompromisowe teksty, gitarowe riffy i patriotyczne emocje. To propozycja dla osób, które chcą posłuchać mocnej muzyki i wspólnie przypomnieć o tych, którzy walczyli o wolność.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/koncert-patriotyczny-forteca-i-pozytywka-w-rybniku"
+    },
+    {
+      "id": "iryb-swiateczne-nocowanie-w-fit-more-w-rybniku",
+      "title": "Świąteczne Nocowanie w Fit&More w Rybniku",
+      "category": "Sport",
+      "start": "2026-12-19T19:00",
+      "end": null,
+      "venue": "Rybnik",
+      "description": "Świąteczna noc pełna ruchu, filmów i spotkania z Mikołajem szykuje się w Fit&More w Rybniku. To propozycja dla dzieci i młodzieży w wieku 7–16 lat — z nocowaniem, sportowymi atrakcjami i pizzą na kolację. Wydarzenie rozpocznie się 19 grudnia 2026 roku (sobota) o godz. 19:00 i zakończy 20 grudnia (niedziela) o godz. 8:00 . Miejscem nocowania będzie Fit&More przy ul. Grunwaldzkiej 46 w Rybniku . Udział kosztuje 219 zł dla pierwszych 10 osób , a następnie 229 zł . W sprawie zapisów można zadzwonić pod numer 881 782 279 lub 881 204 021 . Więcej aktualności z Rybnika znajdziesz na stronie głównej irybnik.pl , a wydarzenia i imprezy na najbliższe dni zawsze na irybnik.pl/wydarzenie .",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/swiateczne-nocowanie-w-fit-more-w-rybniku"
+    },
+    {
+      "id": "iryb-etnotronica-w-rybniku-rita-raga-etnochowa-drums-trans-i-jeet",
+      "title": "Etnotronica w Rybniku Rita Raga, Etnochowa drums & trans i Jeetson DJ sets",
+      "category": "Impreza",
+      "start": "2026-12-19T20:00",
+      "end": null,
+      "venue": "Rybnik",
+      "description": "19 grudnia 2026 roku w Art Cafe w Rybniku odbędzie się Etnotronica, łącząca etniczne rytmy z muzyką elektroniczną. Wydarzenie jest skierowane do osób zainteresowanych brzmieniami od downtempo i organic house po głęboką muzykę progresywną. W programie znalazły się koncerty Rity Ragi i Etnochowej oraz sety DJ-skie Jeetsona. Początek zaplanowano na godz. 20:00. Więcej aktualności z Rybnika znajdziesz na stronie głównej irybnik.pl , a wydarzenia i imprezy na najbliższe dni zawsze na irybnik.pl/wydarzenie . Program obejmuje koncerty oraz sety DJ-skie przed występami i po nich: Występy odbędą się w specjalnie udekorowanej przestrzeni klubu Art Cafe w Rybniku.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/etnotronica-w-rybniku-rita-raga-etnochowa-drums-trans-i-jeetson-dj-sets"
+    },
+    {
+      "id": "iryb-noc-after-dark-sobota-18-w-rybniku",
+      "title": "NOC AFTER DARK Sobota 18+ w Rybniku",
+      "category": "Impreza",
+      "start": "2026-12-19T21:45",
+      "end": null,
+      "venue": "Rybnik",
+      "description": "NOC AFTER DARK to sobotnia impreza dla osób pełnoletnich, która odbędzie się 19 grudnia 2026 roku w klubie NOC przy ulicy Kościelnej 6 w Rybniku. Wydarzenie rozpocznie się o 21:45 i potrwa do 4:00 następnego dnia. W programie zaplanowano muzykę house, R&B i klubowe hity. Wstęp kosztuje 30 zł. Codziennie nowe informacje z Rybnika publikujemy na irybnik.pl . Planujesz wolny czas? Aktualne wydarzenia i imprezy znajdziesz zawsze na irybnik.pl/wydarzenie . W trakcie imprezy w klubie NOC zabrzmią house, R&B i klubowe hity . Wydarzenie jest przeznaczone dla osób pełnoletnich. W klubie obowiązuje selekcja oraz zakaz wejścia w dresach. Strój na wieczór powinien wiązać się z kulturą osobistą i pozytywnym nastawieniem. Szatnia jest obowiązkowa.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/noc-after-dark-sobota-18-w-rybniku"
     },
     {
       "id": "bilnya-galeria-sztuki-rzeczna-202612201100",
@@ -360,15 +709,26 @@
       "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/najlepsza-owsianka-na-swiecie.html"
     },
     {
-      "id": "tzr-violetta-villas-dkf",
-      "title": "Violetta Villas",
+      "id": "iryb-strefa-pakowania-prezentow-w-rybniku",
+      "title": "Strefa pakowania prezentów w Rybniku",
+      "category": "Impreza",
+      "start": "2026-12-21T16:00",
+      "end": null,
+      "venue": "Halo! Rybnik",
+      "description": "Strefa pakowania prezentów odbędzie się w poniedziałek 21 grudnia 2026 roku o godz. 16:00 w Halo Rybnik. Wydarzenie jest przeznaczone dla osób, które chcą przygotować świąteczne pakunki i skorzystać z pomocy przy ich pakowaniu. W programie przewidziano wskazówki i praktyczne triki, dobieranie dodatków oraz wstążki, ozdoby i kreatywne pomysły. Uczestnicy mogą zabrać gotowe prezenty ze sobą. Więcej lokalnych informacji z Rybnika jest na irybnik.pl . Sprawdź też, co dzieje się w najbliższych dniach – wydarzenia i imprezy zbieramy na irybnik.pl/wydarzenie . Podczas spotkania w Halo Rybnik uczestnicy będą mogli zapakować przyniesione prezenty. W pakowaniu pomogą wskazówki dotyczące technik i doboru dodatków. Na wydarzenie można przynieść prezenty oraz dostępne materiały do pakowania. Gotowe upominki będzie można zabrać ze sobą.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/strefa-pakowania-prezentow-w-rybniku"
+    },
+    {
+      "id": "iryb-violetta-villas-w-rybniku-seans-filmu-o-artystce",
+      "title": "VIOLETTA VILLAS w Rybniku. Seans filmu o artystce",
       "category": "Film",
       "start": "2026-12-21T19:00",
       "end": null,
       "venue": "Teatr Ziemi Rybnickiej",
-      "description": "Historia najsłynniejszej w historii polskiej divy muzycznej, którą talent i pasja wyniosły na największe sceny Paryża i Las Vegas, opowiedziana z perspektywy jej syna – mimowolnego świadka narodzin i upadku gwiazdy. Walcząc o miłość matki, przegrywa z jej uzależnieniem od wolności, kariery i leków. Paradoksalnie odrzucenie staje się jego ocaleniem. Czas: 2h 6m Gatunek - biograficzny, dramat Rżyseria - Karolina Bielawska, scenariusz - Karolina Bielawska, Małgorzata Gospodarek Produkcja: Polska, Bułgaria",
-      "sourceName": "TZR",
-      "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/violetta-villas-dkf.html"
+      "description": "21 grudnia 2026 roku w Teatrze Ziemi Rybnickiej odbędzie się seans filmu „VIOLETTA VILLAS”, przeznaczony dla osób zainteresowanych historią artystki. Polska i bułgarska produkcja w reżyserii Karoliny Bielawskiej przedstawia jej życie z perspektywy syna. Projekcja rozpocznie się o godz. 19:00 w Rybniku. Codziennie nowe informacje z Rybnika publikujemy na irybnik.pl . Planujesz wolny czas? Aktualne wydarzenia i imprezy znajdziesz zawsze na irybnik.pl/wydarzenie . W programie znalazł się film „VIOLETTA VILLAS” , opowiadający historię artystki widzianą oczami jej syna. Produkcja powstała w Polsce i Bułgarii w 2026 roku. Film wyreżyserowała Karolina Bielawska . Seans potrwa 126 minut .",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/violetta-villas-w-rybniku-seans-filmu-o-artystce"
     },
     {
       "id": "bilnya-galeria-sztuki-rzeczna-202612221200",
@@ -404,15 +764,26 @@
       "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/violetta-villas.html"
     },
     {
-      "id": "tzr-dziki-kon-dziewiec",
-      "title": "Dziki Koń Dziewięć",
-      "category": "Film",
+      "id": "iryb-dziki-kon-dziewiec-w-rybniku",
+      "title": "DZIKI KOŃ DZIEWIĘĆ w Rybniku",
+      "category": "Impreza",
       "start": "2026-12-28T19:00",
       "end": null,
       "venue": "Teatr Ziemi Rybnickiej",
-      "description": "Na krótko przed zamachem stanu w Chile w 1973 roku agenci CIA Chris i Lee zostają wysłani z Santiago na Wyspę Wielkanocną przez swoją szefową, MJ. W cieniu słynnych posągów wyspy wieloletni partnerzy muszą zmierzyć się z mroczną przeszłością i spiskami, które zaczynają wychodzić na jaw. Tymczasem nowa więź Chrisa z dwojgiem zbuntowanych studentów grozi tym, że pobyt wszystkich w tym odległym raju wymknie się spod kontroli.",
-      "sourceName": "TZR",
-      "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/dziki-kon-dziewiec.html"
+      "description": "DKF Ekran Rybnik pokaże film „DZIKI KOŃ DZIEWIĘĆ” w poniedziałek 28 grudnia 2026 roku o godz. 19:00 w Sali Widowiskowej Teatru Ziemi Rybnickiej w Rybniku. To propozycja dla widzów zainteresowanych kinem fabularnym i historiami szpiegowskimi. Akcja filmu rozgrywa się w Chile w 1973 roku, a misja dwóch agentów CIA na Wyspie Wielkanocnej zmienia się po spotkaniu ze studentami. Codziennie nowe informacje z Rybnika publikujemy na irybnik.pl . Planujesz wolny czas? Aktualne wydarzenia i imprezy znajdziesz zawsze na irybnik.pl/wydarzenie . Akcja filmu rozgrywa się w Chile w 1973 roku. Dwaj agenci CIA wyruszają na Wyspę Wielkanocną, gdzie z dala od Santiago powracają sprawy z ich przeszłości. Spotkanie z dwojgiem studentów wpływa na dalszy przebieg misji. Formularz wymaga JavaScriptu — napisz do nas na adres podany niżej.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/dziki-kon-dziewiec-w-rybniku"
+    },
+    {
+      "id": "iryb-44-miedzynarodowy-turniej-szachowy-rybnik-2026-w-rybniku",
+      "title": "44. Międzynarodowy Turniej Szachowy RYBNIK 2026 w Rybniku",
+      "category": "Sport",
+      "start": "2026-12-29T08:30",
+      "end": null,
+      "venue": "Rybnik",
+      "description": "Rybnik na dwa dni stanie się miejscem spotkania miłośników szachów. 44. Międzynarodowy Turniej Szachowy RYBNIK 2026 jest otwarty dla wszystkich zainteresowanych — to okazja, by wziąć udział w szachowym wydarzeniu i poczuć turniejową atmosferę. Turniej odbędzie się 29 grudnia 2026 roku (wtorek), od godz. 8:30 do 30 grudnia (środa), do godz. 16:00 w Szkole Podstawowej nr 2 w Rybniku / Zespole Szkolno-Przedszkolnym nr 10 . Najświeższe wiadomości z Rybnika czekają na stronie głównej irybnik.pl , a koncerty, spotkania i imprezy na najbliższe dni – w kalendarzu wydarzeń . Wydarzenie skierowane jest do wszystkich zainteresowanych szachami. Sama nazwa zapowiada już 44. odsłonę turnieju o międzynarodowym charakterze, a dwudniowa formuła pozwoli w pełni skupić się na szachowych rozgrywkach.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/44-miedzynarodowy-turniej-szachowy-rybnik-2026-w-rybniku"
     },
     {
       "id": "bilnya-galeria-sztuki-rzeczna-202612290900",
@@ -459,6 +830,39 @@
       "sourceUrl": "https://biletyna.pl/spektakl/Golo-i-Wesolo?eid=712049#opis"
     },
     {
+      "id": "iryb-sylwester-2026-w-rybniku-zabawa-do-rana",
+      "title": "Sylwester 2026 w Rybniku: zabawa do rana",
+      "category": "Impreza",
+      "start": "2026-12-31T19:00",
+      "end": null,
+      "venue": "Rybnik",
+      "description": "Ostatni wieczór 2026 roku można spędzić na wspólnej zabawie w Rybniku. OSP Popielów organizuje sylwestrowe spotkanie z oprawą muzyczną, które potrwa do białego rana. Kiedy: czwartek, 31 grudnia 2026 r., od godz. 19:00 Gdzie: ul. Gabrieli Zapolskiej 1, Rybnik Zapisy i informacje: tel. 662 287 841 Więcej aktualności z Rybnika znajdziesz na stronie głównej irybnik.pl , a wydarzenia i imprezy na najbliższe dni zawsze na irybnik.pl/wydarzenie . OSP Popielów zaprasza na wieczór z muzyką i taneczną zabawą. To propozycja dla osób, które chcą przywitać nowy rok w imprezowej atmosferze i zostać na parkiecie aż do rana.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/sylwester-2026-w-rybniku-zabawa-do-rana"
+    },
+    {
+      "id": "iryb-taneczny-sylwester-z-el-pachanguero-filmowa-noc",
+      "title": "Taneczny Sylwester z El Pachanguero: filmowa noc",
+      "category": "Impreza",
+      "start": "2026-12-31T19:00",
+      "end": null,
+      "venue": "Rybnik",
+      "description": "Sylwestrowa noc w Rybniku upłynie pod znakiem kina, tańca i muzyki od latino po popowe oraz disco hity. El Pachanguero szykuje imprezę na dwóch salach, z konkursami, animacjami i wyborem króla oraz królowej balu. Kiedy: 31 grudnia 2026 r. (czwartek), godz. 19:00 – 1 stycznia 2027 r. (piątek), godz. 4:00 Gdzie: Grunwaldzka 46, 44-210 Rybnik Cena za osobę: 170 zł do 20 listopada, 190 zł od 21 listopada do 6 grudnia, 230 zł od 7 do 27 grudnia 2026 r. Zapisy: przez formularz zgłoszeniowy; płatność na wskazane konto po otrzymaniu potwierdzenia e-mail. Stoliki są ośmioosobowe, można zgłaszać się grupą lub pojedynczo. Tematem przewodnim będą postacie ze świata kina, więc pomysłów na sylwestrowe przebranie nie powinno zabraknąć. W programie zaplanowano konkursy z nagrodami, animacje oraz wybór króla i królowej balu. W sali Fux’ja znajdą się stoły i krzesła – to przestrzeń do odpoczynku, rozmów, integracji i udziału w konkursach. W sali Oranż będzie można tańczyć na 200-metrowym parkiecie, przy scenie i dyskotekowych światłach. Muzyczny repertuar obejmie salsę, bachatę i merengue, a także znane przeboje popowe i disco. Impreza ma otwarty charakter, więc taneczne doświadczenie nie jest konieczne.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/taneczny-sylwester-z-el-pachanguero-filmowa-noc"
+    },
+    {
+      "id": "iryb-sylwester-2026-2027-w-face-2-face-w-rybniku",
+      "title": "Sylwester 2026/2027 w Face 2 Face w Rybniku",
+      "category": "Impreza",
+      "start": "2026-12-31T20:00",
+      "end": null,
+      "venue": "Rybnik",
+      "description": "Sylwestrowa impreza w klubie Face 2 Face w Rybniku odbędzie się 31 grudnia 2026 roku od godz. 20:00. Wydarzenie jest przeznaczone dla osób chcących spędzić noc sylwestrową przy muzyce na dwóch parkietach i trzech poziomach klubu. W programie zaplanowano sety DJ-ów, pokaz fajerwerków, pirotechnikę sceniczną, FireSHOW, wyrzutnie CO2 i konfetti. Bilet obejmuje również szwedzki stół, powitalne shoty oraz lampkę wina musującego o północy. Najświeższe wiadomości z Rybnika czekają na stronie głównej irybnik.pl , a koncerty, spotkania i imprezy na najbliższe dni – w kalendarzu wydarzeń . Impreza ma odbywać się na trzech poziomach i dwóch parkietach . W programie muzycznym znaleźli się DJ-e Artur, Kacper i Shogun . Zapowiedziano także pokaz fajerwerków, pirotechnikę sceniczną, FireSHOW przy barze, wyrzutnie CO2 i konfetti. Bilet obejmuje dostęp do szwedzkiego stołu. W menu wymieniono między innymi przekąski typu finger food, roladki tortillowe i serowe, canapé, deskę serów, selekcję wędlin, kabanosy, pieczywo, warzywa marynowane oraz sałatki. Przygotowane mają być również przekąski ziemniaczane, słodkości i popcorn.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/sylwester-2026-2027-w-face-2-face-w-rybniku"
+    },
+    {
       "id": "tzr-skrzypek-na-dachu-wersja-filmowa",
       "title": "Skrzypek na dachu - wersja filmowa!",
       "category": "Film",
@@ -492,6 +896,17 @@
       "sourceUrl": "https://dkboguszowice.pl/wydarzenie/filmowy-zefir-powrot-mcclanea-bezplatny-seans-filmowy/"
     },
     {
+      "id": "iryb-asany-i-tany-joga-i-improwizacja-taneczna-w-pracowni-z-wybor",
+      "title": "Asany i Tany - Joga i Improwizacja Taneczna w Pracowni z Wyboru",
+      "category": "Impreza",
+      "start": "2027-01-10T10:15",
+      "end": null,
+      "venue": "Rybnik",
+      "description": "W Rybniku odbędzie się czterogodzinny warsztat „Asany i Tany - Joga i Improwizacja Taneczna w Pracowni z Wyboru”, łączący łagodną jogę z improwizacją taneczną. Wydarzenie jest skierowane do osób szukających ruchu i relaksu, bez względu na doświadczenie taneczne czy poziom rozciągnięcia. Warsztat zaplanowano na 10 stycznia 2027 roku w godz. 10:15–14:15 w Pracowni z Wyboru w Rybniku. Program obejmuje praktykę jogi, swobodny taniec bez choreografii oraz końcowy relaks i integrację. Więcej lokalnych informacji z Rybnika jest na irybnik.pl . Sprawdź też, co dzieje się w najbliższych dniach – wydarzenia i imprezy zbieramy na irybnik.pl/wydarzenie . Warsztat rozpocznie się od łagodnej praktyki jogi, która ma pomóc rozbudzić ciało, rozluźnić mięśnie i skupić uwagę na oddechu. Następnie uczestnicy przejdą do improwizacji tanecznej. Ruch będzie swobodny, bez choreografii i oceniania; nie jest wymagane wcześniejsze doświadczenie taneczne. Na zakończenie przewidziano wspólną integrację i odpoczynek. Zajęcia są przeznaczone dla osób poszukujących ruchu i relaksacji, które niekoniecznie odnajdują się w formule zajęć fitness.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/asany-i-tany-joga-i-improwizacja-taneczna-w-pracowni-z-wyboru"
+    },
+    {
       "id": "bilnya-wiklinowy-maz-202701111530",
       "title": "Wiklinowy mąż",
       "category": "Film",
@@ -503,15 +918,15 @@
       "sourceUrl": "https://biletyna.pl/film/Wiklinowy-maz?eid=729622#opis"
     },
     {
-      "id": "tzr-przez-sciane",
-      "title": "Przez ścianę",
+      "id": "iryb-przez-sciane-w-rybniku-pokaz-filmu-w-teatrze-ziemi-rybnickie",
+      "title": "PRZEZ ŚCIANĘ w Rybniku – pokaz filmu w Teatrze Ziemi Rybnickiej",
       "category": "Film",
       "start": "2027-01-11T19:00",
       "end": null,
       "venue": "Teatr Ziemi Rybnickiej",
-      "description": "W listopadzie 1947 roku Wiesława Pajdak zostaje aresztowana za działalność w podziemiu antykomunistycznym i trafia do więzienia na Rakowieckiej. Kilka dni później do celi obok trafia Jerzy Śmiechowski. Pewnej nocy rozpoczynają rozmowę przez ścianę za pomocą kodu Morse’a. Choć trudno w to uwierzyć, tak właśnie się poznali.",
-      "sourceName": "TZR",
-      "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/przez-sciane.html"
+      "description": "Pokaz filmu „PRZEZ ŚCIANĘ” odbędzie się w poniedziałek 11 stycznia 2027 roku o godz. 19:00 w Sali Widowiskowej Teatru Ziemi Rybnickiej w Rybniku. Polska produkcja z 2026 roku w reżyserii Macieja Sobieszczańskiego trwa 120 minut. Jej akcja rozgrywa się w Warszawie w 1947 roku, gdzie Wiesławę Pajdak i Jerzego Śmiechowskiego dzieli ściana więziennych cel. Więcej aktualności z Rybnika znajdziesz na stronie głównej irybnik.pl , a wydarzenia i imprezy na najbliższe dni zawsze na irybnik.pl/wydarzenie . Akcja filmu rozgrywa się w Warszawie w 1947 roku. Wiesławę Pajdak i Jerzego Śmiechowskiego dzieli ściana więziennych cel. Wystukiwane alfabetem Morse’a wiadomości stają się początkiem ich znajomości. Film wyreżyserował Maciej Sobieszczański . To polska produkcja z 2026 roku , trwająca 120 minut .",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/przez-sciane-w-rybniku-pokaz-filmu-w-teatrze-ziemi-rybnickiej"
     },
     {
       "id": "bilnya-utrata-rownowagi-202701120815",
@@ -523,6 +938,17 @@
       "description": null,
       "sourceName": "biletyna.pl",
       "sourceUrl": "https://biletyna.pl/film/Utrata-rownowagi?eid=721628#opis"
+    },
+    {
+      "id": "iryb-rybnik-nie-popisuj-sie-stand-up",
+      "title": "RYBNIK | „Nie popisuj się!” – stand-up",
+      "category": "Kabaret",
+      "start": "2027-01-12T19:00",
+      "end": null,
+      "venue": "Rybnik",
+      "description": "Michał Leja wraca z nowym programem „Nie popisuj się!”, w którym bierze na warsztat tematy rozgrzewające do czerwoności i codzienne absurdy, w których łatwo rozpoznać samych siebie. To mocno limitowana trasa, więc warto zaplanować wieczór z komedią na żywo w Rybniku. Codziennie nowe informacje z Rybnika publikujemy na irybnik.pl . Planujesz wolny czas? Aktualne wydarzenia i imprezy znajdziesz zawsze na irybnik.pl/wydarzenie . „Nie popisuj się!” ma być ostrym i bezkompromisowym spojrzeniem na sprawy, które mocno zajmują ludzi, ale też na drobne, codzienne sytuacje pełne niedorzeczności. Michał Leja zagląda jeszcze głębiej w swoje przemyślenia i wyciąga na scenę tematy, z których wcześniej sam nie odważył się śmiać. Publiczność może spodziewać się charakterystycznej obserwacji rzeczywistości, otwartości na interakcję i komedii, która nie trzyma się jednego schematu. Leja jest stand-uperem, improwizatorem i twórcą formatów takich jak „Encyklopedia stand-upu”, „Michał Leja Show”, „Mini Leja Show” oraz „Z kartki”.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/rybnik-nie-popisuj-sie-stand-up"
     },
     {
       "id": "tzr-orkiestra-ksiezniczek-noworoczny-koncert-wiedenski",
@@ -547,48 +973,81 @@
       "sourceUrl": "https://dkboguszowice.pl/wydarzenie/galeria-pod-oknem-final-konkursu-moj-przyjaciel-wyobraznia-i-wernisaz-wystawy/"
     },
     {
-      "id": "tzr-carrantuohill-40-lat-minelo-i-gramy-dalej",
-      "title": "Carrantuohill – 40 lat minęło… i gramy dalej!",
-      "category": "Koncert",
+      "id": "iryb-rybnik-carrantuohill-40-lat-minelo",
+      "title": "Rybnik: Carrantuohill - 40 lat minęło",
+      "category": "Impreza",
       "start": "2027-01-15T19:00",
       "end": null,
       "venue": "Teatr Ziemi Rybnickiej",
-      "description": "Carrantuohill – 40 lat minęło… i gramy dalej!",
-      "sourceName": "TZR",
-      "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/carrantuohill-40-lat-minelo-i-gramy-dalej.html"
+      "description": "15 stycznia 2027 roku w Teatrze Ziemi Rybnickiej odbędzie się jubileuszowy koncert „Carrantuohill - 40 lat minęło”. Wydarzenie jest przeznaczone dla publiczności zainteresowanej jubileuszem zespołu i występami zaproszonych gości. Wśród zapowiedzianych artystów są Michał Gasz, Robert Kasprzycki, Bernard Maseli oraz formacja taneczna SALAKE. Koncert poprowadzi Bartosz Demczuk z Kabaretu Młodych Panów. Codziennie nowe informacje z Rybnika publikujemy na irybnik.pl . Planujesz wolny czas? Aktualne wydarzenia i imprezy znajdziesz zawsze na irybnik.pl/wydarzenie . Koncert ma jubileuszowy charakter, a jego formuła ma łączyć uroczysty ton z lżejszym akcentem. Wśród zapowiedzianych gości są Michał Gasz , Robert Kasprzycki , Bernard Maseli i formacja taneczna SALAKE . Prowadzenie powierzono Bartoszowi Demczukowi z Kabaretu Młodych Panów .",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/rybnik-carrantuohill-40-lat-minelo"
     },
     {
-      "id": "tzr-igor-kwiatkowski-introwertyk",
-      "title": "Igor Kwiatkowski - Introwertyk",
-      "category": "Kabaret",
+      "id": "iryb-4-kroki-zyczliwosci-w-rybniku",
+      "title": "4 kroki życzliwości w Rybniku",
+      "category": "Impreza",
+      "start": "2027-01-16T10:15",
+      "end": null,
+      "venue": "Rybnik",
+      "description": "W Rybniku odbędzie się cykl czterech warsztatów „4 kroki ŻYCZLIWOŚCI - Autentyczne Relacje z Odwagą”, przeznaczony dla dorosłych i młodzieży od 16. roku życia. Spotkania zaplanowano na cztery soboty: 16 i 30 stycznia oraz 13 i 27 lutego 2027 roku, w godz. 10:15–14:15, w Pracowni z Wyboru. Program obejmuje ćwiczenia z rozpoznawania emocji, wyznaczania granic, asertywnej komunikacji i budowania relacji opartych na zaufaniu. Najświeższe wiadomości z Rybnika czekają na stronie głównej irybnik.pl , a koncerty, spotkania i imprezy na najbliższe dni – w kalendarzu wydarzeń . Cykl składa się z czterech modułów poświęconych emocjom, granicom i komunikacji. Około 80 proc. zajęć stanowią ćwiczenia, praca z ciałem, oddechem i głosem, zadania w parach oraz scenki oparte na sytuacjach z życia. Pozostałą część stanowi teoria. Warsztaty poprowadzi Mariola Rodzik-Ziemiańska , trenerka rozwoju osobistego, edukatorka i współzałożycielka Szkoły z Wyboru, związana z podejściem Porozumienia bez Przemocy Marshalla Rosenberga. Jest także terapeutką Muzykoterapii Integralnej i terapeutką holistyczną.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/4-kroki-zyczliwosci-w-rybniku"
+    },
+    {
+      "id": "iryb-rybnik-igor-kwiatkowski-introwertyk",
+      "title": "Rybnik – Igor Kwiatkowski – Introwertyk",
+      "category": "Impreza",
       "start": "2027-01-16T18:00",
-      "end": "2027-01-16T19:30",
+      "end": null,
       "venue": "Teatr Ziemi Rybnickiej",
-      "description": "Zapraszamy na trzeci solowy program człowieka orkiestry, od którego dowiemy się, jak to jest być introwertykiem w gorącej wodzie kąpanym! Igor jak zawsze zachwyca oryginalnym humorem i niezwykle celnym ujęciem absurdów, z którymi spotykamy się w życiu na co dzień.",
-      "sourceName": "TZR",
-      "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/igor-kwiatkowski-introwertyk.html"
+      "description": "16 stycznia 2027 roku w Teatrze Ziemi Rybnickiej Igor Kwiatkowski zaprezentuje swój trzeci solowy program „Introwertyk”. Występ odbędzie się w godzinach 18:00–19:30 i będzie poświęcony między innymi codziennym absurdom, introwertyzmowi oraz doświadczeniom komika. W programie znajdą się także historie o pracy w telewizji, życiu rodzinnym, serwisach streamingowych i francuskiej muzyce. Najświeższe wiadomości z Rybnika czekają na stronie głównej irybnik.pl , a koncerty, spotkania i imprezy na najbliższe dni – w kalendarzu wydarzeń . W trzecim solowym programie Igor Kwiatkowski opowiada o tym, jak wygląda bycie introwertycznym komikiem. Porusza też temat swoich początków w telewizji oraz codziennych sytuacji, które bywają źródłem humoru i refleksji. Wśród wątków pojawiają się życie z żoną, randki, serwisy streamingowe i francuska muzyka. Kwiatkowski mówi między innymi o tym, co byłby w stanie zrobić dla żony i dlaczego nie płaci na randkach. Program dotyczy także tego, jak introwertyzm i codzienne wyzwania wpływają na postawy oraz zachowania.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/rybnik-igor-kwiatkowski-introwertyk"
     },
     {
-      "id": "bilnya-piano-best-covers-best-film-soundtracks-202701161900",
-      "title": "Piano Best Covers: Best Film Soundtracks",
+      "id": "iryb-sandbreaker-mors-stupor-w-rybniku",
+      "title": "SANDBREAKER • MORS • STÜPØR w Rybniku",
+      "category": "Impreza",
+      "start": "2027-01-16T18:00",
+      "end": null,
+      "venue": "Klub Odyseja",
+      "description": "Trzy zespoły, jeden wieczór i scena Klubu Odyseja — 16 stycznia w Rybniku zagrają SANDBREAKER, MORS i STÜPØR. To propozycja dla osób, które chętnie odkrywają koncertowe składy na żywo. Na scenie wystąpią SANDBREAKER, MORS i STÜPØR. Trzy nazwy w line-upie oznaczają wieczór poświęcony muzyce na żywo i okazję, by zobaczyć zespoły podczas wspólnego koncertu. Więcej lokalnych informacji z Rybnika jest na irybnik.pl . Sprawdź też, co dzieje się w najbliższych dniach – wydarzenia i imprezy zbieramy na irybnik.pl/wydarzenie . Formularz wymaga JavaScriptu — napisz do nas na adres podany niżej.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/sandbreaker-mors-stupor-w-rybniku"
+    },
+    {
+      "id": "dk-chw-koncert-best-film-soundtracks-20270116",
+      "title": "Koncert \"Best Film Soundtracks\"",
       "category": "Koncert",
       "start": "2027-01-16T19:00",
-      "end": "2027-01-16T20:30",
-      "venue": "Dom Kultury w Rybniku - Chwałowicach, ul. 1 Maja 91B",
-      "description": "🎬 Najpiękniejsza muzyka filmowa w wyjątkowym wydaniu! Dombrova Piano Duo zagra na fortepianach kultowe melodie Zimmera, Williamsa, Morricone i innych mistrzów. 🎹✨ Zanurz się w świecie kina i wielkich emocji!.",
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/koncert/Piano-Best-Covers-Best-Film-Soundtracks-Candles?eid=696728#opis"
+      "end": null,
+      "venue": "Dom Kultury Rybnik-Chwałowice",
+      "description": "Uwaga! Zmiana terminu koncertu! Nowa data: 16.01.2027 r. o 19:00. Organizatorem koncertu jest Alliance Art.",
+      "sourceName": "DK Chwałowice",
+      "sourceUrl": "https://www.dkchwalowice.pl/?news=51977"
     },
     {
-      "id": "bilnya-zakonnice-w-przebraniu-202701171530",
+      "id": "tzr-zakonnice-w-przebraniu",
       "title": "Zakonnice w przebraniu",
       "category": "Spektakl",
       "start": "2027-01-17T15:30",
-      "end": "2027-01-17T17:00",
-      "venue": "Teatr Ziemi Rybnickiej, ul. Plac Teatralny im. Kazimierza Kutza 1",
-      "description": "🤣🍷 Sekrety klasztoru, lawina pomyłek i humor, który nie zwalnia ani na chwilę! \"Zakonnice w przebraniu\" to zwariowana komedia pełna przebieranek, nieoczekiwanych zwrotów akcji i doskonałej zabawy. 🎭 Nie przegap tego teatralnego hitu!.",
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/spektakl/Zakonnice-w-przebraniu?eid=720309#opis"
+      "end": "2027-01-17T18:30",
+      "venue": "Teatr Ziemi Rybnickiej",
+      "description": "„Zakonnice w przebraniu” org. tytuł: \"Drinking habbits\" autorstwa Toma Smitha to pełna energii i błyskotliwego humoru farsa, która wciąga widza w świat sekretów, nieporozumień i komicznych zbiegów okoliczności.",
+      "sourceName": "TZR",
+      "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/zakonnice-w-przebraniu.html"
+    },
+    {
+      "id": "iryb-polkolonie-zimowe-2027-w-rybniku",
+      "title": "Półkolonie zimowe 2027 w Rybniku",
+      "category": "Impreza",
+      "start": "2027-01-18T00:00",
+      "end": null,
+      "venue": "Dom Kultury Rybnik-Chwałowice",
+      "description": "Półkolonie zimowe dla dzieci odbędą się od 18 do 22 stycznia 2027 roku w Domu Kultury w Rybniku-Chwałowicach. W programie znalazły się warsztaty ekologiczne i cukierkowe, wycieczka do Studia Animacji OKO w Bielsku-Białej oraz zajęcia muzealne. Uczestnicy wezmą także udział w balu przebierańców, aktywnościach sportowych i plastycznych oraz seansach filmowych. Więcej lokalnych informacji z Rybnika jest na irybnik.pl . Sprawdź też, co dzieje się w najbliższych dniach – wydarzenia i imprezy zbieramy na irybnik.pl/wydarzenie . Program obejmuje warsztaty ekologiczne i cukierkowe, a także wycieczkę do Studia Animacji OKO w Bielsku-Białej . Zaplanowano również zajęcia muzealne, bal przebierańców, aktywności sportowe i plastyczne oraz seanse filmowe. Uczestnikom zapewniona będzie opieka oraz codzienny dwudaniowy obiad z napojem. Liczba miejsc jest ograniczona.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/polkolonie-zimowe-2027-w-rybniku"
     },
     {
       "id": "dk-bog-11158-ferie-zimowe-2027-polkolonie-dla-dzieci",
@@ -602,6 +1061,17 @@
       "sourceUrl": "https://dkboguszowice.pl/wydarzenie/ferie-zimowe-2027-polkolonie-dla-dzieci/"
     },
     {
+      "id": "iryb-zimowe-warsztaty-akrobatyczne-w-rybniku",
+      "title": "Zimowe warsztaty akrobatyczne w Rybniku",
+      "category": "Warsztaty",
+      "start": "2027-01-18T08:00",
+      "end": null,
+      "venue": "Rybnik",
+      "description": "Ferie pełne ruchu, nowych umiejętności i dobrej zabawy? W styczniu w Rybniku odbędą się zimowe warsztaty akrobatyczne i aerial dla dzieci oraz młodzieży w wieku 6–14 lat. W programie są m.in. akrobatyka, Aerial Hoop i Akro Pompon, a także wspólne wyjścia i sportowe konkursy. Warsztaty odbędą się od 18 do 22 stycznia 2027 roku , codziennie w godz. 8:00–14:00 , w klubie Fit&More przy ul. Grunwaldzkiej 46 w Rybniku . Koszt udziału wynosi 669 zł dla pierwszych 10 osób oraz 689 zł dla pozostałych uczestników . Płatność jest podzielona na trzy raty: zadatek w wysokości 250 zł, płatny do 5 dni od podpisania umowy, następnie 219 zł do 30 listopada 2026 roku oraz 200 lub 220 zł — zależnie od przysługującej zniżki — do 30 grudnia 2026 roku. Zapisy prowadzone są przez formularz. Informacje można uzyskać pod numerami telefonów 881 782 279 i 881 204 021 . Więcej aktualności z Rybnika znajdziesz na stronie głównej irybnik.pl , a wydarzenia i imprezy na najbliższe dni zawsze na irybnik.pl/wydarzenie .",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/zimowe-warsztaty-akrobatyczne-w-rybniku"
+    },
+    {
       "id": "dk-bog-11225-zimowy-poranek-z-zefirkiem-wielki-pies-i-jeszcze-wieksze-zamiesz",
       "title": "Zimowy Poranek z Zefirkiem - Wielki pies i jeszcze większe zamieszanie!",
       "category": "DlaDzieci",
@@ -613,55 +1083,33 @@
       "sourceUrl": "https://dkboguszowice.pl/wydarzenie/zimowy-poranek-z-zefirkiem-wielki-pies-i-jeszcze-wieksze-zamieszanie/"
     },
     {
-      "id": "bilnya-ojczyzna-rezyseria-pawel-pawlikowski-francja-niemcy-polska-w-202701181530",
-      "title": "„Ojczyzna” | reżyseria: Paweł Pawlikowski | Francja, Niemcy, Polska, Włochy 2026",
-      "category": "Film",
-      "start": "2027-01-18T15:30",
-      "end": "2027-01-18T16:52",
-      "venue": "Teatr Ziemi Rybnickiej, ul. Plac Teatralny im. Kazimierza Kutza 1",
-      "description": null,
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/film/Ojczyzna-rezyseria-Pawel-Pawlikowski-Francja-Niemcy-Polska-Wlochy-2026?eid=729623#opis"
-    },
-    {
-      "id": "tzr-natura-milosci",
-      "title": "Natura miłości",
-      "category": "Film",
+      "id": "iryb-natura-milosci-w-rybniku",
+      "title": "NATURA MIŁOŚCI w Rybniku",
+      "category": "Impreza",
       "start": "2027-01-18T19:00",
       "end": null,
       "venue": "Teatr Ziemi Rybnickiej",
-      "description": "Opowieść o pamięci, autorytecie i zmieniających się granicach tego, co uznawane jest za dopuszczalne. Esteban Martínez, uznany reżyser, którego karierę naznaczyły liczne skandale, proponuje swojej córce Emilii rolę w swoim najnowszym projekcie. Nie widzieli się od trzynastu lat i łączy ich trudna wspólna przeszłość. Sorogoyen poprzez ich relację przygląda się mechanizmom funkcjonującym zarówno w rodzinie, jak i w środowisku filmowym. Różnicując formę obrazu i eksperymentując z filmowymi środkami wyrazu, tworzy wielowarstwową opowieść, rozgrywającą się na styku życia i sztuki.",
-      "sourceName": "TZR",
-      "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/natura-milosci.html"
+      "description": "18 stycznia 2027 roku w Sali Widowiskowej Teatru Ziemi Rybnickiej w Rybniku odbędzie się pokaz filmu „NATURA MIŁOŚCI”. Seans organizowany przez DKF Ekran Rybnik rozpocznie się o godz. 19:00 i potrwa do 21:15. Film w reżyserii Rodrigo Sorogoyena opowiada o uznanym reżyserze, który po trzynastu latach rozłąki proponuje córce rolę w swoim filmie, a wspólna praca przywraca trudną rodzinną historię. Najświeższe wiadomości z Rybnika czekają na stronie głównej irybnik.pl , a koncerty, spotkania i imprezy na najbliższe dni – w kalendarzu wydarzeń . W programie jest pokaz filmu „NATURA MIŁOŚCI” w reżyserii Rodrigo Sorogoyena . Produkcja pochodzi z Hiszpanii , a jej czas trwania wynosi 135 minut . Fabuła skupia się na relacji ojca i córki. Po trzynastu latach rozłąki uznany reżyser proponuje córce rolę w swoim filmie, a powrót na plan wiąże się również z konfrontacją z trudną historią rodzinną.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/natura-milosci-w-rybniku"
     },
     {
       "id": "tzr-godej-do-mie-rybnicka-premiera-filmu-w-rezyserii-roberta-talarczyka",
       "title": "\"Godej do mie\". Rybnicka premiera filmu w reżyserii Roberta Talarczyka",
       "category": "Film",
       "start": "2027-01-19T18:00",
-      "end": "2027-01-19T20:30",
+      "end": null,
       "venue": "Teatr Ziemi Rybnickiej",
       "description": "„Godej do mie” to intymny dramat psychologiczny, opowiadający o małżeństwie mierzącym się z traumą po stracie dziecka. Podczas gdy Agnieszka zamyka się w sobie, Darek wraca do śląskich korzeni. Próbuje odnaleźć w nich tożsamość, by zbudować siebie na nowo i tym samym uratować relację z żoną. Śląsk jest tutaj równorzędnym bohaterem opowieści – z całą swoją specyfiką, odrębnością i językiem. Tytułowe „GODANIE” symbolizuje głęboką potrzebę porozumienia oraz bliskości. Tragedia prowadzi bohaterów przez bolesny proces konfrontacji z własnym egoizmem, stawiając jednocześnie pytanie, czy ból może stać się szansą na odrodzenie związku. To poruszająca opowieść o godzeniu się z losem, powrocie do korzeni oraz próbie odnalezienia nowego, emocjonalnego języka, na którym małżonkowie mogliby na nowo oprzeć swoje życie.",
       "sourceName": "TZR",
       "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/godej-do-mie-rybnicka-premiera-filmu-w-rezyserii-roberta-talarczyka.html"
     },
     {
-      "id": "bilnya-pawel-chalupka-nowy-program-zycie-jest-nobelon-202701201900",
-      "title": "Paweł Chałupka - nowy program: Życie jest nobelon",
-      "category": "Kabaret",
-      "start": "2027-01-20T19:00",
-      "end": "2027-01-20T20:30",
-      "venue": "Dom Kultury w Rybniku - Chwałowicach, ul. 1 Maja 91B",
-      "description": "🎤 Paweł Chałupka wraca z nowym programem \"Życie jest nobelon\"! Czeka Cię jazda bez trzymanki przez polską codzienność – absurdalną, szczerą i piekielnie zabawną. Nie przegap tej stand-upowej petardy! 🤯😂.",
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/stand-up/Pawel-Chalupka/Zycie-jest-nobelon?eid=723777#opis"
-    },
-    {
       "id": "tzr-ballady-rockowe-przy-swiecach-polskie-legendy-najwazniejsze-utwory-polskiego-rocka-w-jednym-koncercie",
       "title": "Ballady Rockowe przy Świecach: Polskie Legendy. Najważniejsze utwory polskiego rocka w jednym koncercie",
       "category": "Koncert",
       "start": "2027-01-21T19:30",
-      "end": "2027-01-21T21:00",
+      "end": null,
       "venue": "Teatr Ziemi Rybnickiej",
       "description": "„Ballady Rockowe przy Świecach” to cykl kameralnych koncertów przy blasku świec, który zdobył uznanie publiczności dzięki swojej wyjątkowej atmosferze i brzmieniu na żywo. Projekt zachwycił już ponad 70 000 widzów podczas ponad 100 występów w ośmiu krajach, potwierdzając swoją popularność i uniwersalność formatu. W ramach tej serii kultowe rockowe ballady zyskują nowe, bardziej subtelne, akustyczne i emocjonalne oblicze, pozwalając odkryć ich głębię, lirykę i siłę na nowo. Projekt nieustannie się rozwija, otwierając kolejne muzyczne kierunki. Jednym z nich jest program poświęcony polskiemu rockowi – legendarnym utworom, które stały się symbolem całej epoki. Piosenki takich zespołów jak Dżem, Perfect, Lady Pank, Budka Suflera, Maanam i wielu innych zabrzmią w nowej, bardziej intymnej i poruszającej interpretacji. Delikatne światło świec podkreśli romantyzm i subtelność ballad polskiego rocka, zachowując jednocześnie ich siłę i energię, czyniąc ten wieczór naprawdę magicznym. Starannie dobrany repertuar koncertu „Ballady Rockowe przy Świecach” nie pozostawi obojętnym żadnego słuchacza. Głębia uczuć i emocji zawarta w każdej piosence poruszy najczulsze struny duszy – od miłości, szczęścia, inspiracji i nostalgii, po stratę, poszukiwanie sensu życia, samotność i wewnętrzne przeżycia. To doskonała okazja, aby oderwać się od miejskiego zgiełku, zanurzyć się w świecie legendarnego polskiego rocka i zapomnieć o codziennych troskach. Spędź ten wieczór z bliskimi i przyjaciółmi, delektując się wspomnieniami i tworząc nowe. Dlaczego warto wybrać się na koncert „Ballady Rockowe przy Świecach: Polskie Legendy”? Ponownie przeżyć najpiękniejsze momenty swojego życia Usłyszeć wyjątkowe aranżacje poruszających ballad polskiego rocka przy blasku świec. Spędzić ciepły wieczór w gronie najbliższych. Czy już wiesz, z kim chcesz przeżyć te niezapomniane emocje? Zaproś bliskich i spędźcie razem wyjątkowy wieczór! Pamiętaj, że liczba biletów jest ograniczona – im dłużej zwlekasz, tym szybciej znikają najlepsze miejsca.",
       "sourceName": "TZR",
@@ -672,18 +1120,29 @@
       "title": "Teresa Werner. 15-lecie solowej kariery artystycznej!",
       "category": "Koncert",
       "start": "2027-01-22T18:00",
-      "end": "2027-01-22T19:30",
+      "end": null,
       "venue": "Teatr Ziemi Rybnickiej",
       "description": "Teresa Werner to polska piosenkarka pochodząca z Nakła Śląskiego. Kariera Teresy Werner przyspieszyła po nagraniu takich hitów jak \"Miłość jest piękna\", \"Dałabym Ci dała\" czy \"Kocham swoje morze\", które wielokrotnie i bezkonkurencyjnie wygrywały telewizyjne i radiowe listy przebojów. Jej kompozycje oraz teledyski są emitowane na antenach stacji radiowych i telewizyjnych. Dotychczas w dorobku artystki ukazały się płyty CD oraz DVD. Pierwszy album \"Spełnić Marzenia\" uzyskał najpierw status Złotej Płyty, a następnie Platynowej Płyty i Podwójnej Platynowej Płyty! Artystka została wyróżniona przez Ministra Kultury i Dziedzictwa Narodowego odznaką honorową \"Zasłużony dla Kultury Polskiej\". Teresa Werner znalazła się w prestiżowym leksykonie \"Polki mają głos\", w którym zaprezentowano 100 najbardziej wpływowych Polek na stulecie nadania praw wyborczych kobietom w Polsce. W lipcu 2013 Wyższa Rada Ekspertów Międzynarodowego Intelektualnego Społeczeństwa Niezależnego Międzynarodowego PEN Clubu odznaczyła piosenkarkę tytułem doktora honoris causa. Teresa Werner zrealizowała swoje wielkie marzenie i wyprodukowała własną ekskluzywną linię perfum dla kobiet i mężczyzn, które w krótkim czasie stały się absolutnymi bestsellerami! Z okazji jubileuszu 10-lecia solowej pracy artystycznej na rynku ukazała się złota limitowana edycja perfum. Piosenkarka wzięła udział w prestiżowym międzynarodowym festiwalu w chorwackim Szybeniku „Večeri dalmatinske šansone 2013”, gdzie jej występ spotkał się z wielkim uznaniem dla jej twórczości. Teresa Werner jest stałym gościem w telewizyjnym programie \"Śląska Karuzela\" w Telewizji TVS, który prowadzony jest przez Sławomira i Kajrę, którzy z przyjemnością prezentują wszelkie nowości z artystycznego świata Teresy Werner. Obecnie promuje swój najnowszy już czwarty album CD \"Sekret Miłości\", a także książkę \"Marzeniami do sukcesu\". Nie zwalnia tempa i z całą pewnością jest najczęściej koncertującą artystką w Polsce. Ikona stylu dla kobiet, ideał piękna dla mężczyzn. Jedyna i niepowtarzalna – Teresa Werner.",
       "sourceName": "TZR",
       "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/teresa-werner-15-lecie-solowej-kariery-artystycznej.html"
     },
     {
+      "id": "iryb-jednodniowy-warsztat-samopoznania-z-neurografika-i-praca-z-c",
+      "title": "Jednodniowy warsztat samopoznania z neurografiką i pracą z ciałem",
+      "category": "Warsztaty",
+      "start": "2027-01-23T09:30",
+      "end": null,
+      "venue": "Rybnik",
+      "description": "Jednodniowy warsztat samopoznania z neurografiką i pracą z ciałem odbędzie się 23 stycznia 2027 roku w Jankowicach Rybnickich. Program obejmuje pracę z emocjami, potrzebami i sygnałami płynącymi z ciała, a także rysunek neurograficzny, ćwiczenia, oddech i medytację. Spotkanie potrwa od 9:30 do 19:00. Uczestnicy będą pracować nad osobistą mapą i wyborem kroku, który mogą przenieść do codzienności. Najświeższe wiadomości z Rybnika czekają na stronie głównej irybnik.pl , a koncerty, spotkania i imprezy na najbliższe dni – w kalendarzu wydarzeń . Zajęcia rozpoczną się od pracy z ciałem, emocjami i samopoznaniem. Po przerwie obiadowej uczestnicy stworzą neurograficzną „wewnętrzną mapę”, a następnie wezmą udział w ćwiczeniach, medytacji i kręgu zamykającym. Warsztat jest zaplanowany dla kameralnej grupy liczącej od 7 do 12 osób . W cenie 550 zł zawarte są materiały warsztatowe, kawa, herbata, woda i drobny poczęstunek. Obiad uczestnicy organizują we własnym zakresie.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/jednodniowy-warsztat-samopoznania-z-neurografika-i-praca-z-cialem"
+    },
+    {
       "id": "tzr-budka-suflera-w-rybniku",
       "title": "Budka Suflera w Rybniku!",
       "category": "Koncert",
       "start": "2027-01-23T17:00",
-      "end": "2027-01-23T18:30",
+      "end": null,
       "venue": "Teatr Ziemi Rybnickiej",
       "description": "Budka Suflera - polski zespół rockowy założony w Lublinie w 1974 roku przez Krzysztofa Cugowskiego i Romualda Lipkę. Znany z takich przebojów jak: \"Sen o dolinie\", \"Za ostatni grosz\", \"Jolka Jolka, pamiętasz\", \"Takie Tango\" czy \"Bal wszystkich Świętych\". Budka Suflera to jeden z najpopularniejszych zespołów polskiej muzyki rockowej. Skład zespołu wielokrotnie zmieniał się, a przez grupę przewinęło się ponad 25 muzyków. Osobą łączącą wszystkie składy od 1975 jest perkusista Tomasz Zeliszewski, pełniący także rolę menedżera i lidera zespołu po śmierci Romualda Lipki (zm. 2020), jest jedynym członkiem Budki Suflera, który nagrał z zespołem wszystkie albumy. Podczas koncertu zespół wykona znane przeboje \"Budki Suflera\". Budka Suflera ma na swoim koncie wiele prestiżowych nagród. Jest między innymi laureatem Fryderyków w kategoriach \"Zespół roku\" oraz \"Piosenka roku\" za przebój \"Takie Tango\". W 2002 roku otrzymał Super Jedynkę za utwór \"Bal wszystkich świętych\".",
       "sourceName": "TZR",
@@ -701,26 +1160,26 @@
       "sourceUrl": "https://dkboguszowice.pl/wydarzenie/koncert-noworoczny-w-parafii-sw-barbary-w-boguszowicach-osiedlu/"
     },
     {
-      "id": "bilnya-leszek-mozdzer-solo-202701241700",
-      "title": "Leszek Możdżer SOLO",
+      "id": "tzr-leszek-mozdzer-solo-012027",
+      "title": "Leszek Możdżer Solo",
       "category": "Koncert",
       "start": "2027-01-24T17:00",
-      "end": "2027-01-24T18:30",
-      "venue": "Teatr Ziemi Rybnickiej, ul. Plac Teatralny im. Kazimierza Kutza 1",
-      "description": "Leszek Możdżer to żywa legenda muzyki. Ten wybitny pianista dokonał w polskim jazzie mentalnej i stylistycznej rewolucji. Do tego dzielił scenę z najwybitniejszymi światowymi jazzmanami! 🔥Zobaczenie go na żywo to zupełnie inny wymiar doznawania muzyki. 👉 Musisz to przeżyć na własnej skórze!.",
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/koncert/Leszek-Mozdzer/SOLO?eid=719987#opis"
+      "end": null,
+      "venue": "Teatr Ziemi Rybnickiej",
+      "description": "„Leszek Możdżer Solo” – to koncert tak wyjątkowy, jak wyjątkowy jest sam Artysta, jego jazzowa dusza, wirtuozerski warsztat pianisty i muzyczna wyobraźnia!",
+      "sourceName": "TZR",
+      "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/leszek-mozdzer-solo-012027.html"
     },
     {
-      "id": "dk-chw-spektakl-sklep-z-facetami-20270124",
-      "title": "Spektakl \"Sklep z facetami\"",
+      "id": "iryb-sklep-z-facetami-w-rybniku-komedia-teatralna-z-serialowa-obs",
+      "title": "„Sklep z facetami” w Rybniku – komedia teatralna z serialową obsadą",
       "category": "Spektakl",
       "start": "2027-01-24T17:00",
-      "end": "2027-01-24T18:30",
+      "end": null,
       "venue": "Dom Kultury Rybnik-Chwałowice",
-      "description": "Hit, który pokochało ponad 50 000 widzów! Ponad 300 spektakli, serialowa obsada i historie, przy których pomyślisz: „Skąd oni to znają?. Spektakl \"Sklep z facetami\" na naszej scenie 24 stycznia 2027 roku o 17:00 . Bilety dostępne w sprzedaży internetowej.",
-      "sourceName": "DK Chwałowice",
-      "sourceUrl": "https://www.dkchwalowice.pl/?news=53206"
+      "description": "Rybnik szykuje się na wieczór z lekką, zwariowaną komedią teatralną „Sklep z facetami” to historia o Marzenie, którą w dniu urodzin zostawia wieloletni partner, a ratunek przychodzi z najmniej spodziewanej strony — od jej młodszej, totalnie zakręconej siostry. Brzmi jak przepis na sporo śmiechu, więc to propozycja na pogodny, rozrywkowy wieczór w mieście. Będzie Pani zadowolona! w Rybniku — nowa komedia o romansach, remoncie i jednej bardzo sprytnej intrydze Codziennie nowe informacje z Rybnika publikujemy na irybnik.pl . Planujesz wolny czas? Aktualne wydarzenia i imprezy znajdziesz zawsze na irybnik.pl/wydarzenie . „Sklep z facetami” to komedia, która bierze na warsztat temat rozstań, życiowych zawirowań i… dość niecodziennego sposobu na poprawę humoru W centrum jest Marzena, która w trudnym momencie trafia do tytułowego sklepu, a całość opiera się na lekkim, zabawnym dialogu i sytuacjach, w których łatwo odnaleźć codzienne emocje.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/sklep-z-facetami-w-rybniku-komedia-teatralna-z-serialowa-obsada"
     },
     {
       "id": "dk-bog-11229-zimowy-poranek-z-zefirkiem-wielki-pies-i-jeszcze-wieksze-zamiesz",
@@ -734,15 +1193,15 @@
       "sourceUrl": "https://dkboguszowice.pl/wydarzenie/zimowy-poranek-z-zefirkiem-wielki-pies-i-jeszcze-wieksze-zamieszanie-2/"
     },
     {
-      "id": "bilnya-trzy-pozegnania-202701251530",
-      "title": "Trzy pożegnania",
+      "id": "iryb-debiut-w-rybniku-pokaz-filmu-w-teatrze-ziemi-rybnickiej",
+      "title": "DEBIUT w Rybniku. Pokaz filmu w Teatrze Ziemi Rybnickiej",
       "category": "Film",
-      "start": "2027-01-25T15:30",
-      "end": "2027-01-25T17:30",
-      "venue": "Teatr Ziemi Rybnickiej, ul. Plac Teatralny im. Kazimierza Kutza 1",
-      "description": null,
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/film/Trzy-pozegnania?eid=729626#opis"
+      "start": "2027-01-25T19:00",
+      "end": null,
+      "venue": "Teatr Ziemi Rybnickiej",
+      "description": "Pokaz filmu „DEBIUT”, organizowany przez DKF Ekran Rybnik, odbędzie się 25 stycznia 2027 roku o godz. 19:00 w Sali Widowiskowej Teatru Ziemi Rybnickiej. To propozycja dla widzów zainteresowanych historią Mony, która po wyprowadzce dzieci z domu postanawia spełnić marzenie o występie na scenie. Film wyreżyserował Jesse Eisenberg, a jego seans potrwa 105 minut. Więcej aktualności z Rybnika znajdziesz na stronie głównej irybnik.pl , a wydarzenia i imprezy na najbliższe dni zawsze na irybnik.pl/wydarzenie . Mona postanawia zrealizować dawne marzenie o grze na scenie, gdy jej dzieci wyprowadzają się z domu. Otrzymuje pierwszą rolę w lokalnym teatrze, dzięki której poznaje nową publiczność i nawiązuje nowe znajomości. Formularz wymaga JavaScriptu — napisz do nas na adres podany niżej.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/debiut-w-rybniku-pokaz-filmu-w-teatrze-ziemi-rybnickiej"
     },
     {
       "id": "tzr-debiut",
@@ -760,22 +1219,11 @@
       "title": "NOWOROCZNA GALA – Koncert Wiedeński",
       "category": "Koncert",
       "start": "2027-01-26T18:00",
-      "end": "2027-01-26T20:00",
+      "end": null,
       "venue": "Teatr Ziemi Rybnickiej",
       "description": "Najnowsza edycja 2027 ogólnopolskiej trasy koncertowej! - magiczne, pełne kolorytu widowisko, nie mające sobie równych! - na scenie ponad 30 osobowy zespół najwybitniejszych Solistów, Orkiestry i baletu oraz Gość Specjalny! - zachwycające doznania muzyczne, wypełnione szelestem błyszczących sukien, wśród widoku rozlewanego szampana i dźwięku stukających obcasów - najnowszy program koncertu – edycja 2027 - połączenie klasyki z rozrywką, które łączy pokolenia",
       "sourceName": "TZR",
       "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/noworoczna-gala-koncert-wiedenski.html"
-    },
-    {
-      "id": "bilnya-eleni-zlote-przeboje-teatr-ziemi-rybnickiej-202701271800",
-      "title": "Eleni - Złote Przeboje, Teatr Ziemi Rybnickiej",
-      "category": "Koncert",
-      "start": "2027-01-27T18:00",
-      "end": "2027-01-27T19:40",
-      "venue": "Teatr Ziemi Rybnickiej, ul. Plac Teatralny im. Kazimierza Kutza 1",
-      "description": "🎶 Przeżyj wyjątkowy koncert Eleni i wybierz się w sentymentalną podróż przez 50 lat jej muzycznej kariery! Największe przeboje, greckie rytmy i ukochane melodie, które łączą pokolenia, zapewnią niezapomniany wieczór. 🇬🇷❤️.",
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/koncert/Eleni-Zlote-Przeboje-Teatr-Ziemi-Rybnickiej?eid=719204#opis"
     },
     {
       "id": "tzr-eleni-50-lat-na-scenie-koncert-jubileuszowy",
@@ -789,48 +1237,59 @@
       "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/eleni-50-lat-na-scenie-koncert-jubileuszowy.html"
     },
     {
-      "id": "tzr-vivaldi-przy-swiecach",
-      "title": "Vivaldi przy świecach",
-      "category": "Koncert",
+      "id": "iryb-rybnik-4-pory-roku-antonio-vivaldi-przy-swiecach",
+      "title": "Rybnik – 4 Pory Roku – Antonio Vivaldi przy Świecach",
+      "category": "Impreza",
       "start": "2027-01-28T19:30",
-      "end": "2027-01-28T21:00",
+      "end": null,
       "venue": "Teatr Ziemi Rybnickiej",
-      "description": "Barok na wyciągnięcie ręki 300 lat temu „Cztery pory roku” Antonio Vivaldiego zaskoczyły świat swoją niezwykłą mocą i emocjami. Dziś masz szansę poczuć je tak, jak słuchali ich pierwsi odbiorcy – w kameralnej atmosferze, przy blasku świec, otoczeni muzyką, która łączy duchową głębię z radością życia. To nie tylko koncert – to podróż w czasie, pełna emocji, które przetrwały wieki.",
-      "sourceName": "TZR",
-      "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/vivaldi-przy-swiecach.html"
+      "description": "Koncert „Cztery pory roku” Antonio Vivaldiego odbędzie się 28 stycznia 2027 roku w Teatrze Ziemi Rybnickiej. Wydarzenie jest skierowane do miłośników muzyki klasycznej oraz osób szukających kameralnego czasu z bliskimi lub w pojedynkę. Główną atrakcją będzie muzyka Vivaldiego w otoczeniu blasku świec. Koncert zaplanowano w godzinach 19:30–21:00. Codziennie nowe informacje z Rybnika publikujemy na irybnik.pl . Planujesz wolny czas? Aktualne wydarzenia i imprezy znajdziesz zawsze na irybnik.pl/wydarzenie . Program koncertu koncentruje się na „Czterech porach roku” Antonia Vivaldiego . Utwór zabrzmi w kameralnej atmosferze, przy blasku świec. Wydarzenie ma pozwolić na spokojne słuchanie muzyki bez ekranów i pośpiechu. Koncert może być okazją do wspólnego wyjścia z rodziną lub partnerem, a także do spędzenia czasu samodzielnie.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/rybnik-4-pory-roku-antonio-vivaldi-przy-swiecach"
     },
     {
-      "id": "bilnya-malgorzata-ostrowska-45-lat-koncert-jubileuszowy-202701291800",
+      "id": "tzr-malgorzata-ostrowska-45-lat-koncert-jubileuszowy",
       "title": "Małgorzata Ostrowska - 45 lat: koncert jubileuszowy",
       "category": "Koncert",
       "start": "2027-01-29T18:00",
-      "end": "2027-01-29T19:30",
-      "venue": "Teatr Ziemi Rybnickiej, ul. Plac Teatralny im. Kazimierza Kutza 1",
-      "description": "🎤🔥 Małgorzata Ostrowska świętuje 45 lat na scenie! Legenda polskiego rocka wraca z jubileuszową trasą pełną kultowych hitów i niezwykłej energii. 💫 Dołącz do muzycznej podróży przez lata – emocje gwarantowane! 🎶🎟️.",
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/koncert/Malgorzata-Ostrowska/45-lat-koncert-jubileuszowy?eid=671663#opis"
-    },
-    {
-      "id": "bilnya-ponad-chmurami-202701291900",
-      "title": "Ponad Chmurami",
-      "category": "Koncert",
-      "start": "2027-01-29T19:00",
-      "end": "2027-01-29T20:30",
-      "venue": "Dom Kultury w Rybniku - Chwałowicach, ul. 1 Maja 91B",
-      "description": "🎶 Daj się porwać muzycznej podróży z zespołem Ponad Chmurami! Usłysz utwory z albumu „Zaprowadź mnie” i ukochane przeboje w kameralnej, pełnej ciepła atmosferze. ✨ Kup bilet i przeżyj ten wyjątkowy wieczór! 🎟️.",
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/koncert/Ponad-Chmurami?eid=712260#opis"
-    },
-    {
-      "id": "tzr-andrzej-sikorowski-w-duecie-z-jackiem-krolikiem",
-      "title": "Andrzej Sikorowski w duecie z Jackiem Królikiem",
-      "category": "Koncert",
-      "start": "2027-01-30T18:00",
-      "end": "2027-01-30T19:30",
+      "end": null,
       "venue": "Teatr Ziemi Rybnickiej",
-      "description": "Andrzej Sikorowski w duecie z Jackiem Królikiem W programie znajdą się piosenki Andrzeja Sikorowskiego, wokalisty, wieloletniego lidera Grupy Pod Budą i autora większości jej utworów. Andrzej Sikorowski przy wsparciu jednego z najlepszych polskich gitarzystów Jacka Królika przeprowadza widzów przez świat swoich największych przebojów napisanych dla grupy Pod Budą ( Kap, kap, płyną łzy ) czy śpiewanych poza nią, takich jak: Kraków Piwna 7, Lecz póki co żyjemy, Na całość, Nie przenoście nam stolicy do Krakowa, Ale to już było , oraz pochodzące z trzech wspólnie nagranych z córką Mają Sikorowską płyt ( Kraków-Saloniki, Sprawa rodzinna, Okno na Planty ).",
+      "description": "Małgorzata Ostrowska, legenda polskiej piosenki, zaprasza na jubileuszowe koncerty z okazji 45-lecia pracy artystycznej!",
       "sourceName": "TZR",
-      "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/andrzej-sikorowski-w-duecie-z-jackiem-krolikiem.html"
+      "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/malgorzata-ostrowska-45-lat-koncert-jubileuszowy.html"
+    },
+    {
+      "id": "iryb-stand-up-w-rybniku-tomek-skrzypek-petarda",
+      "title": "Stand-up w Rybniku – Tomek Skrzypek „PETARDA”",
+      "category": "Kabaret",
+      "start": "2027-01-29T19:00",
+      "end": null,
+      "venue": "Klub Odyseja",
+      "description": "29 stycznia 2027 roku w Klubie Odyseja w Rybniku odbędzie się występ stand-upowy Tomka Skrzypka z programem „PETARDA”. Wydarzenie jest skierowane do miłośników komedii na żywo, improwizacji i interakcji z publicznością. W programie znajdą się absurdalne historie, nieoczywiste skojarzenia i rozmowy z widzami. Występ potrwa od godz. 19:00 do 21:00. Więcej aktualności z Rybnika znajdziesz na stronie głównej irybnik.pl , a wydarzenia i imprezy na najbliższe dni zawsze na irybnik.pl/wydarzenie . Tomek Skrzypek zaprezentuje swój program „PETARDA” . Występ łączy komediowe historie, absurd i nieoczywiste skojarzenia, a ich przebieg może odbiegać od początkowych założeń. Ważnym elementem programu jest improwizacja i kontakt z publicznością. Rozmowy z widzami mogą stać się częścią występu, a ich przebieg jest nieprzewidywalny.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/stand-up-w-rybniku-tomek-skrzypek-petarda"
+    },
+    {
+      "id": "iryb-rybnik-prerelease-nauctis-the-sunken-realm-w-jaskini",
+      "title": "[RYBNIK] Prerelease Nauctis: The Sunken Realm w Jaskini",
+      "category": "Impreza",
+      "start": "2027-01-30T11:00",
+      "end": null,
+      "venue": "Rybnik",
+      "description": "30 stycznia 2027 roku w Jaskini Trolla w Rybniku odbędzie się turniej prerelease Nauctis: The Sunken Realm. Wydarzenie jest skierowane do osób zainteresowanych udziałem w turnieju karcianym. Początek zaplanowano na godz. 11:00, a uczestnicy będą rywalizować w kilku rundach zależnych od liczby graczy. W puli nagród znajdą się play boostery, karty promocyjne oraz — zależnie od frekwencji — promocyjne i foilowe paczki. Więcej lokalnych informacji z Rybnika jest na irybnik.pl . Sprawdź też, co dzieje się w najbliższych dniach – wydarzenia i imprezy zbieramy na irybnik.pl/wydarzenie . Liczba rund będzie zależna od frekwencji: Do puli nagród każdy uczestnik wnosi 2 play boostery . Przy frekwencji do 16 osób nagrody z tej puli przeznaczone będą dla graczy z Top 4, a powyżej 16 osób — dla Top 8. Każda osoba spoza odpowiedniej czołówki otrzyma gwarantowany 1 booster.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/rybnik-prerelease-nauctis-the-sunken-realm-w-jaskini"
+    },
+    {
+      "id": "iryb-andrzej-sikorowski-rybnik-30-01-2027",
+      "title": "Andrzej Sikorowski | Rybnik | 30.01.2027",
+      "category": "Impreza",
+      "start": "2027-01-30T18:00",
+      "end": null,
+      "venue": "Teatr Ziemi Rybnickiej",
+      "description": "Koncert Andrzeja Sikorowskiego z Jackiem Królikiem odbędzie się w sobotę 30 stycznia 2027 roku o godz. 18:00 w Teatrze Ziemi Rybnickiej. W programie znajdą się piosenki Sikorowskiego, w tym utwory znane z repertuaru Grupy Pod Budą oraz jego twórczości solowej. Artystom towarzyszyć będą gitara i duet wokalny. Codziennie nowe informacje z Rybnika publikujemy na irybnik.pl . Planujesz wolny czas? Aktualne wydarzenia i imprezy znajdziesz zawsze na irybnik.pl/wydarzenie . Andrzej Sikorowski , wokalista, wieloletni lider Grupy Pod Budą i autor większości jej utworów, wystąpi z gitarzystą Jackiem Królikiem . W programie znajdą się piosenki z repertuaru zespołu oraz utwory wykonywane przez Sikorowskiego poza nim. Wśród zapowiedzianych utworów są „Kap, kap, płyną łzy” , „Kraków Piwna 7” , „Lecz póki co żyjemy” , „Na całość” , „Nie przenoście nam stolicy do Krakowa” i „Ale to już było” .",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/andrzej-sikorowski-rybnik-30-01-2027"
     },
     {
       "id": "dk-bog-11247-koncert-noworoczny-w-parafii-pw-swietego-jozefa-w-klokocinie",
@@ -844,15 +1303,15 @@
       "sourceUrl": "https://dkboguszowice.pl/wydarzenie/koncert-noworoczny-w-parafii-pw-swietego-jozefa-w-klokocinie/"
     },
     {
-      "id": "bilnya-krolowe-zycia-202701311530",
+      "id": "tzr-krolowe-zycia",
       "title": "Królowe życia",
       "category": "Spektakl",
       "start": "2027-01-31T15:30",
-      "end": "2027-01-31T17:00",
-      "venue": "Teatr Ziemi Rybnickiej, ul. Plac Teatralny im. Kazimierza Kutza 1",
-      "description": "🎭 Brawurowa komedia pomyłek o miłości i biznesie! Dwaj wspólnicy chcą sprzedać firmę Niemcom, ale żony mają inne plany... 😂 Seria nieporozumień zmienia nudne małżonki w pewne siebie kobiety fatalne! 💃 Porcja śmiechu gwarantowana! ✨.",
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/spektakl/Krolowe-zycia?eid=720311#opis"
+      "end": "2027-01-31T18:30",
+      "venue": "Teatr Ziemi Rybnickiej",
+      "description": "Brawurowa komedia pomyłek o miłości, ambicjach i… bardzo rodzinnych interesach.",
+      "sourceName": "TZR",
+      "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/krolowe-zycia.html"
     },
     {
       "id": "dk-bog-11249-koncert-noworoczny-w-parafii-pw-sw-anny-w-swierklanach",
@@ -866,15 +1325,15 @@
       "sourceUrl": "https://dkboguszowice.pl/wydarzenie/koncert-noworoczny-w-parafii-pw-sw-anny-w-swierklanach/"
     },
     {
-      "id": "bilnya-vivaldi-i-ja-202702011530",
-      "title": "Vivaldi i ja",
-      "category": "Film",
-      "start": "2027-02-01T15:30",
-      "end": "2027-02-01T17:21",
-      "venue": "Teatr Ziemi Rybnickiej, ul. Plac Teatralny im. Kazimierza Kutza 1",
-      "description": null,
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/film/Vivaldi-i-ja?eid=729630#opis"
+      "id": "iryb-odnalezc-siebie-po-stracie-grupa-wsparcia",
+      "title": "Odnaleźć siebie po stracie – grupa wsparcia",
+      "category": "Impreza",
+      "start": "2027-02-01T20:00",
+      "end": null,
+      "venue": "Rybnik",
+      "description": "Po stracie wczesnej ciąży trudno czasem znaleźć słowa na to, co się przeżywa. Grupa „Odnaleźć siebie po stracie” ma być bezpieczną przestrzenią dla kobiet, które straciły ciążę do 12. tygodnia i potrzebują zrozumienia oraz wsparcia. Termin: poniedziałek, 1 lutego 2027 roku, godz. 20:00 Miejsce: ul. Żorska 267, Rybnik Koszt: 250 zł za spotkanie Zapisy mają ruszyć wkrótce. Szczegóły dotyczące rozpoczęcia grupy i zapisów zostaną podane niebawem. Więcej lokalnych informacji z Rybnika jest na irybnik.pl . Sprawdź też, co dzieje się w najbliższych dniach – wydarzenia i imprezy zbieramy na irybnik.pl/wydarzenie .",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/odnalezc-siebie-po-stracie-grupa-wsparcia"
     },
     {
       "id": "dk-bog-11251-koncertowy-zefir-freddie-mercury-i-krolowie-rocka",
@@ -886,17 +1345,6 @@
       "description": "Podczas kolejnego spotkania w ramach Koncertowego Zefiru przeniesiemy się na jeden z najsłynniejszych koncertów zespołu Queen. Montreal, listopad 1981 roku. Freddie Mercury w szczytowej formie, Brian May, Roger Taylor i John Deacon. Czterech muzyków, którzy doskonale wiedzieli, jak porwać publiczność. Bez spektakularnych efektów specjalnych, za to z ogromną charyzmą, fenomenalnym wokalem i muzyką, która do dziś nie potrzebuje żadnej reklamy. „Bohemian Rhapsody”, „Somebody to Love”, „Under Pressure”, „Another One Bites the Dust”, „We Will Rock You” czy „We Are the Champions”…chyba nie musimy nikogo przekonywać, że warto to usłyszeć i zobaczyć na DUŻYM EKRANIE! To doskonała okazja, by powspominać Freddiego Mercury’ego, poczuć klimat rocka lat 80. i pokazać młodszemu pokoleniu, dlaczego o Queen wciąż mówi się z takim zachwytem. Koncertowy Zefir to cykl bezpłatnych muzycznych seansów filmowych, podczas których raz na kwartał prezentujemy legendarne koncerty na naszym ekranie. Zabierzcie znajomych, fanów dobrego rocka i tych, którzy na koncert Queen urodzili się trochę za późno… WSTĘP WOLNY!",
       "sourceName": "DK Boguszowice",
       "sourceUrl": "https://dkboguszowice.pl/wydarzenie/koncertowy-zefir-freddie-mercury-i-krolowie-rocka/"
-    },
-    {
-      "id": "bilnya-camino-dla-opornych-202702081530",
-      "title": "Camino dla opornych",
-      "category": "Film",
-      "start": "2027-02-08T15:30",
-      "end": "2027-02-08T17:00",
-      "venue": "Teatr Ziemi Rybnickiej, ul. Plac Teatralny im. Kazimierza Kutza 1",
-      "description": null,
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/film/Camino-dla-opornych?eid=729632#opis"
     },
     {
       "id": "dk-bog-11253-galeria-pod-oknem-stany-przejsciowe-re-racje-wernisaz-wystawy-iz",
@@ -914,22 +1362,11 @@
       "title": "Mietek Szcześniak - Czarno na białym",
       "category": "Koncert",
       "start": "2027-02-12T19:00",
-      "end": "2027-02-12T20:30",
+      "end": null,
       "venue": "Teatr Ziemi Rybnickiej",
       "description": "Koncert, który czarno na białym pokazuje, że Mietek Szcześniak cały czas jest w doskonałej wokalnej formie. Czego można się spodziewać? Szlachetnego popu harmonijnie łączącego się z elementami jazzu, soulu oraz motywami folkowymi. A do tego zespół instrumentalny, subtelna gra świateł… krótko mówiąc: widowisko!",
       "sourceName": "TZR",
       "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/mietek-szczesniak-czarno-na-bialym.html"
-    },
-    {
-      "id": "bilnya-marcin-zbigniew-wojciech-bez-nazwisk-prosze-202702122015",
-      "title": "Marcin Zbigniew Wojciech - \"Bez nazwisk proszę\"",
-      "category": "Kabaret",
-      "start": "2027-02-12T20:15",
-      "end": "2027-02-12T21:45",
-      "venue": "inoWino Świerklaniec, Jana III Sobieskiego 9",
-      "description": "🎤 Marcin Zbigniew Wojciech – mistrz humoru z 36 MLN wyświetleń na YouTube! Błyskotliwe żarty, celne puenty i energia, która rozbawi Cię do łez. 😂🔥 Nie przegap tego show i baw się na żywo! 🎟️🎭.",
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/stand-up/Marcin-Zbigniew-Wojciech/Bez-nazwisk-prosze?eid=727998#opis"
     },
     {
       "id": "dk-bog-11258-walentynkowe-warsztaty-malowanie-ceramicznych-serc",
@@ -958,22 +1395,22 @@
       "title": "IRA - Romantycznie",
       "category": "Koncert",
       "start": "2027-02-14T17:00",
-      "end": "2027-02-14T18:30",
+      "end": null,
       "venue": "Teatr Ziemi Rybnickiej",
       "description": "IRA ROMANTYCZNIE- to najnowsza trasa koncertowa jednego z najważniejszych zespołów polskiego rocka. Każdy, kto choć raz był na koncercie Iry, wie, jak magiczną i gorącą atmosferę mają ich występy. Tym razem grupa zaprezentuje delikatniejsze i bardziej liryczne oblicze. Podczas tego wyjątkowego koncertu, usłyszeć będzie można największe przeboje zespołu w zaskakujących aranżacjach. Nie zabraknie również utworów, które od lat rozgrzewają serca muzyków. Od wielu lat Ira zajmuje miejsce w czołówce najlepiej prezentujących się na żywo formacji w naszym kraju. Każdy, kto choć raz był na ich koncercie , wie, jak magiczną i gorącą atmosferę mają te występy. Warto sprawdzić osobiście jak brzmi romantyczne oblicze Iry..",
       "sourceName": "TZR",
       "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/ira-romantycznie.html"
     },
     {
-      "id": "bilnya-candle-live-music-koncert-przy-swiecach-202702141800",
+      "id": "bilnya-candle-live-music-koncert-przy-swiecach-202702142000",
       "title": "Candle Live Music: Koncert przy świecach",
       "category": "Koncert",
-      "start": "2027-02-14T18:00",
-      "end": "2027-02-14T19:30",
+      "start": "2027-02-14T20:00",
+      "end": "2027-02-14T21:30",
       "venue": "Dom Kultury w Rybniku - Chwałowicach, ul. 1 Maja 91B",
       "description": "✨ Koncert instrumentalny przy świecach to wyjątkowe muzyczne przeżycie, które łączy klasykę, jazz, pop i filmowe hity w magicznych aranżacjach 🎻🕯️W blasku świec czeka Cię intymna atmosfera i emocje, które zostają na długo..",
       "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/koncert/Candle-Live-Music-Koncert-przy-swiecach?eid=729067#opis"
+      "sourceUrl": "https://biletyna.pl/koncert/Candle-Live-Music-Koncert-przy-swiecach?eid=729068#opis"
     },
     {
       "id": "bilnya-budapeszt-1957-202702151530",
@@ -1348,6 +1785,17 @@
       "description": null,
       "sourceName": "biletyna.pl",
       "sourceUrl": "https://biletyna.pl/kabaret/Babski-Comber-2027-Dom-Kultury-Niedobczyce?eid=721579#opis"
+    },
+    {
+      "id": "bilnya-babski-comber-2027-niedobczyce-202704301800",
+      "title": "Babski Comber 2027 Niedobczyce",
+      "category": "Kabaret",
+      "start": "2027-04-30T18:00",
+      "end": "2027-04-30T21:00",
+      "venue": "Dom Kultury Niedobczyce w Rybniku - Sala widowiskowa, ul. Barbary 23",
+      "description": null,
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/kabaret/Babski-Comber-2027-Dom-Kultury-Niedobczyce?eid=721536#opis"
     },
     {
       "id": "dk-bog-11271-paranienormalni-nowy-program-gilgotki",
