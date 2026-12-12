@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T09:15:13",
+  "generated_at": "2026-12-12T05:52:17",
   "count": 120,
   "failures": [
     {
@@ -9,13 +9,403 @@
   ],
   "items": [
     {
-      "id": "c22afdbae4590280cfb2ffc87d1a17d9293205ea",
-      "title": "W sobotę mikołajki w Budziskach. Będą ciepłe pączki i langosze",
-      "summary": "W sobotę, 12 grudnia, w Budziskach w gminie Kuźnia Raciborska odbędzie się spotkanie mikołajkowe. W programie przewidziano atrakcje dla najmłodszych oraz poczęstunek dla mieszkańców.",
-      "link": "https://www.nowiny.pl/wiadomosci/252807-w-sobote-mikolajki-w-budziskach-beda-cieple-paczki-i-langosze.html",
-      "published": "2026-12-11T09:08",
+      "id": "13014e426e79a4288f7cee72177504531a0b3508",
+      "title": "KASACJA SAMOCHODÓW Z ODBIOREM AUTA SPOD DOMU - Auto Złom Śląsk i Małopolska - Odbiór Aut w Każdym St",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNOG9OWnhUX2h1dlhhRjRzellJTl80SE8yb1BIM1o4N2s2SkZIZmpTV284M1VDcFhjeWpOTmNOVk93LU1SU0xvTUprTWZ2TmlBanJMVkF3d0Y2RHB4UXp3cnRSRXNLYm5iUG03WFhPSUVWOUF1QS1IaC1mQTJwVUFRemRJZ25tY2JDS2hOU1hiMFZIUzdsNzNncGNPdDBPdEtjLVpwZ0IzcGtVTF9WV0syejBpaldrbjYtNWpEcnQ1SVhLbU5ydFQ2b1dzQVpRbzBuMm1fdlhDWnAzakFwZ0VHWHJvcW9uMUhvbnhR?oc=5",
+      "published": "2026-12-12T05:25",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "cff5ec2e7c551521386ca9b05e9e9659ff3a7a0e",
+      "title": "Najstarszy mężczyzna w województwie śląskim mieszka w Raciborzu. ZUS podał dane o stulatkach",
+      "summary": "107-letni raciborzanin należy do grona najstarszych mężczyzn w Polsce pobierających świadczenie honorowe z ZUS. Od 1 marca wynosi ono 6938,92 zł brutto miesięcznie.",
+      "link": "https://www.nowiny.pl/wiadomosci/252717-najstarszy-mezczyzna-w-wojewodztwie-slaskim-mieszka-w-raciborzu-zus-podal-dane-o-stulatkach.html",
+      "published": "2026-12-12T05:11",
       "source": "nowiny.pl",
       "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "1ef2165313ac324f8c046f88420d61b766551b08",
+      "title": "Rybnicki Ajnfart z główną nagrodą w ogólnopolskim konkursie mieszkaniowym",
+      "summary": "Rybnicki Ajnfart zdobył główną nagrodę w ogólnopolskim konkursie na najlepszą inwestycję mieszkaniową. Jury doceniło budynek przy ulicy Hallera, w którym powstało 80 mieszkań na wynajem w przystępnych cenach.",
+      "link": "https://www.radio90.pl/rybnicki-ajnfart-z-glowna-nagroda-w-ogolnopolskim-konkursie-mieszkaniowym.html",
+      "published": "2026-12-11T21:05",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "3aca5afa3068c63e6816a1e34c14debb00513acc",
+      "title": "Przedszkolaki z Rybnika na europejskiej mapie projektów eTwinning",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMm1kMWk3WFM4RGk0NHlvTThvVWxnbmw2TjFnN0tZWnl5LU5fYzdndU1haUVGdFFlVHNFUG9JSEdmdlZxUjZDcmotSWNGV0RtV0ttY0JraEl1WGd2a05vZ2pBblFTU3d6Rjg3TDkwaWZHcTZMRzdNOGlzaGp3a1g2THd6NEQyVUZxMDRFdTEta0JaM1pFb0pKbkdOdTZIMnBjeWdfSjJCMTg0dFE5QjBsaHdOY2Y5MTYwNmJuZEVKSkg?oc=5",
+      "published": "2026-12-11T20:58",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "429b6c02f7dd2f267c6f40d44f416c1e26fbc59a",
+      "title": "O miłości do ptaków, która nie zna granic. Trwają Mistrzostwa Ornitologów (foto)",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd2tNSVZMeGlRTmlrc1NhbkV3RW1PQjYzVWZxUzIyV3lLNHVqVDZqelZmNUdlSVlVWXZBVHFITmdWc3N4S2RTS05DRGVRck1HLS12YVNIT2t2cnBIeHhEbFloWXJsTXNSQXFuX1pieTl6QXFMV1BvZGRZUndaUDREaTgxNnBWSVY3NE1FdmNFTFpXV05scTlhdmtxQXJiU1VGMXRsWVdiZWpQejZOSTdNek9DTXczb0lKcW1tUXQ1d3JmcDVUR0dNaHBXaFNQVTEtZ2c?oc=5",
+      "published": "2026-12-11T20:35",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "34e45d2427023e99ba5e46187b467c61b98fbbff",
+      "title": "Zmiany w rozkładzie jazdy autobusów w Rybniku",
+      "summary": "Od niedzieli (14.12) zmieni się rozkład jazdy kilku linii autobusowych w Rybniku. Korekty dotyczą linii 15, 16, 27, 28 i 29.",
+      "link": "https://www.radio90.pl/zmiany-w-rozkladzie-jazdy-autobusow-w-rybniku-od-niedzieli.html",
+      "published": "2026-12-11T20:04",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "88382a2da850398f54464df843990d83773a164d",
+      "title": "Kościół w Czerwionce do rozbiórki. Nowa świątynia na finiszu, msze w Domu Kultury",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOaXJEQzdYOElfQVpZWDJIZ3hQRXFjZU5FTVRqc2ZmUXU5UzNzVFZmM1VMeVUtNUJvVm93R2hTdkI1V0paZGJiRW5GQWZHNnM5MVdLRVY5bTh3RXJadFFKSE8xMXFEZkt3a3pZdWQ5ckdnM0s2Nm0zdmNRV3E1c1pxblZNU1I5bFV1V04xNGNlUlRYTXhrQzRDTEN0QTBfSUxlRzVCTGgwNGdsMmNqLUprYXRab0pGMXA5UlZnZE9LMUxxQncwc1BrOWw1cXRrOWcxcGlUQ2NVblh3WDNuakVucmd4WnBwaGhwOTV3SWFPUVFnZ2ZvUWpmbDZwaU4wTWZXSjVqblJobC0?oc=5",
+      "published": "2026-12-11T19:18",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "92309c5276485d999ea347287c47e2fa33c6acb4",
+      "title": "Energia „Tygla” – między śląskimi korzeniami a nowoczesnością. Święto szkoły w ZST",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPX0c2aTdKcHNYVzl3UndDNDJ2SDRoS3prRGxadWhWMXh3RVVocmIwSWdnSkVjZlJXaE9UNHZ4WlM5SUJ4RF80N01qcVVBYmozd01mRzhxN2Z5NUdHZlRqYlk1T3Z4Um9GbDFSUjA5SVduSUM5ODhDYUxkVFktbksyQzA5SWhJVXBmV3JfY3VWd0RBWHpLeVpfanlNRENpS1BCVFFSaGtnNlFEc0I4V08xdUZyeFBYbnJhS1FoSmNfVHI3WkdWeUs2UXdGZ0dnZw?oc=5",
+      "published": "2026-12-11T18:29",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "6724298e8ec27c20b356576307cfc871ad3cce72",
+      "title": "wiadomości, baza firm i ogłoszenia • Portal",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMGdvaE5HLVF5OHBqZjBBWEVMZG9MY1QwSDh4YUxyMGp5YjMwSVh4a3UyWTFQT0VOaS0tX0YtQ0lxM0wxQWJfY1o2V01xSlQwMUROZWF5a1JuZDlGbllsR2tlR1dTblFnTVVTRG9MY3F6S3hqZXh1SEFxM19EaE1sOHI2Nng4Z0ZUSlZRM1BhUnM?oc=5",
+      "published": "2026-12-11T18:20",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "77419ba93e9b38b7b912e232f3743dce395b7b84",
+      "title": "Sportowy weekend: szpadzistki w Boguszowicach, koszykarze w „Ekonomiku”",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbURVeFJTeFFlMDBVNGVFODYzQ2dqZWF0Ym9GQmEyU0h3VkkzRW4ybnlIUzJoOFZRb1YxZmVCbDZEcjctYVZvZDFUV0lDNEg5T2FGazlwVXF3dkUwcGNJRFRlYTZ5clFqRmZpNTh1Z2Q0Mks2NWROeVBrUGNreEdYQ2dXSk1xaTdyN1hwRFJ1VjdtbWlWYXRyWTZyYlJUNjFBR083TmZBLWJnMXpYeGZwSFhsYWllTWRCaE42NGI5cXQwRTg?oc=5",
+      "published": "2026-12-11T18:06",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "a480f0e4858b41dd3ed1f06a11143bb78ad4a979",
+      "title": "Więcej pociągów do Krakowa, Pragi i w Tatry, ale trudniej do Tychów i bez „Sobieskiego”. Nowy rozkład jazdy pociągów (plakaty)",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPSkRpQ01xVFhoY0ZWbVdxRGEyTTVmdDlQVHR1RmFUd1BCZlBQejl5dUpOLXpwX3FJbU13RElNTjV5dklSSV9iOWtDR1hSYVIyTG1uOXZ4eDRaem4yR0pvSC1aU2pneVoyTkJFWEd5R2xuSUtqU3Q1THBGclVHZUVUUnBuMEUySUFuQjNfRWJtOC1jLWV3c1dNdTd2T3U5V1c4dHpOTkg1RDd3bm51dkp3ZWp2U1Rnc3dIazE4d2ZmQVFfVUpXbXFobl92ek15VmpOd0RkQ3V0YTFvbDNYOXBrdlcwOUhGU2g1T3FTYl9PTTM2dlVqcFZqQTljMHlyX3BvVE9hT0x1U0c?oc=5",
+      "published": "2026-12-11T17:30",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "5824c699a344ea0878ed2780d8ef805f9f7e0b4c",
+      "title": "Najwięksi zbrodniarze historii przed Sądem Ostatecznym. Thriller Leszka Kumańskiego",
+      "summary": "Nadchodzi koniec świata i przed Sądem Ostatecznym stają najwięksi zbrodniarze w historii, od Nerona po Stalina i Hitlera. Boski proces szybko zamienia się jednak w widowisko dla anielskiej publiczności. „Sąd ostateczny” Leszka Kumańskiego to thriller, który zadaje pytanie, kto naprawdę ma władzę…",
+      "link": "https://www.nowiny.pl/wiadomosci/252484-najwieksi-zbrodniarze-historii-przed-sadem-ostatecznym-thriller-leszka-kumanskiego.html",
+      "published": "2026-12-11T17:00",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "629567678b8aad7155e075f3afb7f5b4dd7eaf2b",
+      "title": "O miłości do ptaków, która nie zna granic. Trwają Mistrzostwa Ornitologów",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcnpHcmlqclBnU2VqSVJud1N3Zmp6VlBqV0kzcEtSZEYxTUhiMFc3V2ZBSFdjQU9ZVVlTeGlTR2luRmRwZlBobWRRSjRwQ1AySU9ScmlPYU1EWklhUWJEOEJ2MXpGdl9MLVFYQjBFNkFQdFF1RGpPdWI1aTdUTG1Dd1RXMkk0THlfZmhGYmpjZWE0dUl2MDVmd1g3Wk5LQnFQRm1wdnJyaHYycmRDNXlxQXM4dXdzVU9XWkRkXzM1R1RDc2Q4?oc=5",
+      "published": "2026-12-11T16:09",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "4b1a5f31311f5c638d9cf8d234f2e8603922a640",
+      "title": "Dowód społeczny w mediach społecznościowych. Dlaczego liczby mają znaczenie",
+      "summary": "Wybierając restaurację, częściej wchodzimy do tej, w której siedzą już ludzie. W internecie działa to tak samo. Psychologowie nazywają to dowodem społecznym: gdy nie mamy pewności, patrzymy, co robią inni.",
+      "link": "https://www.nowiny.pl/wiadomosci/252813-dowod-spoleczny-w-mediach-spolecznosciowych-dlaczego-liczby-maja-znaczenie.html",
+      "published": "2026-12-11T16:00",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "d1cd9a56b5a84835af5f09937802dd96b6028726",
+      "title": "Dzieje się w Rybniku: ciąg dalszy jarmarku na rynku i Festiwalu Grzańca. W niedzielę otwiera się też nowa filia biblioteki",
+      "summary": "Za dwa tygodnie Boże Narodzenie. W Rybniku na kilkanaście dni przed świętami trwa jarmark na rynku. Od początku grudnia odbywa się też Festiwal Grzańca. A z jakich jeszcze atrakcji można skorzystać w obecny weekend? Można się wybrać na otwarcie nowej filii biblioteki, a także na wydarzenia sportowe…",
+      "link": "https://www.radio90.pl/dzieje-sie-w-rybniku-ciag-dalszy-jarmarku-na-rynku-i-festiwalu-grzanca-w-niedziele-otwiera-sie-tez-nowa-filia-biblioteki.html",
+      "published": "2026-12-11T15:40",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "7d621088c8d69e8c57b5b5da99dd6f09b9a64942",
+      "title": "Judo - Silesia Cup Rybnik 2026 • www.rybnik.com.pl",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVEJlNHd5Rl83SDR5R210NEhMenVVYmJ1VnBxM3laNkVXUGdsTzBtYkgzbUxoS1RLQnl0NDY4c1JhZEpqUHFwZ2xzVl8tMmxPcmZZT2tqZ1JPYUUxQTlodWJxVldJbmhZUjBiTEd4VmNQUlp2OW01dzQ5QlUzZkYwQnhOMU5OczBSM3pZ?oc=5",
+      "published": "2026-12-11T15:39",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "4b56d6213d76b65ef2a8ec0a86f954d75f8aeb41",
+      "title": "Ośrodek zdrowia w Syryni ma wznowić działalność. Wskazano już lekarzy",
+      "summary": "Jest szansa na ponowne uruchomienie przychodni w Syryni. Jak informuje wójt gminy Lubomia, w styczniu 2027 roku rozpoczną się przygotowania placówki do przyjmowania pacjentów.",
+      "link": "https://www.nowiny.pl/wiadomosci/252816-osrodek-zdrowia-w-syryni-ma-wznowic-dzialalnosc-wskazano-juz-lekarzy.html",
+      "published": "2026-12-11T15:37",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "cfb4668e9976e083e1e918c487dbea095822050e",
+      "title": "Worek medali dżudoków Polonii w turnieju Silesia Cup w Rybniku (foto)",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeUlkMDlKQ2xIaHRsUk1MWkpCajhvWjRlWjFfSjNmS3dseERhcGQxS0VTZWx0NzRHbGNLd1dSRGVjbG9VWGp3UHM4U3p4RjJFUi1jaTltNUFxbkFpcXpDTGx5bkFnUThLWFVUU2d1Ylc4cm9nZC15TUNSTXdHb1Q4amVqNWN3V25Jb09QYjYya25FYzVub1V0RVJmeEhYN3B1dVlEX0tKNnRZZlpvbjNRbU5VLTVnajgxeWgwTTBhOC1GSDQ?oc=5",
+      "published": "2026-12-11T15:35",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "eccd577e7bae755e1e08990270bcbe772d61102b",
+      "title": "Od 25 lat przedszkolaki kolędują w raciborskiej bibliotece [ZDJĘCIA]",
+      "summary": "30 dzieci z dziesięciu raciborskich przedszkoli wystąpiło podczas jubileuszowego Międzyprzedszkolnego Przeglądu Kolęd. Tradycję wspólnego śpiewania zapoczątkowała ćwierć wieku temu bibliotekarka Krystyna Komarek.",
+      "link": "https://www.nowiny.pl/wiadomosci/252821-od-25-lat-przedszkolaki-koleduja-w-raciborskiej-bibliotece-zdjecia.html",
+      "published": "2026-12-11T15:11",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "6b2a0250b3c8d8502d9b2b3d94b3304fa0560fde",
+      "title": "Niektóre potrzebują leczenia, inne tylko domu. Poznajcie podopiecznych wodzisławskiego Przytuliska [ZDJĘCIA, WIDEO]",
+      "summary": "Każdy z nich ma inną historię. Jedne potrzebują specjalistycznej opieki i leczenia, inne z utęsknieniem wypatrują człowieka, który zabierze je do nowego domu. W wodzisławskim Przytulisku codzienność to nie tylko karmienie i opieka nad zwierzętami, ale także walka o ich zdrowie, bezpieczeństwo i…",
+      "link": "https://www.nowiny.pl/wiadomosci/252799-niektore-potrzebuja-leczenia-inne-tylko-domu-poznajcie-podopiecznych-wodzislawskiego-przytuliska-zdjecia-wideo.html",
+      "published": "2026-12-11T15:00",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "63ca2d5e36d2382b8b0948677f933113a3296b20",
+      "title": "Wybuch gazu w Leszczynach. Poszkodowany mężczyzna walczy o zdrowie, ruszyła zbiórka na pomoc rodzinie",
+      "summary": "Po pożarze garażu w Czerwionce-Leszczynach, do którego doszło 8 grudnia, poszkodowany mężczyzna przebywa w Centrum Leczenia Oparzeń w Siemianowicach Śląskich. Tymczasem jego rodzina mierzy się nie tylko z konsekwencjami zdrowotnymi zdarzenia, ale również ze stratami materialnymi. Spłonął m.in. piec…",
+      "link": "https://www.nowiny.pl/wiadomosci/252829-wybuch-gazu-w-leszczynach-poszkodowany-mezczyzna-walczy-o-zdrowie-ruszyla-zbiorka-na-pomoc-rodzinie.html",
+      "published": "2026-12-11T15:00",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "6a77e26823d23c7f4c5e1a62f415ad0eb53a9457",
+      "title": "Sto lat oczekiwania na \"prawdziwy\" kościół. Świątynię w Czerwionce zastąpi w końcu nowy kościół, ale pamięć przetrwa (foto)",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPSDNfNVhDVGZjZTBFbVYtd2dJVU1HdVpUSENfVmtFYmVnczhXcW5jbGNwMjNNWWNqRF9td2dwS05naF9VbFI3d1pPdV9OVFAxbWVlQzVsN3owYnNsUDJpYnJwcE9EWklOVk1SdWFFMUd3RHFHbWhBeGxBZVhaSXBGWWdkSzRQb0tMbVZ5R1kwcV9fTUFfVFV2Smh0amswN1l5RFZibmVyYjV0ODJOTlQzVExmYXUxUjFJZ05HeTJuOVhGQnJnc0ZIMHpxSkQzaExWd3JmTEhUY0VZbzZNSG9VcFVhRHVIcmpPT09jQ2ctZW1xY3pnVmtTeWc5QklySU9JVFIxMzZn?oc=5",
+      "published": "2026-12-11T15:00",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "c7245b772ed6b859aca8bdcb5fa02ee826c9973d",
+      "title": "Zespół Szkół Technicznych w Rybniku: młodzież przygotowała śląskie specjały na finał tygodnia edukacji regionalnej [WIDEO]",
+      "summary": "Rolada, kluski, modro kapusta, żurek, bigos, domowy smalec, wędliny, ogórki, kompot z suszu, czy szpajza - takie między innymi śląskie dania przygotowali uczniowie Zespołu Szkół Technicznych z Rybnika. A wszystko na potrzeby konkursu Energia Tygla odbywającego się w ramach Szkolnego Tygodnia…",
+      "link": "https://www.radio90.pl/zespol-szkol-technicznych-w-rybniku-mlodziez-przygotowala-slaskie-specjaly-na-final-tygodnia-edukacji-regionalnej-zdjecia.html",
+      "published": "2026-12-11T14:45",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "43ca765391639c388406cf77fa9f94ea0dee6637",
+      "title": "Ile jeszcze musi się stać, zanim ktoś usłyszy mieszkańców? Niebo nad Gliwicami i Rybnikiem budzi coraz większy strach",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQZTE2ZWlzdHpVZFJWdUNwUTZneURYUTRieGdTTEJlNjZ5bERmcEVfR1BoLVJtVVFHMzZxamxaRWY3RkpMaXhreFFRMGhJMnU2c0wwdUhhMVhQd2VjRWxWelpzVVUyVFZhMF8yTHJaUzFYNS16Q3NTZjFhQmpxcmgzbzVyNHFIWnk3eDgtN2Q3Z0hOZjB3VG82RjdKUndnOEFDOHZ5SjBiTzVlYi1WMXMwSElIX0F2MHJKV19nUDI0UjE3Snp5blVjNlh3TXJoaklXVGl4Vm85WV9vLXEzZG5RbUdIUDd2MUZjbEQzeFNtTnpEaF81VGtyTW0tSnlxU1lQLTJn?oc=5",
+      "published": "2026-12-11T14:00",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "a702237cf2dfc51cd3d9901e4fe803fde0db4ca8",
+      "title": "Nowy rozkład jazdy PKP: z Rybnika będzie można dojechać do Wrocławia, Krakowa i Warszawy. Ma być też remont dworca",
+      "summary": "Do kolejowego rozkładu jazdy wchodzą nowe połączenia, skorzystają mieszkańcy regionu. To bardzo dobry rozkład - możliwe, że jeden z najlepszych w historii dla naszego subregionu - mówi Arkadiusz Palla, jeden z pasażerów i mieszkańców Rybnika.",
+      "link": "https://www.radio90.pl/nowy-rozklad-jazdy-pkp-z-rybnika-bedzie-mozna-dojechac-do-wroclawia-krakowa-i-warszawy-ma-byc-tez-remont-dworca.html",
+      "published": "2026-12-11T13:55",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "e8bab0b14a8f67606f396aef9e2fcb517def19ed",
+      "title": "Trwają Ornitologiczne Mistrzostwa Polski w Rybniku. Towarzyszy im wystawa. Każdy może przyjść zobaczyć ptaki [WIDEO]",
+      "summary": "Na rybnickiej elektrowni słychać w ten weekend śpiew ptaków. Ponad 1600 okazów za darmo można oglądać od dziś do niedzieli w ramach 86. Ornitologicznych Mistrzostwach Polski w Fundacji Elektrowni Rybnik.",
+      "link": "https://www.radio90.pl/trwaja-ornitologiczne-mistrzostwa-polski-w-rybniku-towarzyszy-im-wystawa-kazdy-moze-przyjsc-zobaczyc-ptaki.html",
+      "published": "2026-12-11T13:00",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "a7c066e84a93e3a6263465ac288f6b6cd7119c16",
+      "title": "Najlepsze studia magisterskie 2026 dla osób, które chcą zmienić branżę. Jakie możliwości daje dyplom?",
+      "summary": "Systemy informatyczne przejmują część zadań biurowych, a w niektórych branżach możliwości rozwoju są ograniczone. Zmiana zawodu nie musi jednak oznaczać zaczynania od zera. Studia magisterskie mogą pomóc Ci wykorzystać dotychczasowe doświadczenie w nowej specjalizacji. Co warto wybrać w 2026 roku?",
+      "link": "https://www.nowiny.pl/wiadomosci/252812-najlepsze-studia-magisterskie-2026-dla-osob-ktore-chca-zmienic-branze-jakie-mozliwosci-daje-dyplom.html",
+      "published": "2026-12-11T13:00",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "8143129a383b04134c91e2ee5547b2a2e666f32b",
+      "title": "Przemysł zniknął, pozostały zgliszcza. Teraz w Pietrowicach Wielkich powstanie kompleks za ponad 69 mln zł. W planach hala sportowa, korty do squasha i padla, siłownia i nie tylko [ZDJĘCIA, WIZUALIZACJE]",
+      "summary": "Pełnowymiarowa hala sportowa z trybunami dla około 550 widzów, korty do squasha i padla, pomieszczenia rehabilitacyjne, lokale usługowe i gastronomiczne oraz przestrzeń targowo-wystawiennicza. Tak ma wyglądać kompleks, który powstanie na terenie dawnej Roszarni i zakładów Polmos przy ul. Fabrycznej…",
+      "link": "https://www.nowiny.pl/wiadomosci/252823-przemysl-zniknal-pozostaly-zgliszcza-teraz-w-pietrowicach-wielkich-powstanie-kompleks-za-ponad-69-mln-zl-w-planach-hala-sportowa-korty-do-squasha-i-padla-silownia-i-nie-tylko-zdjecia-wizualizacje.html",
+      "published": "2026-12-11T12:52",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "a1c6c2f38f03d4f572262d922b9f85e7af5810af",
+      "title": "Koniec „taniego” parkowania i nocnych popisów. MSWiA szykuje rewizję mandatów od 2027 roku",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPamJ5dlgxXy1SVTdsZFZnTEZrYUh6ZDY3STdibDIwc043SzVndXBJcDRoZ0NwaFg1QlphbXpqWjE5c0RmLTNRSnQ1MGZfSDVpRkdPdWFneWNQby1IZGxUc1pTbmc5aHJjeFIzd2ROR051b3Q1djFfemVqS1pmblJBNHhYU2MyYk9CU2RkOFF6UnRReUwwQWYwWUdMeU9WRkV2UldYUkVES2ZDcmxQelQ5b2wydXNDaWFldjZ5OGhNZXFkRlBha3dqTkVmMDloRjN3akVrRlppell5alFzcVE?oc=5",
+      "published": "2026-12-11T12:30",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "7bf8f2978849ba088c899d58a0fbb16e61145473",
+      "title": "„Makumba” ma już 30 lat. Krzysztof Skiba opowiedział w Rybniku, jak powstał przebój Big Cyca",
+      "summary": "O kulisach powstania jednego z największych przebojów Big Cyca, nieudanych poszukiwaniach aktora do teledysku i powrocie muzyki lat 80. i 90. opowiadał podczas spotkania autorskiego w Rybniku. Nie brakowało anegdot, żartów i historii, które momentami przypominały występ stand-upowy.",
+      "link": "https://www.nowiny.pl/wiadomosci/252822-makumba-ma-juz-30-lat-krzysztof-skiba-opowiedzial-w-rybniku-jak-powstal-przeboj-big-cyca.html",
+      "published": "2026-12-11T12:09",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "imgw-Sk20261211105329777",
+      "title": "IMGW: Oblodzenie",
+      "summary": "Stopień 1. Obowiązuje do 2026-12-12 08:00. Miejscami po opadach deszczu ze śniegiem i mokrego śniegu, wraz ze spadkiem temperatury poniżej 0°C, mokre nawierzchnie dróg i chodników będą ulegać oblodzeniu. Temperatura minimalna od -4°C do -1°C, przy gruncie od -6°C do -3°C. Miejscami ujemna…",
+      "link": "https://danepubliczne.imgw.pl/api/data/warningsmeteo",
+      "published": "2026-12-11T11:53",
+      "source": "IMGW",
+      "category": "Ostrzeżenia",
+      "priority": "ALERT"
+    },
+    {
+      "id": "fffe26d9c62c386a8145a532c004dd7ec2c60fa7",
+      "title": "ZOL w Rydułtowach ma nowy kontrakt z NFZ na 100 łóżek. Kto może skorzystać z opieki i ile kosztuje pobyt?",
+      "summary": "Zakład Opiekuńczo-Leczniczy w Rydułtowach ma od 1 grudnia kontrakt z Narodowym Funduszem Zdrowia na 100 łóżek. W 2027 roku NFZ przeznaczy na finansowanie świadczeń w placówce prawie 12 mln zł.",
+      "link": "https://www.nowiny.pl/wiadomosci/252820-zol-w-rydultowach-ma-nowy-kontrakt-z-nfz-na-100-lozek-kto-moze-skorzystac-z-opieki-i-ile-kosztuje-pobyt.html",
+      "published": "2026-12-11T11:51",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "974397d803df9b8b015ccbcd06e39e033c3e8481",
+      "title": "Pogoda pokrzyżowała plany drogowcom. Inaczej węzeł Grota Roweckiego w Rybniku byłby już gotowy. Jaki jest nowy termin?",
+      "summary": "Gdyby nie zima, kierowcy pojechaliby już nowym węzłem w Rybniku - uważa Mariusz Śpiewok zastępca prezydenta Rybnika. Firma budująca węzeł Grota Roweckiego na Drodze Regionalnej praktycznie zakończyła prace.",
+      "link": "https://www.radio90.pl/pogoda-pokrzyzowala-plany-drogowcom-inaczej-wezel-grota-roweckiego-w-rybniku-bylby-juz-gotowy-jaki-jest-nowy-termin.html",
+      "published": "2026-12-11T11:20",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "5c7fa58e01d6eb7b75e711ee042e116f5777cfa4",
+      "title": "Szczepienie HPV dla dzieci: od informacji w przychodni do zapisu",
+      "summary": "Informacja o szczepieniu przeciw HPV trafia do rodziców z różnych stron: z rejestracji w przychodni, ze szkolnego komunikatu albo z rozmowy z innym rodzicem. Zwykle zostawia po sobie więcej pytań niż odpowiedzi, bo nie wiadomo, od czego zacząć i czy trzeba o coś wcześniej prosić lekarza. Farmaceuci…",
+      "link": "https://www.nowiny.pl/wiadomosci/252811-szczepienie-hpv-dla-dzieci-od-informacji-w-przychodni-do-zapisu.html",
+      "published": "2026-12-11T11:00",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "060081b183c158c9c01cb81b901dbe7373548ba2",
+      "title": "Od poniedziałku zmiany w rozkładzie jazdy komunikacji miejskiej. Dotyczą pięciu linii w dni robocze",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQzdZZlhPTTItSmw4NnhrelJLNHF0d2tZSFZ5aTJYVnJHa05BeXlGR0w3aGFnOTh3YXAwVlRFYU5Qck5mY3VLQU1HZGhhenlmamwzTFlVLWZTQWlERW5JQ0Y2ZjZnaXRRbzdSMTM0elBhby1pYXRIcThvc1JNMGJrSzBoNGdIazNPYWR4UG9BcmlpQURvMXFUUHVLWlptSGI1WmprU0pSb3QzTmxVTUMxWUZWSDNEM0Jfc05WT05lTEdaSmFDOGppZTJNZFUwbjByVUU5b01jb1h3d3ItUjVJRFltTUdRZVBIcVRfVA?oc=5",
+      "published": "2026-12-11T11:00",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "f97c0abe996b32c52ba12da1d58afeae4a1813db",
+      "title": "Młodzi Rybniczanie zagrają dla Pawła Reka. Przed nami „Dobrogranie u Antoniczka”",
+      "summary": "10 stycznia 2027 roku w bazylice św. Antoniego w Rybniku odbędzie się koncert charytatywny dla 21-letniego Pawła Reka. Młodzi wykonawcy pomogą zebrać pieniądze na jego dalszą rehabilitację.",
+      "link": "https://www.nowiny.pl/wiadomosci/252819-mlodzi-rybniczanie-zagraja-dla-pawla-reka-przed-nami-dobrogranie-u-antoniczka.html",
+      "published": "2026-12-11T10:52",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "e906db8264373922d7079e299ef500f419025724",
+      "title": "Kowal pomocy nie odmówi. „Bliska kultura” w bieńkowickiej Kuźni",
+      "summary": "W aktualnym wydaniu tygodnika Nowiny Raciborskie prezentujemy - w ramach cyklu Nieodkryte Skarby Pogranicza - ginący zawód kowala, który reprezentuje na ziemi raciborskiej rodzina Sochów z Bieńkowic. Od burzliwych dziejów Aloisa, który ocalał z sybirskiej niewoli i wrócił do rodzinnej wioski, by…",
+      "link": "https://www.nowiny.pl/wiadomosci/252818-kowal-pomocy-nie-odmowi-bliska-kultura-w-bienkowickiej-kuzni.html",
+      "published": "2026-12-11T10:52",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "d44ec7f3022763a9eb952b2ecce3994df9a7d5b4",
+      "title": "Matematyka dzieli region. Powiat raciborski w czołówce województwa, rybnicki na ostatnim miejscu",
+      "summary": "18,2 pkt proc. dzieli średnie wyniki matury z matematyki w powiatach raciborskim i rybnickim. Sprawdziliśmy, które szkoły w naszym regionie osiągnęły najwyższe wyniki oraz ilu maturzystów otrzymało świadectwo dojrzałości po sesji poprawkowej.",
+      "link": "https://www.nowiny.pl/wiadomosci/252817-matematyka-dzieli-region-powiat-raciborski-w-czolowce-wojewodztwa-rybnicki-na-ostatnim-miejscu.html",
+      "published": "2026-12-11T10:49",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "25357f9b36f77574f3a15efaeeea5665dffc1c46",
+      "title": "Światło, które rozjaśnia mrok. Przedszkolaki z Rybnika zachwyciły w DK Boguszowice (foto)",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORDlzM004Vkc3cFRENno2SFd2WVY3d2Z5bHViUklRR3VJV1llaklJeVlrOGdWNG4wcG5zekhpd3g1VzZadDVKcEo2VlJXUDI3d2tHRFc5V2dEZ2haMktYRkl1VS1FY0NXVExTUnpsZmY4U1dWQzZWRXN6aWQ2OEFvTkRrQ3p4ME9qVnh0S2lYalM5WHpod2piLXhyMThfWWI0WUdfNkphalc1Wkw2Mzh4bXE5R243cmJDQXRKUnNZck9JbkI0LWlFV0hTSGZhYnkzNWdRMnNvVnhYZlE?oc=5",
+      "published": "2026-12-11T10:00",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "1e1d96f7b63984544eaf7c46198dfe54ef2f39a6",
+      "title": "Najlepsze studia magisterskie 2026 – co wybrać, żeby zwiększyć swoje szanse na znalezienie pracy?",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbjFRSEltekx2dHA5bC1MQk5heHFjOXpuU0k2b3NqWTYyWVlEY2pJbGNGZ3BlbmFmUWw1c0dNVmtIRktOc1ExVHpUWEZVLVl1ZlBQNzEwdmttVURvVzJhbUNaNjZnRjJ2dTFicmxGZnJRclpmcUw5QkxyZ253QTFNdk4wbUNyQmxzd3dpa3JYY2doTkV6OUhWem52NTdOZXd2anE3QXoyTG1VMl92RnB0M0ZxWXBPbU5BcmVvV3p2emNLUTJ2andyenh4VjhfR0JMTjF1Ukpoa0FQcEJkNEd6VmNnQ0NTUQ?oc=5",
+      "published": "2026-12-11T09:50",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
       "priority": "NORMAL"
     },
     {
@@ -29,13 +419,13 @@
       "priority": "NORMAL"
     },
     {
-      "id": "d84629020da36374413bed50ef96e939a80c94b7",
-      "title": "27. Wigilijny Turniej Tenisa Stołowego w Żorach. Trwają zapisy!",
-      "summary": "Miejski Ośrodek Sportu i Rekreacji w Żorach serdecznie zaprasza dzieci i młodzież do udziału w XXVII Turnieju Wigilijnym Dzieci i Młodzieży w Tenisie Stołowym – jednym z największych wydarzeń tenisowych dla najmłodszych w okresie świąteczno-noworocznym w południowej Polsce. Turniej odbędzie się 20…",
-      "link": "https://www.nowiny.pl/wiadomosci/252806-27-wigilijny-turniej-tenisa-stolowego-w-zorach-trwaja-zapisy.html",
-      "published": "2026-12-11T08:58",
-      "source": "nowiny.pl",
-      "category": "Region",
+      "id": "63c5996c7250f988fbbb6bbe949c88e5d2e7b741",
+      "title": "Powierzchnia biologicznie czynna na parkingu – wymogi prawne, wzór i obliczenia krok po kroku",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPODFSYS13QWxyckdVT1dMcW9rMEVPM0w2alQ5UlNqbHQtRTdRcWF2czFjVW55cjhwVl94dTNsaUI0TDVIUEZ6aU9RY3VwLTY5ZmthS3JDZk5hdjF2dERrSTRmNldWTGR4MzFZVlpJQjVoaFJUZ3ZlWmx1OHIyWU8tY0U4eWY3RVNVN2VyLUI4ckZmZXgxcFliSTZ6b3ZReE9sY25MVTBjWmxmSjRqVl8zTlo1U0FPUWhSZzJlVW9FX3kwT3Rqb2I1X0pCYVY0VnByWUxEWXNRY2pSQmt3SW5qSm1R?oc=5",
+      "published": "2026-12-11T08:55",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
       "priority": "NORMAL"
     },
     {
@@ -44,6 +434,16 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYkZFWDRUU2pvc1ZtRS1EX09IRHU0ajlXaDNzTHZBRjhVWnc0OW9JZGhvTENuQTVrWGdQd0kyeGdTMXVSUC1ZNnFsbFpZd2pCSHJXOHVsSWRON0VtYWVyYnJ5Z3A5b1B4b3kwX1I3OEJEdVFzNjZKek5GWDAwZ1RVSHA5a2pRaFl3Qmk1N0FSd2FRNVMxNGJ5Y1kwd2dwa3Bkc2dXemFNaFBIdU40b1pNRWxHVVdjbEJSTUt0dTVOakw0eFV4eVhaMGxGaFMwWjVmM2xWNEtxUTdhQQ?oc=5",
       "published": "2026-12-11T08:49",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "28597d09e6457bb587f94f7600fdfd3dacb695df",
+      "title": "Czy skarpetki z merino są warte swojej ceny?",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM245ZGk4ZS1qODE0aUdnbndRd0h2Ri1SVXhZNXFPM01TbjlZZGExOFA0WUVEempuMzVPNmxEby12M2MzRm5CTE5ibTM3ZjdqMDdmQjE5LW1xYjEyNUctbzBfYnhKNU5ScHg0S0NfZElKNi1kOUZaZ1lxQTZlYUNHTGVlcTZxaUFjTmNlSHZsTmZneURRcDFQaFF1VGNfc1ExNmF3?oc=5",
+      "published": "2026-12-11T08:45",
       "source": "rybnik.com.pl",
       "category": "Wiadomości",
       "priority": "NORMAL"
@@ -59,36 +459,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "8bc69e5d6e7c4012dead7074d9746b516e332347",
-      "title": "„Już się doczekał spotkania z Panem”. Tłumy pożegnały śp. ks. Joachima Olesia (foto)",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOczBuMWxBQmxrcU1BaGtkSUd1dl83VFFvMDQxd182d1hmTjkzdk4yZHNXRzl6WWcxUUZ2Ynk5Sk5kYlZLOVgxUUFtOTJDVHJZcDVodGRCMTVrc0FkLW1kNDB2T19QMmhZWjdqR0VrQWJoeEMzYWlkYlUtdy1lamVSUGFzU2RvclRXZFJ1eHY2dURheU5tRjBoQ1ZjcVIxbElzS0psX3lpMm04Y3RodkJVLWVXbENtel9wZXdlQVdVdGdDZmhHVjJjNHkxLWtxZnBfWWxv?oc=5",
-      "published": "2026-12-11T08:10",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "7c317b565a14fb1a8e4e05cf20cb402486de8c7f",
-      "title": "Sławików. Po chleb do Franza, po wspomnienia do mieszkańców",
-      "summary": "Kto dziś pamięta, że w Sławikowie wystawiano sztuki Moliera, a nauczycielka Irena Sauer w niedzielne popołudnia czytała uczniom „Pana Tadeusza”? Karol Jasny wspomina szkolne lata, pierwsze piłkarskie sukcesy i teatr, w którym występowała również jego przyszła żona. Z kolei Franciszek Maleika…",
-      "link": "https://historion.pl/historia/252049-slawikow-po-chleb-do-franza-po-wspomnienia-do-mieszkancow.html",
-      "published": "2026-12-11T08:00",
-      "source": "nowiny.pl",
-      "category": "Region",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "731555d172e296b2a1ac5bb74470a1e4c71aa50d",
-      "title": "Nie zawsze było słodko. Z dziejów raciborskiej cukrowni",
-      "summary": "Najpierw trzeba było uruchomić zakład i znaleźć ludzi, którzy potrafili produkować cukier. Przyjeżdżali między innymi z dawnych cukrowni w Chodorowie, Horodence i Berezowicy. Później raciborska fabryka stworzyła własną szkołę, produkowała kwasek cytrynowy i aparaturę cukrowniczą, a każdej jesieni…",
-      "link": "https://historion.pl/historia/252805-nie-zawsze-bylo-slodko-z-dziejow-raciborskiej-cukrowni.html",
-      "published": "2026-12-11T07:30",
-      "source": "nowiny.pl",
-      "category": "Region",
-      "priority": "NORMAL"
-    },
-    {
       "id": "a474d4253dd37b3165cf24c7d8bd59aa2a4a53bc",
       "title": "Coraz więcej stulatków na Śląsku. Ile wynosi dziś dodatek z ZUS?",
       "summary": "",
@@ -99,16 +469,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "4a75181b698bf33e18c326fae6f55da0ca997b88",
-      "title": "Przyszli po niego w środku nocy. Stan wojenny w Raciborzu we wspomnieniach Juliana Dębskiego",
-      "summary": "Była jeszcze noc. Spałem, kiedy milicjanci wywalili z hukiem drzwi mojego mieszkania i siłą wywlekli mnie z łóżka. Zdążyłem się tylko ubrać, ogolić się już mi nie pozwolili. Sprowadzili mnie na dół, zapakowali do samochodu i wywieźli. Tak po prostu, bez żadnych wyjaśnień – wspominał pierwszą noc…",
-      "link": "https://historion.pl/historia/123877-przyszli-po-niego-w-srodku-nocy-stan-wojenny-w-raciborzu-we-wspomnieniach-juliana-debskiego.html",
-      "published": "2026-12-11T07:00",
-      "source": "nowiny.pl",
-      "category": "Region",
-      "priority": "NORMAL"
-    },
-    {
       "id": "3222045d43b3cf799a81c74ceff206c7aaa0e64f",
       "title": "Kościół w Czerwionce czeka rozbiórka. Tuż obok dobiega końca budowa nowej świątyni parafii Najświętszego Serca Pana Jezusa [ZDJĘCIA]",
       "summary": "W pierwszej połowie przyszłego roku wierni parafii Najświętszego Serca Pana Jezusa mają przenieść się do nowego kościoła. Ich nowa świątynia w bólach powstaje od kilkunastu lat.",
@@ -116,16 +476,6 @@
       "published": "2026-12-11T05:50",
       "source": "Radio 90",
       "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "4af77a1763783fa87a6ea2492bc4b261a91a365e",
-      "title": "Oczyszczą stawy za 10 mln zł? Miasto szuka wykonawcy",
-      "summary": "Miasto szuka wykonawcy remediacji terenów wodnych i zielonych przy ul. Wodzisławskiej w Jastrzębiu-Zdroju. Prace mają objąć oczyszczenie zdegradowanego terenu oraz zabezpieczenie grobli biegnącej wzdłuż Jastrzębianki. Szacunkowa wartość tego przedsięwzięcia to ponad 10 mln zł.",
-      "link": "https://jastrzebieonline.pl/wiadomosci/252804-oczyszcza-stawy-za-10-mln-zl-miasto-szuka-wykonawcy.html",
-      "published": "2026-12-11T03:14",
-      "source": "nowiny.pl",
-      "category": "Region",
       "priority": "NORMAL"
     },
     {
@@ -179,16 +529,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "ccef8645cde7f3729bfe4c42002876f1e15f9ca0",
-      "title": "Jastrzębie-Zdrój nam się kurczy. Zameldowanych jest już mniej niż 75 tysięcy",
-      "summary": "Miasto nam się kurczy. Powoli, rok po roku, ale kierunek od dawna pozostaje ten sam. Jastrzębie-Zdrój traci mieszkańców, a demografia staje się jednym z problemów, z którymi miasto będzie musiało się mierzyć przez kolejne lata. To już nie jest temat wyłącznie dla statystyków. Konsekwencje mogą być…",
-      "link": "https://jastrzebieonline.pl/wiadomosci/252803-jastrzebie-zdroj-nam-sie-kurczy-zameldowanych-jest-juz-mniej-niz-75-tysiecy.html",
-      "published": "2026-12-10T19:10",
-      "source": "nowiny.pl",
-      "category": "Region",
-      "priority": "NORMAL"
-    },
-    {
       "id": "5ecb7932982566e166b1a6ef24c842ca71a1724e",
       "title": "Młodzi baseballiści z Rybnika wracają do Little League",
       "summary": "",
@@ -196,56 +536,6 @@
       "published": "2026-12-10T19:00",
       "source": "rybnik.com.pl",
       "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "a267b5a47f678cf30b935b89b40c967f98790882",
-      "title": "Przez lata zabiegał o ocalenie kopalni Ignacy. Alojzy Szwachuła laureatem nagrody marszałka",
-      "summary": "Alojzy Szwachuła, przewodniczący Stowarzyszenia Zabytkowej Kopalni Ignacy w Rybniku, otrzymał Nagrodę Marszałka Województwa Śląskiego w dziedzinie kultury. Wyróżnienie przyznano za działalność na rzecz ochrony i upowszechniania dziedzictwa przemysłowego.",
-      "link": "https://www.nowiny.pl/wiadomosci/252789-przez-lata-zabiegal-o-ocalenie-kopalni-ignacy-alojzy-szwachula-laureatem-nagrody-marszalka.html",
-      "published": "2026-12-10T18:47",
-      "source": "nowiny.pl",
-      "category": "Region",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "440ff25a07990ed2410c6b7c513bc6148ac85189",
-      "title": "Wyniki eliminacji rejonowych do 33. Międzynarodowego Festiwalu Kolęd i Pastorałek im. ks. Kazimierza Szwarlika",
-      "summary": "9 grudnia w Raciborskim Centrum Kultury odbyły się eliminacje do 33. Międzynarodowego Festiwalu Kolęd i Pastorałek im. ks. Kazimierza Szwarlika w Będzinie.",
-      "link": "https://www.nowiny.pl/wiadomosci/252801-wyniki-eliminacji-rejonowych-do-33-miedzynarodowego-festiwalu-koled-i-pastoralek-im-ks-kazimierza-szwarlika.html",
-      "published": "2026-12-10T18:14",
-      "source": "nowiny.pl",
-      "category": "Region",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "ad8dfd937205d11c8bfd4963791e51513e418245",
-      "title": "Dlaczego śmieci w Raciborzu nie mogą kosztować 19,5 zł tylko muszą 31 zł? „Prezydent chwali się tylko, że nie wszystko zepsuł\"",
-      "summary": "- Kilka lat temu PK musiało zaczynać od zera w sektorze odpadów, a i tak potrafiło pokonać konkurencję i wywozić śmieci najtaniej w okolicy. Prezydent Wojciechowicz dostał po nas dobrze działający system, ale chyba nie umie go obsługiwać. On nie umie, a mieszkańcy za to zapłacą - powiedział w Radiu…",
-      "link": "https://www.nowiny.pl/wiadomosci/252800-dlaczego-smieci-w-raciborzu-nie-moga-kosztowac-195-zl-tylko-musza-31-zl-prezydent-chwali-sie-tylko-ze-nie-wszystko-zepsul.html",
-      "published": "2026-12-10T18:13",
-      "source": "nowiny.pl",
-      "category": "Region",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "ed2ab0140e5e62df81f15b27537e8e8eb838a8c8",
-      "title": "Niszczenie dokumentów kadrowych, księgowych i medycznych. Okresy przechowywania i obowiązki pracodawcy",
-      "summary": "Archiwum firmy rośnie z każdym rokiem: akta pracowników, faktury, listy płac, a w placówkach medycznych także historie leczenia pacjentów. Przepisy precyzyjnie określają, jak długo trzeba przechowywać te dokumenty. Równie ważne jest jednak to, co dzieje się z nimi później - bo po upływie okresu…",
-      "link": "https://www.nowiny.pl/wiadomosci/252796-niszczenie-dokumento-w-kadrowych-ksie-gowych-i-medycznych-okresy-przechowywania-i-obowia-zki-pracodawcy.html",
-      "published": "2026-12-10T18:00",
-      "source": "nowiny.pl",
-      "category": "Region",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "2b30e1c69da64883ac6f125cb3befccb5ee78464",
-      "title": "Kolejne dwa weekendy Raciborskiego Jarmarku Bożonarodzeniowego. Co będzie się działo na rynku? [PROGRAM]",
-      "summary": "Świąteczne warsztaty kreatywne, koncerty, występ teatralny i zabawa przy muzyce DJ-a. Przed nami drugi weekend Raciborskiego Jarmarku Bożonarodzeniowego, który potrwa do 20 grudnia.",
-      "link": "https://www.nowiny.pl/wiadomosci/252783-kolejne-dwa-weekendy-raciborskiego-jarmarku-bozonarodzeniowego-co-bedzie-sie-dzialo-na-rynku-program.html",
-      "published": "2026-12-10T17:51",
-      "source": "nowiny.pl",
-      "category": "Region",
       "priority": "NORMAL"
     },
     {
@@ -259,16 +549,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "4b01d67ac231b88b6a80207a190353a18659e160",
-      "title": "Kawiarnia, do której trafiają ludzie ze złamanym sercem. W wigilię wszyscy siadają przy jednym stole",
-      "summary": "Pachnie świeżo mieloną kawą, domowym ciastem i spokojem, a do tego przyciąga ludzi, którzy pogubili się w życiu. W powieści „Kawiarnia pod czerwonym zegarem” Anny Stryjewskiej spotykają się drogi pięciu kobiet, a ich historie splatają się w wigilijny wieczór. Książka jest już w sprzedaży.",
-      "link": "https://www.nowiny.pl/wiadomosci/252491-kawiarnia-do-ktorej-trafiaja-ludzie-ze-zlamanym-sercem-w-wigilie-wszyscy-siadaja-przy-jednym-stole.html",
-      "published": "2026-12-10T17:00",
-      "source": "nowiny.pl",
-      "category": "Region",
-      "priority": "NORMAL"
-    },
-    {
       "id": "725f38532ce7dbfae976a48bda6825edb8e7f86f",
       "title": "Ornitologiczne Mistrzostwa Polski odbędą się w Rybniku. Do Fundacji Elektrowni Rybnik zjadą się wystawcy z całego kraju",
       "summary": "To będzie kolorowy i rozśpiewany weekend. W Rybniku odbędą się 86. Ornitologiczne Mistrzostwa Polski. Przyjedzie 140 wystawców z całego kraju.",
@@ -279,23 +559,23 @@
       "priority": "NORMAL"
     },
     {
-      "id": "51bee40b036fe23e7ec6be0db18fe60add203ed5",
-      "title": "Oddaj krew podczas świątecznego jarmarku w Pszowie",
-      "summary": "W niedzielę, 13 grudnia, przy Miejskim Ośrodku Kultury w Pszowie stanie ambulans do poboru krwi. Akcja odbędzie się podczas świątecznego jarmarku.",
-      "link": "https://www.nowiny.pl/wiadomosci/252785-oddaj-krew-podczas-swiatecznego-jarmarku-w-pszowie.html",
-      "published": "2026-12-10T16:24",
-      "source": "nowiny.pl",
-      "category": "Region",
+      "id": "0ea24cf278253475ae647d7b38503e2025ff30e6",
+      "title": "„Już się doczekał spotkania z Panem”. Tłumy pożegnały śp. ks. Joachima Olesia (foto)",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOWRTM1huc3Zwckx2Q3o4Sy10Z2VXdkZqQmZpVE9jZjRLVG5LZFZiSGFES09JM1RIZXIzWTBjMHk4eUJZNVV6eHJicHRtVHlndC1yV3M4RHRsV295dE9QTjMtcWMwaVJMLTlEaml1c3VCcTYwb1hySXVOc3pKRm1Cd0laV2ZtUjQzN1JGcDRsRHB2aWxESHU1Qlo4MzFESlJFN1Y5elJGeVphcUxEWXpNVWdqUXl3OEZFVHdYNTYyXzl6WnBfWThja1A0Q3E?oc=5",
+      "published": "2026-12-10T16:01",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
       "priority": "NORMAL"
     },
     {
-      "id": "3c33e10478f59e126239e9c48a454e2f801e6b86",
-      "title": "Masażyści spotkali się po raz czwarty na raciborskim Forum. To już wizytówka Medyka",
-      "summary": "Idea naszego forum jest taka, że uważamy, iż na rynku konferencyjnym brakuje spersonalizowanej wiedzy dla masażystów - tłumaczy potrzebę spotkań specjalistów tej branży Robert Trybulski, który jest nauczycielem w Medycznej Szkoły Policealnej w Raciborzu - „Medyka”. Pracuje tu od 20 lat. To także…",
-      "link": "https://www.nowiny.pl/wiadomosci/252798-masazysci-spotkali-sie-po-raz-czwarty-na-raciborskim-forum-to-juz-wizytowka-medyka.html",
-      "published": "2026-12-10T14:24",
-      "source": "nowiny.pl",
-      "category": "Region",
+      "id": "33975961b426fb4d763a7a276e2ac540af2864ce",
+      "title": "„W pewnych momentach trzeba sobie odpuścić”. Szef Aeroklubu ROW Rybnik analizuje wypadek awionetki (wideo)",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQam5sUmxPb3VOYnlId2hFVlk3eE5ESnl4TUVyckJIZjZNV3NyUlNUcGRiRU42R3pyY2FPZHNBOXZITFRxQkFRRno4WGgxZFlnYnAxYUtPTlY1TzA4aUg2ZmFlRDF1Q0U3ckhHWmJFQWl4R1FEWkJiU3N3MGl3VXo1Qzlvb21wU09kbFJON0s2YUFhZTVCd1B2Vm9HTmo0ek8wTUM5V2M3NW1BUGtCRnVHOEg2eWR0T3hmOG80bXd4OUFDQVNiN093dnNhYVpkRDFUY3NBT28yQmxZMlh3aWFNSDJQVnk4cjRSNDdZT3UtSl8wUlk?oc=5",
+      "published": "2026-12-10T13:12",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
       "priority": "NORMAL"
     },
     {
@@ -319,52 +599,12 @@
       "priority": "NORMAL"
     },
     {
-      "id": "4d6e393c4cacee5c8a27812dfa5c3cf523e777a4",
-      "title": "Nowa platforma osobowa w Domu Kultury w Boguszowicach (zdjęcia)",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTUp3U1N5ZHlLcVY1ZVZCX3VuRXpnTlNacXp4R3FDNWRfUFBvZzBEeG0xRVkxMTk4M3hjY3k0cW8yWXFmSW51c09fRnRuQkM3MHl5ZUhkSXh2R2x1UzkwX05XUzBFLUlOTUdxRmY0SEp3M2NMU1FqTEhNTDFOR2lHS1pLZ0E4b1hqZElLZi1vWlV2NjF0cVIzSW9qcm10TEYxSTNHWnBlb2hzYUNPQnlYTkFBUFdITUFCQ040?oc=5",
-      "published": "2026-12-10T12:30",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "37efe1bbd3bfecdcc7156f14b6076be8a40668ec",
-      "title": "Znak do 3,5 tony na Lipowej, a ciężarówki i autobusy wciąż jeżdżą. Mieszkańcy Wielopola mówią „dość”",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVFlJRkREY3ItdlRsU3pPcVkwZWwzemNVLVZqQTI5TlJBVXg2RFpCcG94UUJFQ214VnZ1YktlZGVEM183dGpHYVRNYzJCUWF5cGg3aFZmcFdTU2VzcDNLcFBxc3F4eDkzNUdESE8zbVpyVGJGQi0wZExtZjVmMExBTDJfdlBhVGpnaEdtSUlPMENSX3RSNmVfT1ZxUGVCT1daZ0lWaks3cldFUjdTaHQySWNndVNxT0JkVUtCWnpmUjVJbVVwWEhsNDN4SHhidER1NVdzZ1lLanZEZFNkTDh2eFRKNWtMd2tuREE?oc=5",
-      "published": "2026-12-10T11:00",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "1c3dfc44c4f4e580b8b21d68c5dc8f5f94d63397",
       "title": "Modlą się w domu kultury. Kościół w Czerwionce dach ma przegnity do tego stopnia, że podczas mszy lała się woda! [ZDJĘCIA]",
       "summary": "Dach grozi zawaleniem, dlatego w Czerwionce-Leszczynach wierni parafii Najświętszego Serca Pana Jezusa, modlą się nie w kościele, a w domu kultury.",
       "link": "https://www.radio90.pl/modla-sie-w-domu-kultury-kosciol-w-czerwionce-dach-ma-przegnity-do-tego-stopnia-ze-podczas-mszy-lala-sie-woda-zdjecia.html",
       "published": "2026-12-10T10:05",
       "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "80afae21c9032d3e6052f13f7b5a9024d8436ba8",
-      "title": "„W pewnych momentach trzeba sobie odpuścić”. Szef Aeroklubu ROW Rybnik analizuje wypadek awionetki (wideo)",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPY1lMdGtRTDYxaEZ4bUxFcFFRR3lwZW9aOGFqZFJhc1VOVUJEUzBZVkdZcmZqUmJxN2FzZkg2QnpGTnkyQTB6dk81Y2Z3SlBjR0VfXzdTb0xzblp6ZlRWby01OFNKZnRXMDlyWm9KNkJBcWloMDI4b01ZOUs0eGF1bm5hNUo4YmtiV3BfZk9IVHI2Z19scTFXdmcwNnpTYnZSSHBRcUJMb3F2UjhVdWJKd0VjZFQ0Z21HQzl4QVV2UnJkdFR1VmkwbGFSR0tuTUlfVldZLW1hRmlMWXUxdlUyYW9ZWGJ0RVJzT3lVUHNKRG8?oc=5",
-      "published": "2026-12-10T09:30",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "388967e7e2c4cb5201ba9eb1312f613beee9d044",
-      "title": "wiadomości, baza firm i ogłoszenia • Portal",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZzV3N21LRDdQM195a19QZlNUOC14N3BNRWFNTnE5Q1VQV3ZYX2JEV0ZWT253RXdFMjFwcFNwQ0tVQm1OeGxFYjI4R0lzd1E3anV0LXhpTzh0VFlMM3ZjclB4dWhnWHZjTWh2dEdfa2NqdFNrUlI1U0JhSmFmb2dNNklocnRRV01vak5ST3AtVU5ldkNJMUk3LWxmWGhUb3lSb1pnSDhYNWNFSUdiTDRScVM0N3U1c1J0UjQyUUVabHlXUDNwV2dUWmFYYzU?oc=5",
-      "published": "2026-12-10T09:17",
-      "source": "rybnik.com.pl",
       "category": "Wiadomości",
       "priority": "NORMAL"
     },
@@ -509,46 +749,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "045238071b2c89a3486a0ae20eb0f071a24fbcc7",
-      "title": "Zielono-Czarne Mikołajki za nami. Żużlowcy odwiedzili małych pacjentów i spotkali się z kibicami (foto)",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNmwxS0JpNDlwWnVhazN2WmhhMG9abVlZQnRpSXlwNU1aRzU1V3dTQk5BSFVEMWVSaW5neWx2S3FiR2MwZW9qVHhXaHdHb2pCaUltUDVTOE5CQUhMdHE0OGZyMnEwdGJNV0hYbk81QkJsUnFyWXZvZ1VhbENtemV1NHEyYWJpa0RFS0IzU2tYOVVzUi01UW5yR3pkTVExTVdUZVoxT1NnamxSYkhEa21ZT3BvLUVNbk4zZmJpNzdKdjkxemsxZzZyd2t0dGJURzJDbXFuemw0OHpZZl9aQ1hXNkJGUjRIaHd6QVY0VG1oTQ?oc=5",
-      "published": "2026-12-09T19:59",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "1332e66a16f6a9db0c20aefce8aeba741349ec6c",
-      "title": "Świąteczny warkot silników. Motomikołaje po raz 8. przejechały przez Rybnik (foto)",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRzRkdGIzbUllWmowbHBtdm0wX3M2M3RCQnk0X0F0Q2t4ZkRCalFHQ0Vib2JlMWh1OVU4WHdGQXZBLVZROVNJbTdZcGhNcnREQVY2U0ZyalJfaUNFUld5ZDB2aXpMSlh5YmxvX1lrd1JKNmpDUjRic0RveGM3My1BcE5MOE82S01KajVDUTFvR21aWm45NllPS18taG1vZVZ2QUZyVGk4YkpDZEt6QzBPeHc1LVA2NEY0aUxYdUhMX09CQ3BuTGRKMDhCUHFQZGhGVEdEQw?oc=5",
-      "published": "2026-12-09T19:05",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "2b69b490d0ca372b99a7d2f104b8a9c52fd59a38",
-      "title": "Udany początek sportowego roku w ZSP nr 7. Uczniowie z Rybnika trzykrotnie na wojewódzkim podium",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQnZtQ2QyTWNSdnJ1dXVWcUdRZ01zUG1ZcGtDajRhcExiOGsyX2hRU01Wam5fWVZEUDBhbzkxVDlCcUhMMzg2RVhfQUxrcWxZWmhUMDF1VnVHLUdSZEZONDY0MjFEaEIxTjdCMkpPNDh3OFRBUlZJQkw5VjVnRXZiNmFGd2V5ekR3c3Vxd2lpRXc2X3dJbnVtLWU1NzFhVEc3enIyOTJLR2ZOZmp3b2lLdC1SWldsdHRkU3l2VGd4SGh6RE9hZ0toQ0MyTUVjUElZSnc3QjhnR1YwUFdFdklRZFhNb0xrSGV4?oc=5",
-      "published": "2026-12-09T18:36",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "d60a5e0e171b6b60d7941d4b765bc90d7a65c06c",
-      "title": "Daje kobietom swobodę i pewność siebie. Mistrzyni tapingu piersi z Leszczyn",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQ0xtOGlQSWVwTHZ2a2lNTVk5MWlKOENJMW9Va2xuWTVzVzh0cXFHX2tiMWJKNWJsWThLNGVUNjlUOF91Y0RRbTNXdnVjVzNoQUFaa0JaWFUtTHdiZzg4TE9oVHRWazE2U083Z1RIaGJzbDhYd2lOQkhkS0pMMHU0dUJHd0RYYnV5WFA4QVVMT1p5VUxMTnpmSkhnVGRXVUZfYUx1cXFrNDVrRWFXWEg1TFBGMDRJbEFmb25vRFNXRm9YbkV5dE1TenUwbzM?oc=5",
-      "published": "2026-12-09T18:00",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "54985f09d8025f456a280322919fcf3f99a79295",
       "title": "Szlachetna Paczka: nadchodzący weekend będzie Weekendem Cudów. A jeszcze nie wszyscy potrzebujący znaleźli darczyńców…",
       "summary": "Czy udało się znaleźć wszystkich darczyńców? Zbliża się Weekend Cudów, czyli finał ogólnopolskiej akcji Szlachetna Paczka. Co roku tysiące Polaków łączą się w pomaganiu rodzinom i osobom samotnym, które znalazły się w trudnej sytuacji.",
@@ -589,72 +789,12 @@
       "priority": "NORMAL"
     },
     {
-      "id": "a901f36ddaad5e99095b106b6cd8e41f17439b17",
-      "title": "300 tys. zł strat po zdarzeniu na ul. Zabrzańskiej i wiele innych kolizji. Pracowity dzień rybnickich służb",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNSHAwc3BkZFR5OUZSbkdDTU5RVHNLb3FWQlZZbmFnaFlDdWlMLU8wamVhU1c5a0VnX1BvbldDSHFqOU5OY1U4TjdhLVdsaWMxU0RDbHJscW1Bb0lLMk13ZnE4aGlMMjVQeWw1S3ZpeTNZbHVDRlVKeTVDd1pXME1qTnhOSjRMdElYaERaYnNlcDJjWm9NaUd0enVKUXpPdTdLQ2QzOC1ZRkl4ZHVkZFFGWUN0eUVsR2ZqUEJ4T3hGTXdCeV94RjUtX3lnS3lvQTZKZk9BQWhYUlc4aXFoMnExR29yeUE2ckp4TUdid0pPY08zMXph?oc=5",
-      "published": "2026-12-09T11:30",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "6146e1e40ad1aba070b8aaf573b9202cc59aaf6b",
-      "title": "100 tys. złotych strat i dwie osoby poparzone w wybuchu gazu w Czerwionce-Leszczynach",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObjRMQTdCODF4aHBJZnBFekkyaUNZRGY1eDdCY0dHYnljSHZCUVFwbHg5NkJLbzlPUm42VURCeUlXeFV0Z3NFWnhMbUFLMWRFemdkQ0w4Q2NGMUtjNWZmN2VUaG9zODRUTGUxdjhlWGF0NUEtdkpraTdJeGhBMElEWkUtSDFlVG9fczVLSTVid0RCWE0tbkhZaGVrc0JyMnR5WWl2OFo5OUlnOHhHbF9aQ05odmRkX3ZrekFObW5zS0hmbnRJSVZrTkF4XzdLVllyeHoxS2FaYlNFZw?oc=5",
-      "published": "2026-12-09T09:00",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "c217e90b466e7eac33bc0849b03a3d2516cce79e",
-      "title": "Wybieg z serca i pasji. Uczniowie w Rybniku stworzyli plac dla zwierząt (zdjęcia)",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPU1Zwak9XOVBxZHVvTWtLTGtjWVFmX1ZrOXhLVDBCYWdWbG9mOHJZS0pZS0JBekZDZ0gtbk9IVG54OFJTa0t6OVd2TDVvVGtUODBLRkItTEM0OW52SW5pdEY2UnNTTUJ5NXJGMF8ydVpQZ1JFWnhVMlNBeFNTRjJiTmhsdnFmMjFUMXJiNm1aUG5YdWZfTkpBdHJ3NTA1X0ZTaHk2MnUtRHhWS21TVUN0elpsRlB5OWVKbFJ2UDVUTGtxZEFkLUJEV2ZtQXM4RXZ4enc?oc=5",
-      "published": "2026-12-09T08:00",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "e52a861ae8249ee8e1a0866bbbd7cae2209b6714",
-      "title": "Uwielbiany proboszcz ks. Bartłomiej Dylong odszedł w wieku 46 lat. Znamy datę pogrzebu",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWDVXeGRyMnEyeDlYcHNJWjgwenAxSDMxTFdjUjIzZ0t4dUZOeW1vM0hWNHJNc0VnZERwMDNKMFFGZzk2UGI0cTd0bVdYRUFIMUNob0lIRlBJVjVxZlRxcnRVSk1HRjRWYm55ZS1ZMUR0bUhCbkdfc1pqNFhLb1JOLVZMS2NoMTBoUVptTlZOTEpoRVpCSFFVNElYMmJPTm5TZFZ5aXNPQ0tSOC1GdHA5ajRrVmN3a1BBbU5rbHpPTW1BOHBCVEtBZ0ppZnZUamFNUkhzd2Rka2ZoUQ?oc=5",
-      "published": "2026-12-09T08:00",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "87f01f016b5bdc0a6cd15190d763cc4b59bc4e3c",
-      "title": "Mikołaj-alpinista, strażacy i drużyna ROW-u. Świąteczna mobilizacja w rybnickim szpitalu (zdjęcia)",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONThIXzlMalFib0tlRlJaekw1UlYxcmU5REJTN1ZnOFAwc3FaaEsyV2xhWHprZFNmN21GSWN6amRPYXhoaHlzampiVzlTVnBNXy1ka0FNZDk3eUxUOGh4UHdrLXhxVlo5N1dma1YydUt3ZXJXaXBJTlpZTHNUelJxWTRvWUtNREx0bWJKQVRRaVhrUWJYemFlY2FyNTJfTjFoMXlmTUswRjBsc3VxOUVDTHFhZGFxOUZUTkFhLU5GNVVTd2c0RmstU0p6dXY1N2V5bUpQaEdpdG43TWNJQWJwTW91TExaRVk?oc=5",
-      "published": "2026-12-09T07:00",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "3d70b45a98787a26f87759a6f8761bbbe2307e9b",
       "title": "Zimno? Ośrodek Pomocy Społecznej w Czerwionce-Leszczynach częstuje herbatą. Wraca akcja „Przystanek na ciepło”",
       "summary": "Każdego dnia, gdy temperatura spadnie poniżej zera - a z pewnością w najbliższym czasie takich dni brakować nie będzie - Ośrodek Pomocy Społecznej w Czerwionce-Leszczynach będzie bezpłatnie częstować gorącą herbatą. W trakcie kolejnej zimy, prowadzić będzie on akcję \"Przystanek na ciepło\". - Na…",
       "link": "https://www.radio90.pl/zimno-osrodek-pomocy-spolecznej-w-czerwionce-leszczynach-czestuje-herbata-wraca-akcja-przystanek-na-cieplo.html",
       "published": "2026-12-09T06:40",
       "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "b2a03409d539bced5d5db1add9c4dde4facfe0ea",
-      "title": "Światowa wystawa TITANIC w Katowicach tylko do 31 grudnia!",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTFVpeUgyRmFRTUpOMHBLYlZ2bllycmVqeFpqWEdkZEpqUDdXcU1GVXBKZ0diamRob3I0UzVITDk4VHhjai1DR1dXQkd0THk5dHNaZTFEdWdOUVNSYmk1RDdOWVJ1aHZsOS1rYnFQbEpLTnNROWYzb1p5QnRvTE5kMk9SM1FaRUI2WDBCeFktTXZzRUdyRVQtY3RfTGk2Vk05dGtabWxjTjJUZEllNGtLQTQyQkhrQQ?oc=5",
-      "published": "2026-12-09T05:00",
-      "source": "rybnik.com.pl",
       "category": "Wiadomości",
       "priority": "NORMAL"
     },
@@ -679,16 +819,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "7e2a4aa055ba9de20c43eb29efa0dbf9fd18a8ca",
-      "title": "Wprowadzenie i przedłużenie stopni alarmowych",
-      "summary": "Prosimy o zapoznanie się z informacją na temat wprowadzonych przez Prezesa Rady Ministrów stopni alarmowych CRP.",
-      "link": "https://www.rybnik.eu/dla-mieszkancow/aktualnosci/aktualnosc/wprowadzenie-i-przedluzenie-stopni-alarmowych-2",
-      "published": "2026-12-09T00:00",
-      "source": "rybnik.eu",
-      "category": "Bezpieczeństwo",
-      "priority": "NORMAL"
-    },
-    {
       "id": "dc0fe3014b47b8fdc9d8bb2d6539244d691dd3a3",
       "title": "Biblioteka na Chabrowej zaprasza na Wielkie Otwarcie",
       "summary": "Już w niedzielę 13 grudnia w godzinach 14:00-18:00 mieszkańcy będą mogli po raz pierwszy odwiedzić nową siedzibę biblioteki przy ul. Chabrowej 7. Organizatorzy przygotowali popołudnie pełne atrakcji dla dzieci, dorosłych i całych rodzin.",
@@ -709,64 +839,14 @@
       "priority": "NORMAL"
     },
     {
-      "id": "39b72441f1ffec03405a320a2cc7042e15317c12",
-      "title": "Złoty medal odebrany w Maladze. Wielkie wyróżnienie dla młodego żużlowca z Rybnika",
+      "id": "3f562963ff1f200ee3e2e1fc4268ea0b2716b9b0",
+      "title": "72 godziny próby - brak prądu, internetu i wody. Czy Twoja firma jest gotowa na kryzys? (foto)",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZ3BYLXFWNmZsY0dUNFlJaGU0MEZOYWR3a2ZSamhSbkVFRVhmQ1BFalJ2Rkh4amlCbTRxdG4zOFhRbWJlS0REM0xfN2RtWVl2cXpTdjkxY1FzSVQ4TnRpYXpWRzBTd1lMU2czNkZXN3ZMQUdkTDdBTTNxVGs5c21uVlE3M0tZYTJxVFBKZ0FOd1FTSVREcnZpUVdEZENxckVZaE45Z1lQUFVzUE9PcDFPaklQYjZDWmRlektVRTlOYkFVWjFKM0xrbXdldkZ2SHVVN3JtTFdn?oc=5",
-      "published": "2026-12-08T21:09",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMEp6MXFjcE5qVDQ5bmktRWF6UExQektCWVh3dUVNcXdzWFJQQWhpYU9kUlZzcXE1RFlWQVlVMktiMDFWRGNjSWpLVE9qa3FDNS0xb0RMS1NTOVBGczdqc1NUaWhuMW1DVXpNeTNpZ2FEaC0wLUhMUUtOWS1ZUkE0MGZoQVVDVFNiRkVDZk1EM29HSDRUeTJYRjFCMDdCWlZvS3VJRE9NWFotUmg5Z1hrVHpqSTdNOVA4VWtpSGJ0akpRSWVTTW9pUzUydjhhOXJYTm9RLXgyUHF6aWxQUnc?oc=5",
+      "published": "2026-12-08T18:00",
       "source": "rybnik.com.pl",
       "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "793cbc23a3322aa1c106852d779a1b7a591f8e68",
-      "title": "Kompletne składy drużyn Metalkas 2 Ekstraligi na 2027 – NEWS",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVkFUTERBVEJZVVI3OGFwbTJPeU1Sc3lIQmdBMjlZOGdEV2pKQ05RN20zbGk4ejY5ZXg0VW41NXh0bVZuNzhSX2NaRmJHUzVKVF9BRHpyMml4cl9HWllObVZ0MjFCS1YxMW8tM1dRTlVsOXNoZXRJYzBKRjZHclBGVGRaRjUxOVZYUlh2Nw?oc=5",
-      "published": "2026-12-08T19:55",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "338d076dabf7782cb7c336940dbaaebd2042ec52",
-      "title": "Lodowisko na rynku zamknięte do odwołania. \"Wykonawca nie wywiązał się z umowy\"",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcmszcnU5bzB4SVhsejZfS1d4WGowd0VuSDF4dm1yWEZqX1I3SjFadHB0Q1NYVXk5NVNmS0RtTDRrRjlOV291X1JBNjlzb1k1VmdfYzZvWW9CU2o4aHF4cFZiYkt5QnhWU202b0J4b1d3eFA0VHdKVUZRdExyWkVuTlJ2RkQxQ3BtVzVwUENTOEt2MmhIN2ExR0hzSEUyT1IzNjhQUkJUd2JDYnpHX3g5SEtld1ZxRnlNNXdqekNsZG42bkNHS3FuVldOVTNTQjA?oc=5",
-      "published": "2026-12-08T19:51",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "b9616915ecd8951191d8b32dd597a60b44d66072",
-      "title": "Spóźnione Mikołaje na rybnickiej onkologii. Pacjenci wzruszeni gestem fundacji „Rakowi Stop” (foto, wideo)",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdXpLQVVIQlgtNWdrZTFlZU8xTkNjbkg0d1dhU1lzc245QTB6LW15UEZvRkpGcWQ5cXZNQXFRSXBJQ2ZnQ0tzVzZXbmwxdXhJcnoxTkJoRUxHejFIeEJGU1RKNEpBdjNWV1lzejdMZ0MwRjk4WFdxQWppRW1mcHNfcXV4cXpTNnFCTW1maVU2VW5aOXN3UHI4aDQyOEZRRWIzelVFcVVRRU5JTzY4TEJUNUQ0TXhPQzJHMUNvMkcycWxUZUh4UG9VRm9kZ2wtY1czTlZycFRtbzdOOElISVY5WU1adXdzTlBhT0VBY01HYVhpUQ?oc=5",
-      "published": "2026-12-08T19:33",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "62aa9a7398210dc43065358bcd99e359b1c9fb9f",
-      "title": "Spóźnione Mikołaje na rybnickiej onkologii. Pacjenci wzruszeni gestem fundacji „Rakowi Stop”",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQl9xY0RQMk9DOXlmZXR0U01hMVdESmRhWHdBR0l5bHcyRGlmLV81MjBEMkhhNHl1V2NnRGplZUZuVHJrMXlFVjZJZ2ppdldGaEVZcmxVOGo4ZDcwcHJmQ05FakRuQWMzRFdtbHQwSFJkcHRXMTZZVFRRVW42RzdySEZ0LTBvLVBZSDJ0aWRhRmNYM2NpRVJoYnVXUWJMLTNudnk5cFRtNHZOMUt3WTZaa0tTNGlJUzZ0WnEydjlSUWppNXhUcU44UEFDei1yYUs4d19qVkFrcU9xRDZD?oc=5",
-      "published": "2026-12-08T16:47",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "3ff96a9ecca4d1d61acd41843c04f37c6823c3a7",
-      "title": "Jesteś \"kukiriniarzem\"? To Młodzieżowe Słowo Roku!",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRm8xSjFuSU5abGMzc0pERUM2bERCY0RkWHJhLW5zLWQ4R2hlRWNVZDF4TFdDRjhIM3gyalU0TjlDRV9KTGkwTC1MRWpYeS1nd1hTQW1wOFM3ODdpaFdCMlVYWV9vcDE2Z1ZhX1dmLTNXYnRscjdCaEQ4Z2NmWXM5Y1Jwb2ZwcTlKWktrYnFIRXh5alhYUWR3RHdMMFZWcmpiUGt0SC1QRQ?oc=5",
-      "published": "2026-12-08T16:00",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
+      "priority": "ALERT"
     },
     {
       "id": "2b1a308c574bbdb76ad6e36ff9cf979f054fabca",
@@ -819,16 +899,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "9390ddea1b51dc8d7190e512a63668eaf05d1389",
-      "title": "Wybuch gazu w Czerwionce-Leszczynach! Trzy osoby poszkodowane [AKTUALIZACJA]",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYzdKV0VuQVhzRFJRRzFmUktCX1BGMHN5WG4zcS13QjJic29OUHc1VGJHLV9MQUx5RkpKVVRKZjhMNG9BLTFfd1FIN1owbW5pNTREdTlwU2xkZE9faFNNWjlEcXFxOUVlczdEa25JcHdkWm5ULVFlTkt0Y2JrajlhMkRTcWVDeGpPZ2Z4bGFPc3NJY0ZfMDNyajByN3JPemlBbUMyc1p3a2NBV21QS3hVMkpVOFN1WEgwc2FMNEJCTlBpaUlHbm95X1JFaw?oc=5",
-      "published": "2026-12-08T13:01",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "7241b8908149b3b375254f85a96b68649166f265",
       "title": "„Bezpieczeństwo przedsiębiorców w czasach zagrożenia”. Dziś odbyła się taka konferencja w Rybniku [ZDJĘCIA]",
       "summary": "Jak długo firmy mogą działać bez prądu? Czy są wyposażone w agregaty? Czy wiedzą jak pracować bez dostępu do sieci? Gdzie mogą schronić się pracownicy w przypadku zagrożenia? O tym między innymi mówili dziś (8.12) specjaliści w auli rybnickiej filii Uniwersytetu Ekonomicznego, gdzie odbyła się…",
@@ -849,16 +919,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "7201a010ee5c762e924d7b6d648068cd0924a894",
-      "title": "10 lat Kejza Team Rybnik. Artur Kejza: „Najbardziej bałem się, że zawiodę zawodników, którzy mi zaufali” (foto)",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNeUFXdWJ4N00wV3RXNzVZMDNBM1BNN1FHTklJaTRzQTZjMmk0ZVl6anZhVmhJRkVUOEZsYVZZam5iNlpWRlR5ZVIyNDByRGt1M1hkSTFab2Y4SkhHX0psQ3R5WXJTWUhRaU0wVWtxelVVc0M4aWFmS1d4SUQxNEZ3UHhBdHZLVUxRRjZLUGx3SDBJUHdid1RORTVqcWFDTVdpT0FaZUc2bjdRa2dISHNsUGJTWDFNU2oyUzhtQklQNnc5OVNkZVFxajdQZ2RfOVRwcDgzUTV4NWVnSFNUTm5JQy0wYjZKVk5ueTdzRFdFaDJUR00?oc=5",
-      "published": "2026-12-08T12:00",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "57032f09024098cafa3f8055805c37c96f4c25da",
       "title": "Raport śląskiej drogówki: w poniedziałkowych zdarzeniach nikt nie ucierpiał",
       "summary": "Bez rannych na drogach. Dobre wiadomości w najnowszym raporcie śląskiej drogówki, minionej doby doszło do 133 zdarzeń.",
@@ -867,16 +927,6 @@
       "source": "Radio 90",
       "category": "Wiadomości",
       "priority": "NORMAL"
-    },
-    {
-      "id": "f6aecae7ac0af2ce2e3aa4e4a9361d2fb90cefe5",
-      "title": "Alert synoptyków: znów może padać marznący deszcz",
-      "summary": "Marznące opady deszczu, mamy ciąg dalszy ostrzeżeń o niebezpiecznej pogodzie.",
-      "link": "https://www.radio90.pl/alert-synoptykow-znow-moze-padac-marznacy-deszcz.html",
-      "published": "2026-12-08T08:15",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "ALERT"
     },
     {
       "id": "887d472b76be3fa4c968d52a1223d2c7fae10bf0",
@@ -899,66 +949,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "a97ad257b75ad64f474e9ef4c4bb945d115b811f",
-      "title": "Volley Rybnik wygrywa ważny mecz! „Teraz już będzie tylko lepiej”",
-      "summary": "Siatkarze Volley Rybnik znów dopisali do swojego konta trzy punkty. Po trzech porażkach, zespół przełamał się i zwyciężył w sobotnim (05.12) meczu we własnej hali przeciwko drużynie UMKS Kęczanin Kęty 3:1.",
-      "link": "https://www.radio90.pl/volley-rybnik-wygrywa-wazny-mecz-teraz-juz-bedzie-tylko-lepiej.html",
-      "published": "2026-12-07T18:00",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "f45868f96d2342e40bc7bdcd188b4483ea715653",
-      "title": "Centrum Edukacji Regionalnej w Rybniku zaprasza na spotkanie z Grzegorzem Buchalikiem [PATRONAT]",
-      "summary": "Grzegorz Buchalik będzie gościem spotkania jakie zaplanowano poświęcone jego nowej książce „Mikołojek i geszynki”, drugiej części przygód Mikołajka przetłumaczonej z języka francuskiego na śląski.",
-      "link": "https://www.radio90.pl/centrum-edukacji-regionalnej-w-rybniku-zaprasza-na-spotkanie-z-grzegorzem-buchalikiem-patronatm.html",
-      "published": "2026-12-07T17:03",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "e9f7a7e04c04da07948b7cbcff7a9d681cdbe50f",
-      "title": "86. Ornitologiczne Mistrzostwa Polski w Rybniku [PATRONAT]",
-      "summary": "Przed nami Ornitologiczne Mistrzostwa Polski. To wydarzenie już w najbliższy weekend w Fundacji Elektrowni Rybnik. Patronat nad mistrzostwami objęło Radio 90.",
-      "link": "https://www.radio90.pl/86-ornitologiczne-mistrzostwa-polski-w-rybniku-patronat.html",
-      "published": "2026-12-07T14:30",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "b85e8346599338fa8f38f73d07b1b11f69b3aca7",
-      "title": "Turniej piłkarski w Łukowie Śląskim. Przystąpiło do niego kilkadziesiąt drużyn. To początek obchodów 80-lecia Dębu Gaszowice [AKTUALIZACJA, ZDJĘCIA]",
-      "summary": "\"Mikołaj w piłkarskich butach\" - pod taką nazwą w niedzielę odbył się piłkarski turniej w Łukowie Śląskim.",
-      "link": "https://www.radio90.pl/trwa-turniej-pilkarski-w-lukowie-slaskim-przystapilo-do-niego-kilkadziesiat-druzyn-to-poczatek-obchodow-80-lecia-debu-gaszowice-zdjecia.html",
-      "published": "2026-12-07T13:02",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "91a9b531c5142d4d6a34cab48afd7a22b743a552",
-      "title": "Jarmark u Antoniczka wyjątkowo bezpieczny",
-      "summary": "To był wyjątkowo bezpieczny Jarmark u Antoniczka w Rybniku - mówi Radio 90 rybnicka policja.",
-      "link": "https://www.radio90.pl/jarmark-u-antoniczka-wyjatkowo-bezpieczny.html",
-      "published": "2026-12-07T13:00",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "d4adc229f8cf91cdbcbff159fce9d699508a1fc5",
-      "title": "Nie żyje proboszcz z Niewiadomia. Miał 46 lat",
-      "summary": "Ciało księdza znaleziono dziś (07.12.) o poranku na terenie probostwa w Rybniku Niewiadomiu.",
-      "link": "https://www.radio90.pl/nie-zyje-proboszcz-z-niewiadomia-mial-46-lat.html",
-      "published": "2026-12-07T10:22",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "bae4218d94f68e7a78be56276c8b58268dda12fc",
       "title": "Jarmark u Antoniczka 2026 - zimowe miasteczko na rynku",
       "summary": "Legendarny Jarmark u Antoniczka powrócił do Rybnika - od 4 grudnia do 6 stycznia całkowicie odmienia oblicze miasta. Przez ponad miesiąc mieszkańcy i goście mogą cieszyć się zimowym miasteczkiem.",
@@ -967,6 +957,16 @@
       "source": "rybnik.eu",
       "category": "Komunikaty",
       "priority": "NORMAL"
+    },
+    {
+      "id": "4f6ab5a40254d50282cb0dad077def9663e1a3e1",
+      "title": "Prąd zniknie z gniazdek. Zobacz listę utrudnień dla Rybnika i powiatu",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZl9yLXRsRVVwOEVkQlpUTUZGR0FuMjIxY1NJcElOWmRHei1UYTRDb2N1U1hReFhySTlRa19YeUdJQWNzRXBUT1VVTGxuNVJUN3ozSXF6VE1UQUZteHExY3JxRUg5X3hIdXFCNjZ5WFpLNmhSVGJfMHpxWG1hbGRNQ1Z6SDlhdHFJWTZ1Z1FRQ1VZc3o0RGdVd1VZaERkYTU0c05LVnRvZHBiVzhtSnh5SEk1X0YzY2ZwOWhlcUdaS2ZxRjF1?oc=5",
+      "published": "2026-12-06T13:00",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "ALERT"
     },
     {
       "id": "fc972d684e9d2616635fc13709c8d30d5334dfc4",
