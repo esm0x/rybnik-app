@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T22:04:13",
+  "generated_at": "2026-12-13T13:23:02",
   "count": 120,
   "failures": [
     {
@@ -8,6 +8,156 @@
     }
   ],
   "items": [
+    {
+      "id": "imgw-Sk20261213112412585",
+      "title": "IMGW: Oblodzenie",
+      "summary": "Stopień 1. Obowiązuje do 2026-12-14 10:00. Prognozuje się zamarzanie mokrej nawierzchni dróg i chodników po opadach deszczu i deszczu ze śniegiem powodujące ich oblodzenie. Temperatura minimalna około -3°C, temperatura minimalna przy gruncie około -4°C.",
+      "link": "https://danepubliczne.imgw.pl/api/data/warningsmeteo",
+      "published": "2026-12-13T12:24",
+      "source": "IMGW",
+      "category": "Ostrzeżenia",
+      "priority": "ALERT"
+    },
+    {
+      "id": "8f467e3c1d170e428626e3b648fe920a9aa1b0ad",
+      "title": "Dzień Księgarza – święto ludzi, którzy polecają więcej niż książki (wideo)",
+      "summary": "13 grudnia obchodzimy Dzień Księgarza. To okazja, by docenić ludzi, którzy swoją wiedzą i pasją pomagają czytelnikom odkrywać literackie światy. O pracy księgarza, miłości do książek i relacjach z czytelnikami-klientami opowiada Jan Grzonka, właściciel rybnickiej Księgarni Orbita.",
+      "link": "https://www.rybnik.com.pl/wiadomosci,dzien-ksiegarza-swieto-ludzi-ktorzy-polecaja-wiecej-niz-ksiazki-wideo,wia5-3266-67070.html",
+      "published": "2026-12-13T12:00",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "3cb8101e56a0690cbebadf29946cc611d7b1b6f9",
+      "title": "Fotografował stan wojenny z ukrycia. Chris Niedenthal w nowej książce opowiada historie swoich zdjęć",
+      "summary": "Przez ponad pół wieku fotografował dla „Time'a”, „Newsweeka” i „Spiegla”, a jego zdjęcie transportera opancerzonego przed kinem z napisem „Czas apokalipsy” stało się jednym z symboli stanu wojennego. W 45. rocznicę 13 grudnia przypominamy Chrisa Niedenthala, którego nowa książka „Tak było…",
+      "link": "https://www.nowiny.pl/wiadomosci/252493-fotografowal-stan-wojenny-z-ukrycia-chris-niedenthal-w-nowej-ksiazce-opowiada-historie-swoich-zdjec.html",
+      "published": "2026-12-13T12:00",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "c4e878202b617e7bf5f5c84d04f9283b88b7b997",
+      "title": "Smaczki w Radiu 90: moczka i makówki. To musi być na śląskim stole [PODCAST]",
+      "summary": "Smaczki w Radiu 90 to niedzielne spotkania z kucharzem Łukaszem Gamoniem. Wracamy do starych przepisów i robimy je na nowo, a Łukasz zdradza nam patenty i sposoby na mistrzowskie dania. Co dziś?",
+      "link": "https://www.radio90.pl/smaczki-w-radiu-90-kompot-z-bani-podcast.html",
+      "published": "2026-12-13T11:50",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "603c1175f8cc7b8ec2f3d5ee193f5c15509a17a0",
+      "title": "„Nie leży nam ten przeciwnik”. Siatkarki Gromu Rybnik przegrały w Zabrzu",
+      "summary": "Siatkarki Gromu Rybnik nie zdołały zrewanżować się rywalkom z Zabrza za porażkę z pierwszej rundy rozgrywek. W sobotnim spotkaniu 11. kolejki II Ligi Śląskiej podopieczne Adama Łyczki przegrały na wyjeździe z SV Debacom MOSiR Zabrze 0:3.",
+      "link": "https://www.rybnik.com.pl/wiadomosci,nie-lezy-nam-ten-przeciwnik-siatkarki-gromu-rybnik-przegraly-w-zabrzu,wia5-3270-67077.html",
+      "published": "2026-12-13T11:33",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "e2509c2c76fb8fb656ee542adda241fd45490d52",
+      "title": "Lodowisko pełne dziecięcej radości. Gwarkowe Mikołajki [ZDJĘCIA]",
+      "summary": "Zimowa aura dopisała jak na zamówienie. Delikatny mróz, pierwsze oznaki świątecznego klimatu i gwar dziecięcej radości towarzyszyły Gwarkowym Mikołajkom, które w niedzielne przedpołudnie odbyły się na osiedlu Gwarków w Jastrzębiu-Zdroju. Tegoroczna impreza została połączona z otwarciem lodowiska w…",
+      "link": "https://jastrzebieonline.pl/wiadomosci/252839-lodowisko-pelne-dzieciecej-radosci-gwarkowe-mikolajki-zdjecia.html",
+      "published": "2026-12-13T11:09",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "1ac39c257c5a5b8288ebc595913edad075f3dc0a",
+      "title": "Młodzież Akademickiego Liceum Ogólnokształcącego w Rybniku z ciekawym projektem w olimpiadzie Zwolnieni z Teorii",
+      "summary": "Są pułapką, a nie stylem życia. Takie przesłanie dotyczące e-papierosów płynie z kampanii, którą prowadzi grupa uczniów rybnickiego Akademickiego Liceum Ogólnokształcącego gliwickiej Politechniki Śląskiej pod opieką swojej nauczycielki chemii. - Chcemy, aby młodzi ludzie odkryli ich szkodliwość…",
+      "link": "https://www.radio90.pl/mlodziez-akademickiego-liceum-ogolnoksztalcacego-w-rybniku-z-ciekawym-projektem-w-olimpiadzie-zwolnieni-z-teorii.html",
+      "published": "2026-12-13T11:05",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "01a45af93b577514a3668d569fe35b3fa75b1c2c",
+      "title": "Opowieści o regionie. Posłuchaj o bieganiu w regionie i tradycyjnym pierniku do moczki [PODCAST]",
+      "summary": "Opowieści o regionie w Radiu 90: nowy sezon, nowe tematy, nowi gości. W każdą niedzielę od 9.00 do 13.00. Posłuchaj podcastów z programu!",
+      "link": "https://www.radio90.pl/opowiesci-o-regionie-posluchaj-naszych-podcastow-podcast.html",
+      "published": "2026-12-13T10:40",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "1d338eeda2b55d002bd3bcf25ee1a28df19fd995",
+      "title": "Srebrny Medal Gloria Artis dla Grażyny Bułki. W tle prapremiera słuchowiska „Mianujom mie Hanka”",
+      "summary": "Podczas wydarzenia w Zabytkowej Kopalni Ignacy w Rybniku aktorka Grażyna Bułka otrzymała Srebrny Medal „Zasłużony Kulturze Gloria Artis”. Uroczystość połączono z prapremierą słuchowiska „Mianujom mie Hanka” z jej udziałem – opowieści, która od dekady przyciąga widzów w formie monodramu, a w Boże…",
+      "link": "https://www.rybnik.com.pl/wiadomosci,srebrny-medal-gloria-artis-dla-grazyny-bulki-w-tle-prapremiera-sluchowiska-mianujom-mie-hanka,wia5-3267-67074.html",
+      "published": "2026-12-13T10:00",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "4064f13632688c04d6e720abe1e0a401bf8ba86d",
+      "title": "Święto Makówek 2026 za nami! Kolejki po pyszne makówki i mnóstwo świątecznej radości – zobacz zdjęcia!",
+      "summary": "Jak co roku makówki przygotowane przez Koła Gospodyń Wiejskich podbiły podniebienia mieszkańców i gości, a scena oraz strefy animacji tętniły świątecznym klimatem. Kliknij i zajrzyj do naszej galerii zdjęć, aby raz jeszcze poczuć magię tego wydarzenia!",
+      "link": "https://www.rybnik.com.pl/wiadomosci,swieto-makowek-2026-za-nami-kolejki-po-pyszne-makowki-i-mnostwo-swiatecznej-radosci-zobacz-zdjecia,wia5-3266-67073.html",
+      "published": "2026-12-13T08:00",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "08b8eee133f3832d237a67c6935ddfdc3fb766ad",
+      "title": "Galeria: Święto Makówek 2026 za nami! Kolejki po pyszne makówki i mnóstwo świątecznej radości – zobacz zdjęcia!",
+      "summary": "W Hali Targowej w Czerwionce zapanowała prawdziwie świąteczna atmosfera. Tradycyjnie największym magnesem dla uczestników były sztandy z makówkami przygotowanymi przez Koła Gospodyń Wiejskich z Czerwionki-Leszczyn – podobnie jak co roku cieszyły się one ogromnym zainteresowaniem zarówno…",
+      "link": "https://www.rybnik.com.pl/fotogaleria,swieto-makowek-2026-za-nami-kolejki-po-pyszne-makowki-i-mnostwo-swiatecznej-radosci-zobacz-zdjecia,fot5-7-9231.html",
+      "published": "2026-12-13T08:00",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "9e3130bc9f7a0ee84c3f9f18facb040063a317f7",
+      "title": "Zamiast noworocznych postanowień – małe kroki",
+      "summary": "Kilka minut ulubionej muzyki, rozwijanie pasji i odwaga w podejmowaniu własnych decyzji. Barbara Musiałek zastanawia się, jak z pozornie nieistotnych czynności budować życie, jakiego pragniemy.",
+      "link": "https://ezory.pl/opinie/252776-zamiast-noworocznych-postanowien-male-kroki.html",
+      "published": "2026-12-13T07:59",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "0dc11fbe1f827abf9e5898cfa24805c319cad255",
+      "title": "Po szychcie czeka na niego 25 koni. Na Barbórkę przywozi całe zaprzęgi",
+      "summary": "Dziewięć koni z Kornowaca przyjechało na Barbórkę do Gliwic. Osiem ciągnęło cztery bryczki z zaproszonymi gośćmi, dziewiąty był przygotowany dla lisa majora, jednej z postaci górniczego ceremoniału. Za zaprzęgi odpowiadała rodzina Kampków. Szymon Kampka od czternastu lat pracuje w kopalni…",
+      "link": "https://www.nowiny.pl/wiadomosci/252635-po-szychcie-czeka-na-niego-25-koni-na-barborke-przywozi-cale-zaprzegi.html",
+      "published": "2026-12-13T06:00",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "2f12196cd558078d5e6f8f140b71596dad891210",
+      "title": "Zapomnijcie o polityce! Oto czym naprawdę żyją mieszkańcy Jastrzębia przed świętami [FELIETON]",
+      "summary": "O czym rozmawiają mieszkańcy Jastrzębia, szczególnie w okresie przedświątecznym? Czym tak naprawdę żyją i co jest dla nich ważne? Nie są to zwykle wielkie polityczne spory ani problemy, od których zależą losy świata. Znacznie częściej są to sprawy prozaiczne, ale przez to bliższe i ważniejsze dla…",
+      "link": "https://jastrzebieonline.pl/opinie/252837-zapomnijcie-o-polityce-oto-czym-naprawde-zyja-mieszkancy-jastrzebia-przed-swietami-felieton.html",
+      "published": "2026-12-13T05:14",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "70a4c60865238a54f22afa0e975c833c689fdf88",
+      "title": "Oranżeria, weranda, zadaszony taras – stylowe przedłużenie domu i ogrodu. Jak stworzyć wymarzoną przestrzeń? Poradnik ShadowXL",
+      "summary": "Poranna kawa w otoczeniu zieleni, rodzinne spotkania z widokiem na ogród czy relaks przy dźwiękach deszczu uderzającego o szklany dach… Współczesna architektura coraz śmielej zaciera granicę między domem a ogrodem, otwierając przed nami nowe możliwości aranżacji przydomowej przestrzeni.",
+      "link": "https://www.radio90.pl/oranzeria-weranda-zadaszony-taras-stylowe-przedluzenie-domu-i-ogrodu-jak-stworzyc-wymarzona-przestrzen-poradnik-shadowxl.html",
+      "published": "2026-12-12T23:01",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
     {
       "id": "bdad82881f21bb7fd6d29c01df39cec7b27f877d",
       "title": "Betlejemskie Światło Pokoju dotarło do Czyżowic. Odebrał je arcybiskup Andrzej Przybylski [ZDJĘCIA]",
@@ -19,10 +169,10 @@
       "priority": "NORMAL"
     },
     {
-      "id": "903d08ff66b70d368af6fa1798c61902a1a19926",
+      "id": "d7768e3109dc619b31ff3ee3003ec91a0bd717fc",
       "title": "Nerwowa końcówka w hali „Ekonomika”. Koszykarze MKKS-u Rybnik pokonali MKS II Dąbrowa Górnicza",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQ1ROMEl4N1duZVVTNWxCbWljaUl2cU5JQ0dNVXhBSUhxaWR4M0lQVzJkZGhuMnJYYkY5ZUNITXZQVm9CVktwc0NpTy1vclA3QW04bGt1c2dMem5SbWtJdzFhX0paTnNpbnNmZTE5cWJtX2RaTXV3LVgzSG1XcThwdHNlRVBkdlFhcGw5NGEwQTdxOUZPeGFLbm84OWl2VUU3Umx3azVHRy1vVXZrMXFJbEtMaUs4Q01jc3ZYRnJRVzNhaFdnQVZoM01mSVNneU83emNKZTd5RHJIQXlyaGtqMDRtSQ?oc=5",
+      "summary": "Sobotni wieczór w hali Zespołu Szkół Ekonomiczno-Usługowych w Rybniku dostarczył kibicom wielu emocji. Podopieczni trenera Adama Renera prowadzili z MKS-em II Dąbrowa Górnicza już kilkunastoma punktami, by w czwartej kwarcie przegrywać jednym oczkiem. Ostatecznie przechylili szalę zwycięstwa na…",
+      "link": "https://www.rybnik.com.pl/wiadomosci,nerwowa-koncowka-w-hali-ekonomika-koszykarze-mkks-u-rybnik-pokonali-mks-ii-dabrowa-gornicza,wia5-3270-67075.html",
       "published": "2026-12-12T21:09",
       "source": "rybnik.com.pl",
       "category": "Wiadomości",
@@ -49,10 +199,10 @@
       "priority": "NORMAL"
     },
     {
-      "id": "25490a091ea48e0cfe7dee1c9411a438ab8d3965",
+      "id": "bca6d357033113abd7be4e51df256f800b75ae34",
       "title": "„Powstańcy” na szczycie 22. „Pojedynku na Słowa”",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSFBvMVhhV3YweU9yVHE3R0lFUElHS09xclVNSXhCSVNhNXBENy1JZEdKZmVzM2p1U3NheHpYRDllN3psUzZ4LUZBc2xDZGdCYy1vdmZESkRLQXdkSzAxWUt1aFFPSEZaRTlPMFVGYVI0VkdvWlpGdEpHbFdEZnlacC00aTNEWUR2SmVxUDVxX29IV0FDeDlGdEFROTRkMjh5ZFdV?oc=5",
+      "summary": "Drużyna I Liceum Ogólnokształcącego im. Powstańców Śląskich w Rybniku zwyciężyła w finale 22. edycji „Pojedynku na Słowa”, który odbył się 8 grudnia w Fundacji Elektrowni Rybnik. Rybniccy licealiści pokonali w decydującym starciu reprezentację Zespołu Szkół Ponadpodstawowych w Wodzisławiu Śląskim.",
+      "link": "https://www.rybnik.com.pl/wiadomosci,powstancy-na-szczycie-22-pojedynku-na-slowa,wia5-3267-67072.html",
       "published": "2026-12-12T19:33",
       "source": "rybnik.com.pl",
       "category": "Wiadomości",
@@ -79,10 +229,10 @@
       "priority": "NORMAL"
     },
     {
-      "id": "2501ec73525a5daeb3110ead7f1dd4ae6ad9fc57",
+      "id": "e5a5a71847232c7337babedaf3f5bb88d2e2bd1a",
       "title": "Komplet punktów i fotel lidera dla rybnickich siatkarzy",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdVJFUmpaSXhKbFBCcGU5UXhkLW12Mm9HZy01SkZDakwyVzNjbG1VZ0VxaERGVy02MnA3M1dnRV82dGVEZ0RjcjB6V0pOSGZiaFpyanJyVWhoSFdsZ1BzN29qYmJaLTcwaUI2TnAtRlNvVm9LT0h3Rm5JMlpTUzA5OWZzMUFhWDAyN0JYbG5sbkRicFQ2TXh4LUNFTUJnaXU4TXAtRWxtNDJIT3lOOVMwakNJMA?oc=5",
+      "summary": "Siatkarze TS Volley Rybnik zakończyli udany tydzień w rozgrywkach II ligi, dopisując do dorobku komplet 6 punktów w dwóch wyjazdowych spotkaniach. Podopieczni trenera Mariusza Syguły pokonali w środę 9 grudnia AZS AGH Kraków 3:1, a w sobotę 12 grudnia pewnie wygrali w Rzeszowie z AKS-em V LO…",
+      "link": "https://www.rybnik.com.pl/wiadomosci,komplet-punktow-i-fotel-lidera-dla-rybnickich-siatkarzy,wia5-3270-67071.html",
       "published": "2026-12-12T19:01",
       "source": "rybnik.com.pl",
       "category": "Wiadomości",
@@ -109,6 +259,16 @@
       "priority": "NORMAL"
     },
     {
+      "id": "aa529dbf6899a75d562903b839c3173137bec94b",
+      "title": "Przed nami dwie niedziele handlowe. Apel policji o ostrożność",
+      "summary": "Przed świętami pozostały jeszcze dwie niedziele handlowe – 13 i 20 grudnia. To dni, w których w galeriach, marketach i sklepach można spodziewać się większego ruchu. Policja przypomina, że tłok, pośpiech i rozkojarzenie mogą sprzyjać zarówno kieszonkowcom, jak i internetowym oszustom.",
+      "link": "https://www.rybnik.com.pl/wiadomosci,przed-nami-dwie-niedziele-handlowe-apel-policji-o-ostroznosc,wia5-3266-67026.html",
+      "published": "2026-12-12T16:00",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
       "id": "7bf5a898a2c9c087c2703bcb8ecf8c158f1faa45",
       "title": "Znów będzie można wspomóc hospicjum w Rybniku. W trakcie poniedziałkowego wydarzenia w rybnickiej bibliotece?",
       "summary": "W rybnickiej bibliotece w najbliższy poniedziałek (14.12) odbędzie się \"Wieczór sztuki, muzyki i dobrych serc\". Jak informują jego organizatorzy, będzie to wydarzenie, którego celem jest wsparcie rybnickiego hospicjum. W jego trakcie na sprzedaż wystawione zostaną obrazy i ich małe reprodukcje - w…",
@@ -119,10 +279,10 @@
       "priority": "NORMAL"
     },
     {
-      "id": "c9dc05a745b444f782e0b78136abededa0b4f316",
+      "id": "594c2232506d44ad67cc5dbc57be23ae9707b7c9",
       "title": "Spotkanie, które może zmienić dwa życia. Przyjdź na Górkę dla Burka i poznaj psiaki do adopcji!",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPT1RwaHhlejRNZ3BOSkpuOTF1TUdSeHluc0c0S1lfMFd2Wm1EaWxRa1I5WFVQVGtwdFpoMHRSaDhtc2J5d3pSamYwX0l1YWxIRW41Vms2elMxZ2Y4V2o1cmZzUUwwV200bTFZZkd4aHpSVEhzUkdGaVFLV3Z5bVpHYVZLbE5QNzFNQWpVbldDaDljNm9zY29SblM1bEV5dXlZQ3hHRS1JRUJkVE03dUdzLW5jNEJsZUZDel94NGV2eGQyaGdzTHg1V3ZNdHhIcXNJaGZWOGZWN1JoZFJCLWd2RTBRSUk?oc=5",
+      "summary": "Czasem wystarczy jeden spacer i jedno spojrzenie pełne nadziei, by w domu pojawił się najwierniejszy przyjaciel na lata. Już w najbliższą niedzielę mieszkańcy Rybnika będą mieli wyjątkową okazję, by poznać podopiecznych schroniska w naturalnych warunkach i przekonać się, jak wiele radości wnosi…",
+      "link": "https://www.rybnik.com.pl/wiadomosci,spotkanie-ktore-moze-zmienic-dwa-zycia-przyjdz-na-gorke-dla-burka-i-poznaj-psiaki-do-adopcji,wia5-3266-67030.html",
       "published": "2026-12-12T15:00",
       "source": "rybnik.com.pl",
       "category": "Wiadomości",
@@ -139,21 +299,11 @@
       "priority": "NORMAL"
     },
     {
-      "id": "a66a4099dd8a1a968a6caab9acfce4f4f9e2d93a",
+      "id": "61f8697e4edecdfbf468ec44f48acf31997634f0",
       "title": "Cykl z książki „20 lat Konkursu Człowiek Roku Rybnik.com.pl”: Damian Homola",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSGFRWjFSa0dDTzZPRUk4YUJxTVJRRktSemN6Q2l6b0pka3VpVDMyZDZuVHdyWnNyZFU4RndwZkRPSUY5bFR0MklULV9IdWM3V1B0M05wLThRQVpINWVwSmdRMTZKM2xjd2l1M3Brd3J4Vk9SaFB3dGNqX2NMUVgyMkEyeEg2N2hWX1VRcm1ackJGOTA4YjBVVTVoMXpjVDl3Wm1BNTRWaV9jUWZUUHFBMW1kaVdzX1NLZEVjempoYWlBd1JqZXp3OVl3?oc=5",
+      "summary": "Przez 20 lat konkurs Człowiek Roku Rybnik.com.pl był kroniką lokalnych pasji, osiągnięć i ludzi, którzy robili coś więcej niż tylko swoją codzienną pracę. Teraz wracamy do tych historii w książce przygotowanej z okazji jubileuszu plebiscytu. Na łamach naszego portalu przypominamy sylwetkę kolejngo…",
+      "link": "https://www.rybnik.com.pl/wiadomosci,cykl-z-ksiazki-20-lat-konkursu-czlowiek-roku-rybnik-com-pl-damian-homola,wia5-3266-67058.html",
       "published": "2026-12-12T13:00",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "2556bdf5eb29f9ebf086cb56b50893831b6a983d",
-      "title": "Kościół w Czerwionce do rozbiórki. Nowa świątynia na finiszu, msze w Domu Kultury",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQN3lNbGlWN0EtX2VKZFZ5Nm1xbk5oandCUTlHQjY1YTlQV2tWRXh5V01yR1pxSG1HWVgyZE9kWkNFMzVVS0VTWWJCTEN0SHJNR09LOXVBSHRIblZsdndFaVpqSEx3bGtxTXoxZmF5cVlucG01dXlXcUN2NTZya1QtRkJJV2d3Mzk2bnJYY01DQzJqRXNXQ3dwQUc0VC1xNXJlazFFc01mUDFBNk1WcE53QS02eVpVRUpfNlRaazJRRnhJWF96TXZDTEp1Rm9haG1ObTJsN0EyNEhLV3RRWTRGSTBkN2tnRWRqZzhfcXgyRkpIczlZR1JBNjNiaXZ1cnJ1SzYzX3FiMHM?oc=5",
-      "published": "2026-12-12T12:25",
       "source": "rybnik.com.pl",
       "category": "Wiadomości",
       "priority": "NORMAL"
@@ -169,40 +319,40 @@
       "priority": "NORMAL"
     },
     {
-      "id": "f1d61b81677356490d6b2308f26618062f7022b1",
-      "title": "Szlachetna Paczka Rybnik: walka do końca i 99 darczyńców",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVTBIb1ZDX2x0Mk1qZGZSTGVBb1hfcUlncnNfRDUtYXFzVWdxTHZLWFJYYVRGeEkwZXVwT2xJczFlOXVaT2REMzJ4VHFtWVlYSUtnQlRBYXpidkN3Z1BIMlhhV1hsa0FsQkN0M0V3VXVwaDNLbGlvcENGSmY5YlRnNUtjRzJpcV94dF93VVhlTWlxdVVqNWtKUzZjeXRtOXhad0dfM3NYYjVyLW55LWdr?oc=5",
-      "published": "2026-12-12T11:35",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "667356ddaf60d09e3612dab90216467f6a153594",
+      "id": "9d85aac1316241214d1fa3135d8849abdc59f03f",
       "title": "Weekend Cudów: 99 darczyńców i walka do samego końca. Rybnik udowadnia, że żaden człowiek nie jest sam (foto)",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPMFhpbHdjX0w4NlIyX3pEOV96YUpuWTJMeWNnREo4MHg3eU9Jb1A5VTdvUVNWRzlfTlVLcmcyeWVMT2syM2ZyMTJWUkhHQkdIdUt0Q2sxYjZVckFrMUFocVJwNkpqeElLelBQTXpfUHJ0UlFNb2ZyZlVnQ3V3YmhFWTIyQkJSWG1GalpuWkE4YjczN0tpbzNKeDVpYXZRNExzSFF6VEN5UjRqUzlDejhLYmZIZmIyeFFxX3VsTTJUWXltNjBEMWxqZ3R2VFZOalBMMVpNaGYzQW1la0dYYmROWjRPMXdIUm9MRENKUm1MYy1Vd2hh?oc=5",
+      "summary": "Trwa ogólnopolski finał Szlachetnej Paczki – Weekend Cudów, moment, w którym codzienna życzliwość nabiera realnego kształtu i trafia prosto do domów tych, którzy najbardziej potrzebują wsparcia. W Rybniku akcja ponownie pokazała niezwykłą siłę lokalnej solidarności: udało się pozyskać 99…",
+      "link": "https://www.rybnik.com.pl/wiadomosci,weekend-cudow-99-darczyncow-i-walka-do-samego-konca-rybnik-udowadnia-ze-zaden-czlowiek-nie-jest-sam-foto,wia5-3266-67069.html",
       "published": "2026-12-12T11:30",
       "source": "rybnik.com.pl",
       "category": "Wiadomości",
       "priority": "NORMAL"
     },
     {
-      "id": "9682db9a51d0ef0067a65151047c125d5adfa3cc",
+      "id": "8d9eb08af006406bab81f88050ff8877ee7dcbae",
+      "title": "Galeria: Szlachetna Paczka Rybnik: walka do końca i 99 darczyńców",
+      "summary": "Trwa ogólnopolski finał Szlachetnej Paczki – Weekend Cudów, moment, w którym codzienna życzliwość nabiera realnego kształtu i trafia prosto do domów tych, którzy najbardziej potrzebują wsparcia. W Rybniku akcja ponownie pokazała niezwykłą siłę lokalnej solidarności: udało się pozyskać 99…",
+      "link": "https://www.rybnik.com.pl/fotogaleria,szlachetna-paczka-rybnik-walka-do-konca-i-99-darczyncow,fot5-7-9230.html",
+      "published": "2026-12-12T11:30",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "72ad41201470ba50f6cb63057d47826bac84af10",
       "title": "Nie czekaj na styczniowy tłok. Zacznij trenować jeszcze w grudniu",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTGxUMXBmZVF5NWVZMzZ0c2RXOFIxVlp1V2hqWDRZM2p1QThBYlBPZ1RZR045S2picTJkaUJfSmhCZGt6TEYxc2RRVl80X3BIN3BYeWxqQVIyMjlyVlFMcjZsZUxCSXhwSUFjVHVXa2pBaEpOYXh4MkFWSlp6S1NLajgtSTZ6YUZXc3k2UWRSN28tYVh4R1kxWHo1SFQzX01OWlZyQWFwMS1qeDhteVZDby1ONVZtTVJ0ckhZbmpSYw?oc=5",
+      "summary": "Odkładanie powrotu do formy na 1 stycznia kończy się zawsze tak samo: tłumem na sali i tłokiem w szatni. Grudzień daje Ci coś, czego w nowym roku nie kupisz – spokój, wolną przestrzeń i czas na oswojenie się ze sprzętem bez presji.",
+      "link": "https://www.rybnik.com.pl/wiadomosci,nie-czekaj-na-styczniowy-tlok-zacznij-trenowac-jeszcze-w-grudniu,wia5-3266-67056.html",
       "published": "2026-12-12T11:00",
       "source": "rybnik.com.pl",
       "category": "Wiadomości",
       "priority": "NORMAL"
     },
     {
-      "id": "ce9384152541a9659ac26793c63b5199e1f970ed",
+      "id": "70131637316484df1dc4833b976baa75df7c37e9",
       "title": "Decyzja o CPN jeszcze przed świętami. Pod choinkę - tańsze paliwo, czy koniec ulg?",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRGUtelBxSG53ZHc2MlhCbnUyZng2cnh0ZWdJV1VNV1dnUmhqVlV4RkNCYXRWVF9oN09WSV9GLURMWFVYOVZfRm9GNE10REtrSmxEdHRsMDkxSUtMS2dxLU5HOWd6aXFRNC1rYlhsdXVhOVRBMHlyQjlrM09uSU8xMDZ5QjdnblM2VlRzQkUtYlZVbHBhNVJONjBnNUJSRmYzNHlWMUk0WHptdy1pSzdkRGxsb0NoVzB5M0ZhUGxvMFE5YWdYcUlOM2tocVp2Y1p3?oc=5",
+      "summary": "Decyzja w sprawie dalszych losów programu „Ceny Paliwa Niżej” (CPN) ma zapaść jeszcze przed świętami Bożego Narodzenia — zapowiedział w TVN24 minister energii Miłosz Motyka. Szef resortu energii rekomenduje przedłużenie programu przynajmniej w części, tak aby utrzymać obniżki podatków na paliwa…",
+      "link": "https://www.rybnik.com.pl/wiadomosci,decyzja-o-cpn-jeszcze-przed-swietami-pod-choinke-tansze-paliwo-czy-koniec-ulg,wia5-3273-67054.html",
       "published": "2026-12-12T10:30",
       "source": "rybnik.com.pl",
       "category": "Wiadomości",
@@ -219,20 +369,20 @@
       "priority": "NORMAL"
     },
     {
-      "id": "e5fa1059b31cde2b9d4170c784d159b6ecdd6dea",
+      "id": "4b93c4f736c5513d2285d6e96d6def6d5da8d473",
       "title": "Nike Clearance Store debiutuje w Polsce. Wielkie otwarcie w FACTORY Gliwice",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaG5lZDVXNzBwZ254dURGMERISjc5UmhGaDVBRkxFano3Q2lLU19RTEt2TllabUR1MEE4VUVjSUt6emVYUW12YTA0NmlpMUVFbmstYnhOY1FXV3VYRXRiZGhBSS1QczRoTnNCVDVDb3hzNmp0SWk5cFhHLWxoOGc2Q3AtRV93TjV4VjN1U3hsaVZuWktIOWoxeXhhWS0tV2lFTU5FNTY5eWxMU3c1SjFmeUs3S05ZbGFwOHdaWlZmdmxlYWVCaEtHTkhQelE?oc=5",
+      "summary": "Dwie silne marki, wyjątkowy koncept zakupowy i premiera w skali całego kraju. Już w najbliższy czwartek 17 grudnia 2026 roku w FACTORY Gliwice otwarty zostanie pierwszy w Polsce Nike Clearance Store. To więcej niż klasyczny outlet światowego giganta rynku sportowego i mody casualowej. Wielkie…",
+      "link": "https://www.rybnik.com.pl/wiadomosci,nike-clearance-store-debiutuje-w-polsce-wielkie-otwarcie-w-factory-gliwice,wia5-3266-67059.html",
       "published": "2026-12-12T10:00",
       "source": "rybnik.com.pl",
       "category": "Wiadomości",
       "priority": "NORMAL"
     },
     {
-      "id": "871bb6f3e54dd4621806f0e3a00716e49c5b4845",
+      "id": "dd8a8fad66346ebcaa6b17f0c70dbfaff49f0809",
       "title": "Energia „Tygla” – między śląskimi korzeniami a nowoczesnością. Święto szkoły w ZST (foto)",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNXlSX0tuTFV5RktfSEkzOUxpYnBHaF9MZzBHTjdfSEZZa1U5YjdNZUZ5UHV5UnBaZTJoYi1iamd6QklyMVNHdThuSzk3eU1LeGVwRlJvR3U2OEtuVDNZdkpwaVU5Y3lfZTdoR2g3b0p4cFFTQ0NKQmd5WFc1LS1XOXBWTTJWYlpReGxDV3c5Q2xCcnp0d0JDUmhqU2ZmRGl1T0dndGNRamQ4Ry1Sel9WdU5faXl5RF9VeEpJdDhPZ0Y4QllZQWZXeVpkaFVydDNjMXNDcWZjZw?oc=5",
+      "summary": "Ponad 70 lat historii, górnicze mundury, śląska gwara, roboty podbijające międzynarodowe areny i medale na światowych mistrzostwach. Tak w wielkim skrócie wygląda codzienność i święto Zespołu Szkół Technicznych w Rybniku, gdzie obchody święta szkoły splotły się z finałem XXVII Szkolnego Tygodnia…",
+      "link": "https://www.rybnik.com.pl/wiadomosci,energia-tygla-miedzy-slaskimi-korzeniami-a-nowoczesnoscia-swieto-szkoly-w-zst-foto,wia5-3267-67060.html",
       "published": "2026-12-12T09:00",
       "source": "rybnik.com.pl",
       "category": "Wiadomości",
@@ -249,23 +399,13 @@
       "priority": "NORMAL"
     },
     {
-      "id": "0736d7e6614af29b052fc656aa0ba7d5fd325263",
+      "id": "650f3c004521908d1550c1159055d0bbeabf82bb",
       "title": "Najpierw wyższe podatki i opłaty, teraz podwyżki diet? Radni grzmią: „Nie ma naszej zgody!”",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQY3BRVDdjRkg0S1M5V1VlLWVIWnRqN1VqVDNUSE84ZWxWNE10eHhxS2RMY2dPMkluV2JDMkZqcEx0bTdCT0E5Y0ZFc2g4M01KclZTUG1UMXlUemtLUjF3cmg1UzhxOEc2RjdobnlzZmJ6eTVoR3FFUTBjMllrc0FMSXpvemtPZ1ByTUNpeXNUaTlra3RZRk16ZnZSLWRiVkdNbmNnWko2WXdwNGhWSU5oR05VZEV6WFFVVXNvN19NTGxqY18tUTVsUTBHanhtdzlocjQ5MDZOcUJpWlU?oc=5",
+      "summary": "Uchwała ma zmienić zasady naliczania diet radnym Rady Miasta Rybnika od 1 stycznia 2027 roku – niedługo po podniesieniu podatków i opłat za śmieci. Projektodawcy wskazują na dostosowanie przepisów do orzecznictwa sądów administracyjnych i kwestię diet w dzielnicach.",
+      "link": "https://www.rybnik.com.pl/wiadomosci,najpierw-wyzsze-podatki-i-oplaty-teraz-podwyzki-diet-radni-grzmia-nie-ma-naszej-zgody,wia5-3266-67066.html",
       "published": "2026-12-12T08:00",
       "source": "rybnik.com.pl",
       "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "a86d8f9919b2354e6741ab1834a3f78892d1ad3c",
-      "title": "Górnik z Jankowic, wojownik w klatce. Arek Gąsiorkiewicz łączy dwa wymagające światy",
-      "summary": "Dziadek, ojciec, wujek i brat Arkadiusza Gąsiorkiewicza pracowali w górnictwie. On sam również pracuje pod ziemią, w ruchu Jankowice kopalni ROW. Po szychcie trenuje MMA. Ze sportami walki jest związany od około 15 lat, a dziś trenuje nawet dziewięć razy w tygodniu.",
-      "link": "https://www.nowiny.pl/wiadomosci/252768-gornik-z-jankowic-wojownik-w-klatce-arek-gasiorkiewicz-laczy-dwa-wymagajace-swiaty.html",
-      "published": "2026-12-12T07:30",
-      "source": "nowiny.pl",
-      "category": "Region",
       "priority": "NORMAL"
     },
     {
@@ -279,72 +419,12 @@
       "priority": "NORMAL"
     },
     {
-      "id": "2fb8cdfb511acfc1e7cb6204df740ec16672def6",
+      "id": "2bb29f4ed7cc76846541c3abf54eca9e4d49d933",
       "title": "Nocna prohibicja od 22:00 i limity dla medyków. Prezydent podpisał pakiet głośnych ustaw",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOVM4VWpLazJjckF2ZVl3S0VFWVc1V3F1RTl6UndCa0VLajZwZ0txNkt0WTBSZDVyZEtGNkFQU2hBakJ5c2U1eUlJbEdSTHpVRmNxYkFQSnltNmxya2RiekxiWTlsdi1wSEp6Rmd0eHJsN3pic2NFOHJUQW1vVUpWZDU2VFE3NDZyRGJqeFlDeGFLWm8xczlGTDQ3WmZlMWcwcEQyY3NuUW5oMGthNmNMRGhySnpoeXgwMHRWbW5HVGJqREhydzlzeVVIOUhOaXVBUGNWNUR3NXE5UjAyNnc?oc=5",
+      "summary": "Wczoraj (11 grudnia) prezydent Karol Nawrocki podpisał trzy ustawy z 19 listopada 2026 r., które mocno namieszają zarówno przy nocnych okienkach z alkoholem, jak i w szpitalnych grafikach. Po 22:00 nie kupimy już alkoholu na wynos, za łamanie zakazów grozi nawet 1 000 000 zł kary, a w placówkach…",
+      "link": "https://www.rybnik.com.pl/wiadomosci,nocna-prohibicja-od-22-00-i-limity-dla-medykow-prezydent-podpisal-pakiet-glosnych-ustaw,wia5-3266-67068.html",
       "published": "2026-12-12T06:40",
       "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "01e6bd678e97afe26dd7d8ddbd7d785c81575694",
-      "title": "Interes Kuligi, tequila Izby i popcornowy szeryf na Gwiazdce Serc na Dzikim Zachodzie",
-      "summary": "Dwugodzinne show sceniczne z występami - piosenkami i skeczami - znanych z biznesu i samorządu postaci zapewniły 23. edycji imprezy charytatywnej komplet widowni i wpływy, które pozwolą RIG na wsparcie potrzebujących dzieci i młodzieży z powiatu raciborskiego. Na Gwiazdce Serc 2026 bawiono się w…",
-      "link": "https://www.nowiny.pl/wiadomosci/252830-interes-kuligi-tequila-izby-i-popcornowy-szeryf-na-gwiazdce-serc-na-dzikim-zachodzie.html",
-      "published": "2026-12-12T06:32",
-      "source": "nowiny.pl",
-      "category": "Region",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "24c3f6367d4e72a22f678f7db7575e5560734915",
-      "title": "Jastrzębie-Zdrój walczyło o ten tytuł. Niespełna trzy godziny drogi od Rybnika, Żor, Wodzisławia Śląskiego czy Raciborza widać, jak może on zmienić miasto",
-      "summary": "Przed trzema laty Jastrzębie-Zdrój znalazło się w gronie 12 polskich miast ubiegających się o tytuł Europejskiej Stolicy Kultury 2029. Do finału nie awansowało, a rywalizację wygrał Lublin. Co w praktyce daje miastu takie wyróżnienie? Nie trzeba wcale jechać daleko, by się o tym przekonać. W…",
-      "link": "https://www.nowiny.pl/wiadomosci/252802-jastrzebie-zdroj-walczylo-o-ten-tytul-niespelna-trzy-godziny-drogi-od-rybnika-zor-wodzislawia-slaskiego-czy-raciborza-widac-jak-moze-on-zmienic-miasto.html",
-      "published": "2026-12-12T06:30",
-      "source": "nowiny.pl",
-      "category": "Region",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "acec490b2affd38444bf0ebf9793343eba8f3bfa",
-      "title": "Nowy bus za 200 tys. zł dla Powiatowego Centrum Sportu w Raciborzu",
-      "summary": "Powiatowe Centrum Sportu w Raciborzu wzbogaciło się o samochód, który będzie wykorzystywany m.in. do transportu sprzętu i organizacji wydarzeń sportowych.",
-      "link": "https://www.nowiny.pl/wiadomosci/252719-nowy-bus-za-200-tys-zl-dla-powiatowego-centrum-sportu-w-raciborzu.html",
-      "published": "2026-12-12T06:15",
-      "source": "nowiny.pl",
-      "category": "Region",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "13014e426e79a4288f7cee72177504531a0b3508",
-      "title": "KASACJA SAMOCHODÓW Z ODBIOREM AUTA SPOD DOMU - Auto Złom Śląsk i Małopolska - Odbiór Aut w Każdym St",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNOG9OWnhUX2h1dlhhRjRzellJTl80SE8yb1BIM1o4N2s2SkZIZmpTV284M1VDcFhjeWpOTmNOVk93LU1SU0xvTUprTWZ2TmlBanJMVkF3d0Y2RHB4UXp3cnRSRXNLYm5iUG03WFhPSUVWOUF1QS1IaC1mQTJwVUFRemRJZ25tY2JDS2hOU1hiMFZIUzdsNzNncGNPdDBPdEtjLVpwZ0IzcGtVTF9WV0syejBpaldrbjYtNWpEcnQ1SVhLbU5ydFQ2b1dzQVpRbzBuMm1fdlhDWnAzakFwZ0VHWHJvcW9uMUhvbnhR?oc=5",
-      "published": "2026-12-12T05:25",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "cff5ec2e7c551521386ca9b05e9e9659ff3a7a0e",
-      "title": "Najstarszy mężczyzna w województwie śląskim mieszka w Raciborzu. ZUS podał dane o stulatkach",
-      "summary": "107-letni raciborzanin należy do grona najstarszych mężczyzn w Polsce pobierających świadczenie honorowe z ZUS. Od 1 marca wynosi ono 6938,92 zł brutto miesięcznie.",
-      "link": "https://www.nowiny.pl/wiadomosci/252717-najstarszy-mezczyzna-w-wojewodztwie-slaskim-mieszka-w-raciborzu-zus-podal-dane-o-stulatkach.html",
-      "published": "2026-12-12T05:11",
-      "source": "nowiny.pl",
-      "category": "Region",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "70a4c60865238a54f22afa0e975c833c689fdf88",
-      "title": "Oranżeria, weranda, zadaszony taras – stylowe przedłużenie domu i ogrodu. Jak stworzyć wymarzoną przestrzeń? Poradnik ShadowXL",
-      "summary": "Poranna kawa w otoczeniu zieleni, rodzinne spotkania z widokiem na ogród czy relaks przy dźwiękach deszczu uderzającego o szklany dach… Współczesna architektura coraz śmielej zaciera granicę między domem a ogrodem, otwierając przed nami nowe możliwości aranżacji przydomowej przestrzeni.",
-      "link": "https://www.radio90.pl/oranzeria-weranda-zadaszony-taras-stylowe-przedluzenie-domu-i-ogrodu-jak-stworzyc-wymarzona-przestrzen-poradnik-shadowxl.html",
-      "published": "2026-12-11T23:01",
-      "source": "Radio 90",
       "category": "Wiadomości",
       "priority": "NORMAL"
     },
@@ -359,21 +439,11 @@
       "priority": "NORMAL"
     },
     {
-      "id": "3aca5afa3068c63e6816a1e34c14debb00513acc",
+      "id": "db946eedf3c53ad8fed3ea913df3961b80854731",
       "title": "Przedszkolaki z Rybnika na europejskiej mapie projektów eTwinning",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMm1kMWk3WFM4RGk0NHlvTThvVWxnbmw2TjFnN0tZWnl5LU5fYzdndU1haUVGdFFlVHNFUG9JSEdmdlZxUjZDcmotSWNGV0RtV0ttY0JraEl1WGd2a05vZ2pBblFTU3d6Rjg3TDkwaWZHcTZMRzdNOGlzaGp3a1g2THd6NEQyVUZxMDRFdTEta0JaM1pFb0pKbkdOdTZIMnBjeWdfSjJCMTg0dFE5QjBsaHdOY2Y5MTYwNmJuZEVKSkg?oc=5",
+      "summary": "Nauczycielki z Przedszkola z Oddziałami Integracyjnymi nr 17 im. Jana Brzechwy w Rybniku otrzymały Europejską Odznakę Jakości eTwinning za autorski projekt „Small world – great adventure”. To wyróżnienie dla grona wybranych inicjatyw edukacyjnych na kontynencie.",
+      "link": "https://www.rybnik.com.pl/wiadomosci,przedszkolaki-z-rybnika-na-europejskiej-mapie-projektow-etwinning,wia5-3267-67067.html",
       "published": "2026-12-11T20:58",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "429b6c02f7dd2f267c6f40d44f416c1e26fbc59a",
-      "title": "O miłości do ptaków, która nie zna granic. Trwają Mistrzostwa Ornitologów (foto)",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd2tNSVZMeGlRTmlrc1NhbkV3RW1PQjYzVWZxUzIyV3lLNHVqVDZqelZmNUdlSVlVWXZBVHFITmdWc3N4S2RTS05DRGVRck1HLS12YVNIT2t2cnBIeHhEbFloWXJsTXNSQXFuX1pieTl6QXFMV1BvZGRZUndaUDREaTgxNnBWSVY3NE1FdmNFTFpXV05scTlhdmtxQXJiU1VGMXRsWVdiZWpQejZOSTdNek9DTXczb0lKcW1tUXQ1d3JmcDVUR0dNaHBXaFNQVTEtZ2c?oc=5",
-      "published": "2026-12-11T20:35",
       "source": "rybnik.com.pl",
       "category": "Wiadomości",
       "priority": "NORMAL"
@@ -389,51 +459,51 @@
       "priority": "NORMAL"
     },
     {
-      "id": "92309c5276485d999ea347287c47e2fa33c6acb4",
-      "title": "Energia „Tygla” – między śląskimi korzeniami a nowoczesnością. Święto szkoły w ZST",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPX0c2aTdKcHNYVzl3UndDNDJ2SDRoS3prRGxadWhWMXh3RVVocmIwSWdnSkVjZlJXaE9UNHZ4WlM5SUJ4RF80N01qcVVBYmozd01mRzhxN2Z5NUdHZlRqYlk1T3Z4Um9GbDFSUjA5SVduSUM5ODhDYUxkVFktbksyQzA5SWhJVXBmV3JfY3VWd0RBWHpLeVpfanlNRENpS1BCVFFSaGtnNlFEc0I4V08xdUZyeFBYbnJhS1FoSmNfVHI3WkdWeUs2UXdGZ0dnZw?oc=5",
-      "published": "2026-12-11T18:29",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "6724298e8ec27c20b356576307cfc871ad3cce72",
-      "title": "wiadomości, baza firm i ogłoszenia • Portal",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMGdvaE5HLVF5OHBqZjBBWEVMZG9MY1QwSDh4YUxyMGp5YjMwSVh4a3UyWTFQT0VOaS0tX0YtQ0lxM0wxQWJfY1o2V01xSlQwMUROZWF5a1JuZDlGbllsR2tlR1dTblFnTVVTRG9MY3F6S3hqZXh1SEFxM19EaE1sOHI2Nng4Z0ZUSlZRM1BhUnM?oc=5",
-      "published": "2026-12-11T18:20",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "77419ba93e9b38b7b912e232f3743dce395b7b84",
+      "id": "1c6a6a1c56252c15c7a904881da22ef1afdf9e0f",
       "title": "Sportowy weekend: szpadzistki w Boguszowicach, koszykarze w „Ekonomiku”",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbURVeFJTeFFlMDBVNGVFODYzQ2dqZWF0Ym9GQmEyU0h3VkkzRW4ybnlIUzJoOFZRb1YxZmVCbDZEcjctYVZvZDFUV0lDNEg5T2FGazlwVXF3dkUwcGNJRFRlYTZ5clFqRmZpNTh1Z2Q0Mks2NWROeVBrUGNreEdYQ2dXSk1xaTdyN1hwRFJ1VjdtbWlWYXRyWTZyYlJUNjFBR083TmZBLWJnMXpYeGZwSFhsYWllTWRCaE42NGI5cXQwRTg?oc=5",
+      "summary": "W kalendarzu wydarzeń sportowych na ten weekend w Rybniku znalazły się mecz koszykarzy MKKS-u i ogólnopolski turniej szermierczy.",
+      "link": "https://www.rybnik.com.pl/wiadomosci,sportowy-weekend-szpadzistki-w-boguszowicach-koszykarze-w-ekonomiku,wia5-3270-67065.html",
       "published": "2026-12-11T18:06",
       "source": "rybnik.com.pl",
       "category": "Wiadomości",
       "priority": "NORMAL"
     },
     {
-      "id": "a480f0e4858b41dd3ed1f06a11143bb78ad4a979",
+      "id": "c72984d3f566c7d9ad3aa8e70d29dd06f81b1885",
+      "title": "Galeria: Energia „Tygla” – między śląskimi korzeniami a nowoczesnością. Święto szkoły w ZST",
+      "summary": "Śląskie korzenie, sukcesy w robotyce, sporcie i kulturze oraz życzenia gości z okazji święta ZST w Rybniku. Przeczytaj relację i zobacz zdjęcia z wydarzenia.",
+      "link": "https://www.rybnik.com.pl/fotogaleria,energia-tygla-miedzy-slaskimi-korzeniami-a-nowoczesnoscia-swieto-szkoly-w-zst,fot5-10-9227.html",
+      "published": "2026-12-11T18:00",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "b95611e1cbd4636154fa240d46a4ae1046447d16",
       "title": "Więcej pociągów do Krakowa, Pragi i w Tatry, ale trudniej do Tychów i bez „Sobieskiego”. Nowy rozkład jazdy pociągów (plakaty)",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPSkRpQ01xVFhoY0ZWbVdxRGEyTTVmdDlQVHR1RmFUd1BCZlBQejl5dUpOLXpwX3FJbU13RElNTjV5dklSSV9iOWtDR1hSYVIyTG1uOXZ4eDRaem4yR0pvSC1aU2pneVoyTkJFWEd5R2xuSUtqU3Q1THBGclVHZUVUUnBuMEUySUFuQjNfRWJtOC1jLWV3c1dNdTd2T3U5V1c4dHpOTkg1RDd3bm51dkp3ZWp2U1Rnc3dIazE4d2ZmQVFfVUpXbXFobl92ek15VmpOd0RkQ3V0YTFvbDNYOXBrdlcwOUhGU2g1T3FTYl9PTTM2dlVqcFZqQTljMHlyX3BvVE9hT0x1U0c?oc=5",
+      "summary": "Już 13 grudnia (niedziela) wejdzie w życie nowy roczny rozkład jazdy pociągów. Dla podróżnych z Rybnika oznacza on rewolucję – w dużej mierze bardzo pozytywną, choć nie brakuje też zmian, które mogą pokrzyżować plany części pasażerów. Wzrośnie liczba połączeń do Krakowa, Pragi, Zakopanego…",
+      "link": "https://www.rybnik.com.pl/wiadomosci,wiecej-pociagow-do-krakowa-pragi-i-w-tatry-ale-trudniej-do-tychow-i-bez-sobieskiego-nowy-rozklad-jazdy-pociagow-plakaty,wia5-3266-67062.html",
       "published": "2026-12-11T17:30",
       "source": "rybnik.com.pl",
       "category": "Wiadomości",
       "priority": "NORMAL"
     },
     {
-      "id": "629567678b8aad7155e075f3afb7f5b4dd7eaf2b",
-      "title": "O miłości do ptaków, która nie zna granic. Trwają Mistrzostwa Ornitologów",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcnpHcmlqclBnU2VqSVJud1N3Zmp6VlBqV0kzcEtSZEYxTUhiMFc3V2ZBSFdjQU9ZVVlTeGlTR2luRmRwZlBobWRRSjRwQ1AySU9ScmlPYU1EWklhUWJEOEJ2MXpGdl9MLVFYQjBFNkFQdFF1RGpPdWI1aTdUTG1Dd1RXMkk0THlfZmhGYmpjZWE0dUl2MDVmd1g3Wk5LQnFQRm1wdnJyaHYycmRDNXlxQXM4dXdzVU9XWkRkXzM1R1RDc2Q4?oc=5",
-      "published": "2026-12-11T16:09",
+      "id": "7cdb7770cfd1d74aa602261652f5e623df96960f",
+      "title": "O miłości do ptaków, która nie zna granic. Trwają Mistrzostwa Ornitologów (foto)",
+      "summary": "W Rybniku trwają 86. Ornitologiczne Mistrzostwa Polski. Rozmawiamy z Adamem Mencelem, prezesem Polskiej Federacji Ornitologicznej i na co dzień górnikiem - o tym, dlaczego hodowla ptaków to nie tylko egzotyka i konkursowe emocje, lecz także codzienna dyscyplina, przyjaźnie na całym świecie i ważna…",
+      "link": "https://www.rybnik.com.pl/wiadomosci,o-milosci-do-ptakow-ktora-nie-zna-granic-trwaja-mistrzostwa-ornitologow-foto,wia5-3266-67061.html",
+      "published": "2026-12-11T16:00",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "c62d5f6c6f89fb38629173a0ab9dd2add913bf22",
+      "title": "Galeria: O miłości do ptaków, która nie zna granic. Trwają Mistrzostwa Ornitologów",
+      "summary": "W Rybniku trwają 86. Ornitologiczne Mistrzostwa Polski. Rozmawiamy z Adamem Mencelem, prezesem Polskiej Federacji Ornitologicznej i na co dzień górnikiem, o tym, dlaczego hodowla ptaków to nie tylko egzotyka i konkursowe emocje, lecz także codzienna dyscyplina, przyjaźnie na całym świecie i ważna…",
+      "link": "https://www.rybnik.com.pl/fotogaleria,o-milosci-do-ptakow-ktora-nie-zna-granic-trwaja-mistrzostwa-ornitologow,fot5-7-9228.html",
+      "published": "2026-12-11T16:00",
       "source": "rybnik.com.pl",
       "category": "Wiadomości",
       "priority": "NORMAL"
@@ -449,31 +519,21 @@
       "priority": "NORMAL"
     },
     {
-      "id": "7d621088c8d69e8c57b5b5da99dd6f09b9a64942",
-      "title": "Judo - Silesia Cup Rybnik 2026 • www.rybnik.com.pl",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVEJlNHd5Rl83SDR5R210NEhMenVVYmJ1VnBxM3laNkVXUGdsTzBtYkgzbUxoS1RLQnl0NDY4c1JhZEpqUHFwZ2xzVl8tMmxPcmZZT2tqZ1JPYUUxQTlodWJxVldJbmhZUjBiTEd4VmNQUlp2OW01dzQ5QlUzZkYwQnhOMU5OczBSM3pZ?oc=5",
-      "published": "2026-12-11T15:39",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "cfb4668e9976e083e1e918c487dbea095822050e",
+      "id": "8b9b06fcac6e09e489301fef140f2eae4ee4f95b",
       "title": "Worek medali dżudoków Polonii w turnieju Silesia Cup w Rybniku (foto)",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeUlkMDlKQ2xIaHRsUk1MWkpCajhvWjRlWjFfSjNmS3dseERhcGQxS0VTZWx0NzRHbGNLd1dSRGVjbG9VWGp3UHM4U3p4RjJFUi1jaTltNUFxbkFpcXpDTGx5bkFnUThLWFVUU2d1Ylc4cm9nZC15TUNSTXdHb1Q4amVqNWN3V25Jb09QYjYya25FYzVub1V0RVJmeEhYN3B1dVlEX0tKNnRZZlpvbjNRbU5VLTVnajgxeWgwTTBhOC1GSDQ?oc=5",
+      "summary": "Aż 86 reprezentantów Polonii Rybnik wzięło udział w tegorocznej edycji turnieju judo Silesia Cup Rybnik 2026. Młodzi adepci sztuk walki z naszego miasta zaprezentowali się z bardzo dobrej strony, stając na podium we wszystkich kategoriach wiekowych – od najmłodszych dzieci aż po juniorów młodszych.",
+      "link": "https://www.rybnik.com.pl/wiadomosci,worek-medali-dzudokow-polonii-w-turnieju-silesia-cup-w-rybniku-foto,wia5-3270-67064.html",
       "published": "2026-12-11T15:35",
       "source": "rybnik.com.pl",
       "category": "Wiadomości",
       "priority": "NORMAL"
     },
     {
-      "id": "6a77e26823d23c7f4c5e1a62f415ad0eb53a9457",
-      "title": "Sto lat oczekiwania na \"prawdziwy\" kościół. Świątynię w Czerwionce zastąpi w końcu nowy kościół, ale pamięć przetrwa (foto)",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPSDNfNVhDVGZjZTBFbVYtd2dJVU1HdVpUSENfVmtFYmVnczhXcW5jbGNwMjNNWWNqRF9td2dwS05naF9VbFI3d1pPdV9OVFAxbWVlQzVsN3owYnNsUDJpYnJwcE9EWklOVk1SdWFFMUd3RHFHbWhBeGxBZVhaSXBGWWdkSzRQb0tMbVZ5R1kwcV9fTUFfVFV2Smh0amswN1l5RFZibmVyYjV0ODJOTlQzVExmYXUxUjFJZ05HeTJuOVhGQnJnc0ZIMHpxSkQzaExWd3JmTEhUY0VZbzZNSG9VcFVhRHVIcmpPT09jQ2ctZW1xY3pnVmtTeWc5QklySU9JVFIxMzZn?oc=5",
-      "published": "2026-12-11T15:00",
+      "id": "247bf6ea2dc34109591c1674ec8f2e022213f86d",
+      "title": "Galeria: Judo - Silesia Cup Rybnik 2026",
+      "summary": "Aż 86 reprezentantów KS Polonia Rybnik wzięło udział w tegorocznej edycji turnieju judo Silesia Cup Rybnik 2026. Młodzi adepci sztuk walki z naszego miasta zaprezentowali się z bardzo dobrej strony, stając na podium we wszystkich kategoriach wiekowych – od najmłodszych dzieci aż po juniorów…",
+      "link": "https://www.rybnik.com.pl/fotogaleria,judo-silesia-cup-rybnik-2026,fot5-2-9229.html",
+      "published": "2026-12-11T15:31",
       "source": "rybnik.com.pl",
       "category": "Wiadomości",
       "priority": "NORMAL"
@@ -485,16 +545,6 @@
       "link": "https://www.radio90.pl/zespol-szkol-technicznych-w-rybniku-mlodziez-przygotowala-slaskie-specjaly-na-final-tygodnia-edukacji-regionalnej-zdjecia.html",
       "published": "2026-12-11T14:45",
       "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "43ca765391639c388406cf77fa9f94ea0dee6637",
-      "title": "Ile jeszcze musi się stać, zanim ktoś usłyszy mieszkańców? Niebo nad Gliwicami i Rybnikiem budzi coraz większy strach",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQZTE2ZWlzdHpVZFJWdUNwUTZneURYUTRieGdTTEJlNjZ5bERmcEVfR1BoLVJtVVFHMzZxamxaRWY3RkpMaXhreFFRMGhJMnU2c0wwdUhhMVhQd2VjRWxWelpzVVUyVFZhMF8yTHJaUzFYNS16Q3NTZjFhQmpxcmgzbzVyNHFIWnk3eDgtN2Q3Z0hOZjB3VG82RjdKUndnOEFDOHZ5SjBiTzVlYi1WMXMwSElIX0F2MHJKV19nUDI0UjE3Snp5blVjNlh3TXJoaklXVGl4Vm85WV9vLXEzZG5RbUdIUDd2MUZjbEQzeFNtTnpEaF81VGtyTW0tSnlxU1lQLTJn?oc=5",
-      "published": "2026-12-11T14:00",
-      "source": "rybnik.com.pl",
       "category": "Wiadomości",
       "priority": "NORMAL"
     },
@@ -519,16 +569,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "a1c6c2f38f03d4f572262d922b9f85e7af5810af",
-      "title": "Koniec „taniego” parkowania i nocnych popisów. MSWiA szykuje rewizję mandatów od 2027 roku",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPamJ5dlgxXy1SVTdsZFZnTEZrYUh6ZDY3STdibDIwc043SzVndXBJcDRoZ0NwaFg1QlphbXpqWjE5c0RmLTNRSnQ1MGZfSDVpRkdPdWFneWNQby1IZGxUc1pTbmc5aHJjeFIzd2ROR051b3Q1djFfemVqS1pmblJBNHhYU2MyYk9CU2RkOFF6UnRReUwwQWYwWUdMeU9WRkV2UldYUkVES2ZDcmxQelQ5b2wydXNDaWFldjZ5OGhNZXFkRlBha3dqTkVmMDloRjN3akVrRlppell5alFzcVE?oc=5",
-      "published": "2026-12-11T12:30",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "974397d803df9b8b015ccbcd06e39e033c3e8481",
       "title": "Pogoda pokrzyżowała plany drogowcom. Inaczej węzeł Grota Roweckiego w Rybniku byłby już gotowy. Jaki jest nowy termin?",
       "summary": "Gdyby nie zima, kierowcy pojechaliby już nowym węzłem w Rybniku - uważa Mariusz Śpiewok zastępca prezydenta Rybnika. Firma budująca węzeł Grota Roweckiego na Drodze Regionalnej praktycznie zakończyła prace.",
@@ -539,42 +579,12 @@
       "priority": "NORMAL"
     },
     {
-      "id": "060081b183c158c9c01cb81b901dbe7373548ba2",
-      "title": "Od poniedziałku zmiany w rozkładzie jazdy komunikacji miejskiej. Dotyczą pięciu linii w dni robocze",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQzdZZlhPTTItSmw4NnhrelJLNHF0d2tZSFZ5aTJYVnJHa05BeXlGR0w3aGFnOTh3YXAwVlRFYU5Qck5mY3VLQU1HZGhhenlmamwzTFlVLWZTQWlERW5JQ0Y2ZjZnaXRRbzdSMTM0elBhby1pYXRIcThvc1JNMGJrSzBoNGdIazNPYWR4UG9BcmlpQURvMXFUUHVLWlptSGI1WmprU0pSb3QzTmxVTUMxWUZWSDNEM0Jfc05WT05lTEdaSmFDOGppZTJNZFUwbjByVUU5b01jb1h3d3ItUjVJRFltTUdRZVBIcVRfVA?oc=5",
-      "published": "2026-12-11T11:00",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "c322f8f7f6365bf200d429921883769c0c587b7a",
-      "title": "Czysta energia dla naszych dzieci! Fotowoltaika odmienia Czerwionkę-Leszczyny (zdjęcia)",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZzRfZ3lCb255cEpWam1YUVdMZFIxWHFwTGJ1NC10VmdoTm9MTEpnN0IwWFNReEVUZVNRM2N2bTZxNzBDelBXY19VY0ZpQkxvQUNvczhadlZVM1lqVTM0cVJEV0FTclRsYm91TEZGM3I2S2Faekk4MmpNWHF2QnRXSlFLdlJvQXpyTTZKakZaYlVJNnlxRzZOcmcySFJJN0dyZ0lqMVN4eFktS2lGRWlJRnZsQUxTc28zNlhBdGZhTXUtZGNzLWI0V19wZHZfX2ZuUlN4TW5Ydl9WUQ?oc=5",
-      "published": "2026-12-11T09:00",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "7804694097bacfe91de8ebe1ac53228d305da394",
       "title": "Jak tworzyć wydarzenia dla młodzieży? Biblioteka w Rybniku organizuje konferencję na ten temat",
       "summary": "„Co, jak i gdzie? Młodzież w instytucji kultury”. Dziś (11.12) w rybnickiej bibliotece konferencja o tym, jak tworzyć i komunikować wydarzenia dla młodzieży. Będzie spotkanie ze specjalistami, ale także z samymi zainteresowanymi, czyli młodymi ludźmi, którzy korzystają z rybnickiej biblioteki.",
       "link": "https://www.radio90.pl/jak-tworzyc-wydarzenia-dla-mlodziezy-biblioteka-w-rybniku-organizuje-konferencje-na-ten-temat.html",
       "published": "2026-12-11T08:35",
       "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "a474d4253dd37b3165cf24c7d8bd59aa2a4a53bc",
-      "title": "Coraz więcej stulatków na Śląsku. Ile wynosi dziś dodatek z ZUS?",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUE1BZV9JSFJPbGdNMWlIa3Z1bG9iLXV6UDdadkhYWFFuTnhPX1J2MUlEa3A0MzJjV05IUDVOLXJKamdBWnViUGcyVU91QkMyM0VRY1dHYlcwQzE4MDV2S3FUYWZ5N3kydzZkWHUtdTZ4YWN4SXFCTURCeUNrNmo4RXBuY1BnX1lHSU1NRC1xLVJfaTBTLUp5N1AwY2FTZWFtMWZWd0ljTEVqblJ1ZC1KOEt5dWxpRUNnOFlJTg?oc=5",
-      "published": "2026-12-11T07:00",
-      "source": "rybnik.com.pl",
       "category": "Wiadomości",
       "priority": "NORMAL"
     },
@@ -619,52 +629,12 @@
       "priority": "NORMAL"
     },
     {
-      "id": "8ce37972083de172da67d1b39438249321b1c48f",
-      "title": "Umowa na projekt stadionu przy Gliwickiej podpisana, ale do przetargu jeszcze daleka droga. Sprawdzamy postęp prac",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTXZMSGY3NTF2ZEgxb3Z6TWw4aGdsV3lWWmVDZmFWWVdsRGc5a1hRaEl1dEswdXRHSjBreDRLcEVsRVpHemwzTHF3X1p1UlBKQzdBS3oyYVJMRHZJMEhmcE5GTnVoVmMwN0l1MnhiYUlNSXFnMU1GS1VSOXF2RENKWFJ3Z1hlM0VhNzF2elp1RXMyM0RUY05RSkdidWp5RG5hYXFReUJxTU85NHcyTGpPUEtYV0VmZThoZ1JjbEtLRzlIajh6b19Odi1QaUc4QjBKOG1sZXBHYXhXczhpRGt2REZhZkhqZVdLTWFJT0J2ckRJbE1NcEFhWUNDdVdnUTg5Qmc?oc=5",
-      "published": "2026-12-10T20:00",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "5ecb7932982566e166b1a6ef24c842ca71a1724e",
-      "title": "Młodzi baseballiści z Rybnika wracają do Little League",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMDJLNjBjOEFja3RxWmltdGZSb3hObVVyLTExWkVraGVkSVFpR0NDaEtHWWZScGk1dUZEai1zUld0c1pTTlN3WXZLdGhZOVB3Tk8tWkJicWxmb2otVi15MVRkU3VpNUFKLXo0N1BXeTRDcTRnUGtPendMVFhMUTVGMjBaRnNnS01Md0NrQWlLSDRZMjY3aTlGWDlGNERwTzQ2UW14MW40RkNDdHA4eWxSR0RB?oc=5",
-      "published": "2026-12-10T19:00",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "f5536ae84dbf5358f214843dedc66b85fad06e8a",
-      "title": "8 lat głośnego grania zespołu Hrust! Nie przegap jubileuszowego koncertu (patronat)",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOejkzQzdpNHNlT3k2QTFIUVF0aGpVRElsdFBHaWdlV2dMeEgyR2pvS2g3bjJMWEtPY1FvSC1abXl4TDJQR0NIUllsdktyWFVWMGZuTWdfNGdSMjFfSjVPUW44RGp0VGNBeFdTUEN4N1E3dXNBdzZla29OOGYyTXlZT0JnSGwzeUJJQ0txaHM2aldPUHlzYnUyX01GbEUwZVJ0UHl6V3RyMy1nU2JYMFQxbTZaZjJfTGRON2taQ0VlTTlub1JhVXBGX3JnV1dvZ1kwV29sVA?oc=5",
-      "published": "2026-12-10T17:30",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "725f38532ce7dbfae976a48bda6825edb8e7f86f",
       "title": "Ornitologiczne Mistrzostwa Polski odbędą się w Rybniku. Do Fundacji Elektrowni Rybnik zjadą się wystawcy z całego kraju",
       "summary": "To będzie kolorowy i rozśpiewany weekend. W Rybniku odbędą się 86. Ornitologiczne Mistrzostwa Polski. Przyjedzie 140 wystawców z całego kraju.",
       "link": "https://www.radio90.pl/ornitologiczne-mistrzostwa-polski-odbeda-sie-w-rybniku-do-fundacji-elektrowni-rybnik-zjada-sie-wystawcy-z-calego-kraju.html",
       "published": "2026-12-10T16:45",
       "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "6b4e5551f9cea2ea03e5ea598d784674ea76b499",
-      "title": "„Już się doczekał spotkania z Panem”. Tłumy pożegnały śp. ks. Joachima Olesia (foto)",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQmVmcDRpMkJqdndYcTBVdzZiN05jRWxUZWkxMnNseTVISkgxUElpd3Ffa0VqN3FIOGlFOENLSWEyTl94NU1DQk9TTlZ3TlBHZTdva3FVSGRrS3AyQTZvVHFaTEd1M3hIdm5pdFZpajFWUHR4UFFWVktONTlPYllRTGhqLTdwMTI1a1QxaEQ2ekhadmhTMlZWQllER2lZekRPZ1pBSV9qemY0SlJhNFVfb21UeFQyNjZERmtiM004eDBIRWoxaVpDVWFlNzVWSVdQ?oc=5",
-      "published": "2026-12-10T16:00",
-      "source": "rybnik.com.pl",
       "category": "Wiadomości",
       "priority": "NORMAL"
     },
@@ -829,6 +799,16 @@
       "priority": "NORMAL"
     },
     {
+      "id": "7901b62eb6c59a0d6ed17d8d526aafe036dbf819",
+      "title": "100 tys. złotych strat i dwie osoby poparzone w wybuchu gazu w Czerwionce-Leszczynach",
+      "summary": "Kilkugodzinna walka z rozległym pożarem i silnym zadymieniem, ewakuacja sąsiadów, trzy osoby w szpitalu oraz poważne zniszczenia – służby podsumowały wczorajsze działania po wybuchu gazu podczas naprawy auta w Czerwionce-Leszczynach. Wstępne straty oszacowano na 100 tysięcy złotych: połowę…",
+      "link": "https://www.rybnik.com.pl/wiadomosci,100-tys-zlotych-strat-i-dwie-osoby-poparzone-w-wybuchu-gazu-w-czerwionce-leszczynach,wia5-3266-67027.html",
+      "published": "2026-12-09T09:00",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "ALERT"
+    },
+    {
       "id": "3d70b45a98787a26f87759a6f8761bbbe2307e9b",
       "title": "Zimno? Ośrodek Pomocy Społecznej w Czerwionce-Leszczynach częstuje herbatą. Wraca akcja „Przystanek na ciepło”",
       "summary": "Każdego dnia, gdy temperatura spadnie poniżej zera - a z pewnością w najbliższym czasie takich dni brakować nie będzie - Ośrodek Pomocy Społecznej w Czerwionce-Leszczynach będzie bezpłatnie częstować gorącą herbatą. W trakcie kolejnej zimy, prowadzić będzie on akcję \"Przystanek na ciepło\". - Na…",
@@ -869,64 +849,24 @@
       "priority": "NORMAL"
     },
     {
-      "id": "9e8f6869afa441e3edba244fe87f13f7aff96c8f",
-      "title": "Jak skutecznie wdrożyć AI w małej firmie?",
-      "summary": "Sztuczna inteligencja trafia do coraz większej liczby firm, ale często każdy pracownik korzysta z niej po swojemu. Przykłady zastosowań AI i sposób na spójne wdrożenie w całym zespole.",
-      "link": "https://www.radio90.pl/jak-skutecznie-wdrozyc-ai-w-malej-firmie.html",
-      "published": "2026-12-08T23:01",
-      "source": "Radio 90",
+      "id": "781409c60e695f8b4cd0594d3c354a42e73d2dc8",
+      "title": "72 godziny próby - brak prądu, internetu i wody. Czy Twoja firma jest gotowa na kryzys? (foto)",
+      "summary": "„Kiedy organizowaliśmy tę konferencję, powiedziałem: 8 grudnia to już może być dużo za późno” – mówi Krzysztof Urbańczyk, prezes Izby Przemysłowo-Handlowej Rybnickiego Okręgu Przemysłowego. We wtorek (8 grudnia) w auli rybnickiej Filii Uniwersytetu Ekonomicznego w Katowicach eksperci z samorządu…",
+      "link": "https://www.rybnik.com.pl/wiadomosci,72-godziny-proby-brak-pradu-internetu-i-wody-czy-twoja-firma-jest-gotowa-na-kryzys-foto,wia5-3273-67019.html",
+      "published": "2026-12-08T18:00",
+      "source": "rybnik.com.pl",
       "category": "Wiadomości",
-      "priority": "NORMAL"
+      "priority": "ALERT"
     },
     {
-      "id": "2b1a308c574bbdb76ad6e36ff9cf979f054fabca",
-      "title": "Lodowisko w Rybniku wyłączone z użytkowania. Urzędnicy: obiekt na rynku ma poważne usterki techniczne",
-      "summary": "Z powodu poważnych usterek technicznych, które zagrażają bezpieczeństwu, lodowisko na rybnickim rynku, będące jedną z atrakcji trwającego tam od kilku dni jarmarku, zostało wyłączone z użytkowania. Na razie nie wiadomo, kiedy z obiektu ponownie będzie można korzystać. Urzędnicy z Rybnika wskazują…",
-      "link": "https://www.radio90.pl/lodowisko-w-rybniku-wylaczone-z-uzytkowania-urzednicy-obiekt-na-rynku-ma-powazne-usterki-techniczne.html",
-      "published": "2026-12-08T14:21",
-      "source": "Radio 90",
+      "id": "b0f0eb9dd8259d7eb44663da7a739434a36e6593",
+      "title": "Reforma, która zatrzymała walkę ze smogiem. Program Czyste Powietrze na dnie od 2018 roku",
+      "summary": "Dwa lata po zawieszeniu i reformie programu Czyste Powietrze liczba wniosków spadła sześciokrotnie względem rekordowego 2024 roku, osiągając najgorszy poziom od uruchomienia inicjatywy w 2018 roku. Polski Alarm Smogowy ostrzega przed skutkami spowolnienia wymiany nieefektywnych źródeł ciepła…",
+      "link": "https://www.rybnik.com.pl/wiadomosci,reforma-ktora-zatrzymala-walke-ze-smogiem-program-czyste-powietrze-na-dnie-od-2018-roku,wia5-3273-66968.html",
+      "published": "2026-12-08T09:00",
+      "source": "rybnik.com.pl",
       "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "aa0d581e233a7164bf5d5cd9a2937e07cbc361c6",
-      "title": "Czapka świętego Mikołaja w Rybniku: w tym roku wsparciem objęte zostaną także zwierzaki ze schroniska",
-      "summary": "30 tysięcy złotych i ponad 300 obdarowanych rodzin - tak wyglądała ubiegłoroczna akcja charytatywna \"Czapka św. Mikołaja\" organizowana przez Młodzieżową Radę Miasta Rybnika.",
-      "link": "https://www.radio90.pl/czapka-swietego-mikolaja-w-rybniku-w-tym-roku-wsparciem-objete-zostana-takze-zwierzaki-ze-schroniska.html",
-      "published": "2026-12-08T14:00",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "06aa20ac58756a7a11bb272d6743f525e4ae8f82",
-      "title": "Stek na sylwestrową kolację – jak usmażyć go w domu jak w restauracji?",
-      "summary": "Sylwestrowa kolacja w domu to dobra okazja, by przygotować steka, który na co dzień kojarzy się z restauracją. Do uzyskania podobnego efektu potrzeba kilku rzeczy: sezonowanego mięsa, wyjętego z lodówki z odpowiednim wyprzedzeniem i dokładnie osuszonego, mocno rozgrzanej patelni oraz termometru do…",
-      "link": "https://www.radio90.pl/stek-na-sylwestrowa-kolacje-jak-usmazyc-go-w-domu-jak-w-restauracji.html",
-      "published": "2026-12-08T13:54",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "038c85a29bb03305f173ca8e3c26db4925166067",
-      "title": "Coraz gorsze warunki na drogach regionu. W Rybniku ciężarówka nie jest w stanie wjechać pod wzniesienie",
-      "summary": "Drogowe warunki w regionie stają się coraz gorsze. To przez padający śnieg. Jak informuje nas jeden ze słuchaczy Radia 90, ślisko jest chociażby na ul. Wodzisławskiej w rybnickiej dzielnicy Popielów. Utknęła tam ciężarówka, która nie dała rady wjechać pod jedno ze wzniesień. W naszych radiowych…",
-      "link": "https://www.radio90.pl/coraz-gorsze-warunki-na-drogach-regionu-w-rybniku-ciezarowka-nie-jest-w-stanie-wjechac-pod-wzniesienie.html",
-      "published": "2026-12-08T13:17",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "b89baa2ed040fb70188b86083121dcb5b90abdee",
-      "title": "Daj się obwąchać, poznaj psy ze schroniska w Rybniku [PATRONAT]",
-      "summary": "Daj się obwąchać. To hasło kolejnego spotkania z psami do adopcji ze Schroniska dla Bezdomnych Zwierząt w Rybniku.",
-      "link": "https://www.radio90.pl/daj-sie-obwachac-poznaj-psy-ze-schroniska-w-rybniku-patronat.html",
-      "published": "2026-12-08T13:15",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
+      "priority": "ALERT"
     },
     {
       "id": "887d472b76be3fa4c968d52a1223d2c7fae10bf0",
@@ -957,6 +897,66 @@
       "source": "rybnik.eu",
       "category": "Komunikaty",
       "priority": "NORMAL"
+    },
+    {
+      "id": "378cf72d840e875258853ceaa1ab66603565a69b",
+      "title": "Prąd zniknie z gniazdek. Zobacz listę utrudnień dla Rybnika i powiatu",
+      "summary": "Mieszkańcy Rybnika oraz gmin powiatu rybnickiego muszą przygotować się na czasowe utrudnienia w dostawie energii elektrycznej. W ciągu najbliższych pięciu dni roboczych operator sieci energetycznej – spółka Tauron Dystrybucja – przeprowadzi zaplanowane prace konserwacyjne oraz modernizacyjne na…",
+      "link": "https://www.rybnik.com.pl/wiadomosci,prad-zniknie-z-gniazdek-zobacz-liste-utrudnien-dla-rybnika-i-powiatu,wia5-3266-66990.html",
+      "published": "2026-12-06T13:00",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "ALERT"
+    },
+    {
+      "id": "7921899aee23da79a67a4a4ca24aa25db1d15fe2",
+      "title": "Możliwa szklanka na drogach. IMGW ostrzega przed gołoledzią i gęstymi mgłami",
+      "summary": "Kierowcy i piesi z Rybnika oraz powiatu rybnickiego muszą przygotować się na wyjątkowo zdradliwe warunki atmosferyczne. Instytut Meteorologii i Gospodarki Wodnej wydał ostrzeżenie pierwszego stopnia przed marznącymi opadami powodującymi gołoledź. Alert obowiązuje co najmniej do niedzielnego…",
+      "link": "https://www.rybnik.com.pl/wiadomosci,mozliwa-szklanka-na-drogach-imgw-ostrzega-przed-gololedzia-i-gestymi-mglami,wia5-3266-66988.html",
+      "published": "2026-12-06T06:30",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "ALERT"
+    },
+    {
+      "id": "deaa3817888cfb49d76fd050acc61a72d7791a68",
+      "title": "Barbórkowy bieg po ulicach Rybnika i utrudnienia dla kierowców",
+      "summary": "Już w niedzielę (6 grudnia) w Rybniku wystartuje 22. Bieg Barbórkowy. W związku z wydarzeniem w godzinach przedpołudniowych i wczesnopopołudniowych należy spodziewać się czasowych zamknięć i zmian w ruchu na kilkunastu miejskich ulicach.",
+      "link": "https://www.rybnik.com.pl/wiadomosci,barborkowy-bieg-po-ulicach-rybnika-i-utrudnienia-dla-kierowcow,wia5-3266-66971.html",
+      "published": "2026-12-05T15:00",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "ALERT"
+    },
+    {
+      "id": "bcb241db7729c4c8f53f408198abafa7acc79b7a",
+      "title": "Awaria w rybnickim szpitalu. Zamknięto większość sal operacyjnych, zabiegi odwołane",
+      "summary": "Zbyt niska temperatura zmusiła dyrekcję szpitala w Rybniku do wyłączenia trzech z pięciu sal operacyjnych. Pacjenci muszą liczyć się z przełożonymi terminami. Kiedy placówka wróci do normalnej pracy?",
+      "link": "https://www.rybnik.com.pl/wiadomosci,awaria-w-rybnickim-szpitalu-zamknieto-wiekszosc-sal-operacyjnych-zabiegi-odwolane,wia5-3266-66975.html",
+      "published": "2026-12-04T16:00",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "ALERT"
+    },
+    {
+      "id": "41fabb7e47978a4b6ba5797e06ce916e68935e41",
+      "title": "Uwaga kierowcy! Zderzenie czterech samochodów na Mikołowskiej. Duże utrudnienia w ruchu",
+      "summary": "Trudne warunki atmosferyczne i marznąca mżawka dały się we znaki kierowcom w Rybniku. Na ulicy Mikołowskiej, w pobliżu przejazdu kolejowego oraz skrzyżowania z ulicą Robotniczą, doszło do zderzenia czterech samochodów osobowych. Choć nikt nie ucierpiał, w tej części miasta występują poważne…",
+      "link": "https://www.rybnik.com.pl/wiadomosci,uwaga-kierowcy-zderzenie-czterech-samochodow-na-mikolowskiej-duze-utrudnienia-w-ruchu,wia5-3266-66961.html",
+      "published": "2026-12-03T18:02",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "ALERT"
+    },
+    {
+      "id": "207978954fae917d22ee1324d4cbc63528379daf",
+      "title": "Uwaga kierowcy, ślisko na drogach! IMGW ostrzega przed marznącymi opadami",
+      "summary": "Instytut Meteorologii i Gospodarki Wodnej wydał ostrzeżenie dla niemal całej Polski, w tym także dla naszego regionu. Synoptycy ostrzegają przed marznącymi opadami, to ma prowadzić do gołoledzi.",
+      "link": "https://www.rybnik.com.pl/wiadomosci,uwaga-kierowcy-slisko-na-drogach-imgw-ostrzega-przed-marznacymi-opadami,wia5-3266-66952.html",
+      "published": "2026-12-03T09:00",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "ALERT"
     },
     {
       "id": "e167d4b810f1a1913995bc14add0bf97817b361b",
@@ -1019,6 +1019,26 @@
       "priority": "NORMAL"
     },
     {
+      "id": "39f9e487e7a0ba5b377b2218297c7ca9a1664ba4",
+      "title": "Uwaga! Ćwiczenia służb w Chwałowicach. 30 listopada mogą być utrudnienia przy ul. Śląskiej",
+      "summary": "Już 30 listopada 2026 roku w rybnickiej dzielnicy Chwałowice odbędą się ćwiczenia sprawdzające systemy alarmowania i komunikacji. W rejonie ulicy Śląskiej kierowcy muszą liczyć się z utrudnieniami, a mieszkańcy zobaczą więcej pojazdów ratowniczych.",
+      "link": "https://www.rybnik.com.pl/wiadomosci,uwaga-cwiczenia-sluzb-w-chwalowicach-30-listopada-moga-byc-utrudnienia-przy-ul-slaskiej,wia5-3266-66891.html",
+      "published": "2026-11-29T15:00",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "ALERT"
+    },
+    {
+      "id": "55d2c5bd59f533bf0b441740624fbb7aa8368c38",
+      "title": "Wyłączenia prądu w Rybniku i powiecie. Sprawdź, czy na liście jest twoja ulica",
+      "summary": "W najbliższych dniach mieszkańcy Rybnika oraz kilku miejscowości powiatu rybnickiego muszą przygotować się na czasowe przerwy w dostawie energii elektrycznej. Operator systemu dystrybucyjnego zaplanował prace konserwacyjne i modernizacyjne na sieci, które potrwają od poniedziałku 30 listopada do…",
+      "link": "https://www.rybnik.com.pl/wiadomosci,wylaczenia-pradu-w-rybniku-i-powiecie-sprawdz-czy-na-liscie-jest-twoja-ulica,wia5-3266-66907.html",
+      "published": "2026-11-29T12:00",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "ALERT"
+    },
+    {
       "id": "080b3c9dacbae7ec045fb0cf4de718bffdf71985",
       "title": "Blisko 1,9 mln zł na modernizację kuchni w ZSP nr 14",
       "summary": "Kuchnia w rybnickiej dzielnicy Popielów przeszła gruntowny remont i zyskała dodatkowe zaplecze. Modernizacja poprawiła komfort pracy personelu oraz usprawniła wydawanie posiłków dla uczniów z dwóch budynków szkolnych i przedszkolaków.",
@@ -1027,6 +1047,16 @@
       "source": "rybnik.eu",
       "category": "Edukacja",
       "priority": "NORMAL"
+    },
+    {
+      "id": "daefa0d99e23c04808034601c20bfd7ae2733a8b",
+      "title": "Remont nawierzchni na ul. Małachowskiego w Rybniku Boguszowicach. Kierowców czekają utrudnienia przed świętami",
+      "summary": "Od 1 grudnia kierowcy poruszający się ulicą S. Małachowskiego w Rybniku Boguszowicach muszą liczyć się ze zmianami w organizacji ruchu, a co za tym idzie z tworzącymi się korkami. Nie wyznaczono objazdów.",
+      "link": "https://www.rybnik.com.pl/wiadomosci,remont-nawierzchni-na-ul-malachowskiego-w-rybniku-boguszowicach-kierowcow-czekaja-utrudnienia-przed-swietami,wia5-3266-66855.html",
+      "published": "2026-11-26T07:00",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "ALERT"
     },
     {
       "id": "b11701eef9510fa7b5af916d3912f2636b678bec",
@@ -1069,84 +1099,44 @@
       "priority": "NORMAL"
     },
     {
-      "id": "32b0827bb72b6175beca5d2e3686449558deddee",
-      "title": "Bezpieczeństwo „Jarmarku u Antoniczka”",
-      "summary": "W związku z przewidywaną dużą frekwencją podczas wydarzenia przy Bazylice św. Antoniego oraz na rybnickim rynku, odbyło się spotkanie organizacyjne służb miejskich i porządkowych, na którym ustalono zasady bezpieczeństwa oraz tymczasową organizację ruchu.",
-      "link": "https://www.rybnik.eu/dla-mieszkancow/aktualnosci/aktualnosc/bezpieczenstwo-jarmarku-u-antoniczka",
-      "published": "2026-11-23T00:00",
-      "source": "rybnik.eu",
-      "category": "Komunikaty",
-      "priority": "NORMAL"
+      "id": "746bb18274ae9f0d92bebee455b498be3931748d",
+      "title": "Planowane wyłączenia prądu. Sprawdź, gdzie zabraknie energii elektrycznej w najbliższych dniach",
+      "summary": "Tauron Dystrybucja opublikował harmonogram planowanych przerw w dostawie energii elektrycznej na najbliższe dni robocze. W dniach od 23 do 27 listopada 2026 roku utrudnienia obejmą mieszkańców kilku ulic w Rybniku oraz w Sumina, Szczejkowice, Czerwionka-Leszczyny i Jankowice w powiecie rybnickim…",
+      "link": "https://www.rybnik.com.pl/wiadomosci,planowane-wylaczenia-pradu-sprawdz-gdzie-zabraknie-energii-elektrycznej-w-najblizszych-dniach,wia5-3266-66821.html",
+      "published": "2026-11-22T11:00",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "ALERT"
     },
     {
-      "id": "caa6adc4780fa0b72b49ef3284b22a347272074e",
-      "title": "JAK SIĘ PORUSZAĆ PODCZAS JARMARKU?",
-      "summary": "Zbliża się „Jarmark u Antoniczka”. Sprawdź informacje organizacyjne i ograniczenia w ruchu samochodowym. Jarmark przy Bazylice św. Antoniego odbędzie się od 4 do 6 grudnia.",
-      "link": "https://www.rybnik.eu/dla-mieszkancow/aktualnosci/aktualnosc/jak-sie-poruszac-podczas-jarmarku-1",
-      "published": "2026-11-23T00:00",
-      "source": "rybnik.eu",
-      "category": "Komunikaty",
-      "priority": "NORMAL"
+      "id": "a50f2475048a1c9d4710c55ab53dc76671d14e1c",
+      "title": "Karasu Gastro wchodzi do budynku byłego Makro. Zmiany przy ul. Żorskiej",
+      "summary": "Po zamknięciu rybnickiej hurtowni Makro obiekt przy ulicy Żorskiej 60 nie stał długo pusty. Nieruchomość przejęła lokalna spółka z branży gastronomicznej.",
+      "link": "https://www.rybnik.com.pl/wiadomosci,karasu-gastro-wchodzi-do-budynku-bylego-makro-zmiany-przy-ul-zorskiej,wia5-3273-66813.html",
+      "published": "2026-11-21T07:00",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "ALERT"
     },
     {
-      "id": "62318c0b2abfd69c8d35f24e798bcc35b56f2420",
-      "title": "Dzień Pracownika Socjalnego",
-      "summary": "21 listopada to Dzień Pracownika Socjalnego - wszystkich osób, które na co dzień niosą pomoc mieszkańcom znajdującym się w trudnych sytuacjach życiowych.",
-      "link": "https://www.rybnik.eu/dla-mieszkancow/aktualnosci/aktualnosc/dzien-pracownika-socjalnego-1",
-      "published": "2026-11-20T00:00",
-      "source": "rybnik.eu",
-      "category": "Komunikaty",
-      "priority": "NORMAL"
+      "id": "f75d97e887d612eb5dc648526d4a1fc5981b5447",
+      "title": "72 godziny bez prądu i wody. Czy mieszkańcy Rybnika wiedzą, co przygotować w domu?",
+      "summary": "Awaria sieci energetycznej, przerwa w dostawie wody czy gwałtowna burza mogą w ciągu kilku minut zmienić codzienne życie. Nie działa Internet, telefon ma coraz mniej baterii, a podstawowe czynności stają się problemem. Rządowe zalecenia mówią o przygotowaniu domowych zapasów na minimum 72 godziny…",
+      "link": "https://www.rybnik.com.pl/wiadomosci,72-godziny-bez-pradu-i-wody-czy-mieszkancy-rybnika-wiedza-co-przygotowac-w-domu,wia5-3266-66807.html",
+      "published": "2026-11-20T09:52",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "ALERT"
     },
     {
-      "id": "fdb4aeedd071c18139532ac1c2a6e2b07bc57593",
-      "title": "Nowe życie byłej hali Makro przy ul. Żorskiej",
-      "summary": "Firma Karasu Gastro rozpoczęła pierwszy etap działalności na terenie hali, w planach jest dalszy rozwój i częściowa przebudowa obiektu.",
-      "link": "https://www.rybnik.eu/dla-mieszkancow/aktualnosci/aktualnosc/nowe-zycie-bylej-hali-makro-przy-ul-zorskiej",
-      "published": "2026-11-20T00:00",
-      "source": "rybnik.eu",
-      "category": "Inwestycje",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "86fdadbe0230e78b2a4d4584ae1d342e95e81529",
-      "title": "Księga kondolencyjna poświęcona pamięci Lidii Grychtołówny",
-      "summary": "Księga będzie dostępna w Muzeum im. o. E. Drobnego w Rybniku. Uroczystości pogrzebowe wybitnej pianistki odbędą się w Parafii Rzymskokatolickiej pw. św. Antoniego z Padwy w Rybniku.",
-      "link": "https://www.rybnik.eu/dla-mieszkancow/aktualnosci/aktualnosc/ksiega-kondolencyjna-poswiecona-pamieci-lidii-grychtolowny-1",
-      "published": "2026-11-19T00:00",
-      "source": "rybnik.eu",
-      "category": "Komunikaty",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "bd7ad886146567b92e367a5da728cae42fa2edc1",
-      "title": "Rybnik szuka choinek na świąteczne dekoracje miasta",
-      "summary": "Czerwone kokardy, mnóstwo świątecznych iluminacji i wyjątkowy klimat – tak w tym roku ma wyglądać Rybnik podczas Jarmarku u Antoniczka.",
-      "link": "https://www.rybnik.eu/dla-mieszkancow/aktualnosci/aktualnosc/rybnik-szuka-choinek-na-swiateczne-dekoracje-miasta",
-      "published": "2026-11-19T00:00",
-      "source": "rybnik.eu",
-      "category": "Komunikaty",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "a3fbf6f695961aaf1f04e50062f6398cc9900c7d",
-      "title": "Wspólny posiłek i realne wsparcie z okazji Światowego Dnia Ubogich",
-      "summary": "W niedzielę 22 listopada rybnicka bazylika oraz dom parafialny otworzą swoje drzwi dla osób samotnych i potrzebujących. Na uczestników czeka nie tylko msza w ich intencji, ale też ciepły posiłek, rozmowa i fachowe porady.",
-      "link": "https://www.rybnik.eu/dla-mieszkancow/aktualnosci/aktualnosc/wspolny-posilek-i-realne-wsparcie-z-okazji-swiatowego-dnia-ubogich",
-      "published": "2026-11-18T00:00",
-      "source": "rybnik.eu",
-      "category": "Komunikaty",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "7679b402b7e2125fb0186238a38ea499cf4f40eb",
-      "title": "„Geo Przestrzeń Młodych” - miejsce, w którym odkrywanie świata staje się prawdziwą przygodą!",
-      "summary": "W Zespole Szkół nr 6 w Rybniku-Boguszowicach 17 listopada oficjalnie otwarto Zieloną Pracownię „Geo Przestrzeń Młodych”, która powstała dzięki wsparciu Wojewódzkiego Funduszu Ochrony Środowiska i Gospodarki Wodnej, Miasta Rybnika oraz zaangażowaniu społeczności szkolnej.",
-      "link": "https://www.rybnik.eu/dla-mieszkancow/aktualnosci/aktualnosc/geo-przestrzen-mlodych-miejsce-w-ktorym-odkrywanie-swiata-staje-sie-prawdziwa-przygoda",
-      "published": "2026-11-18T00:00",
-      "source": "rybnik.eu",
-      "category": "Komunikaty",
-      "priority": "NORMAL"
+      "id": "e968aafb2618ce9196557fe4b27539cd97484ffb",
+      "title": "Woda w części Suminy niezdatna do spożycia z powodu bakterii grupy coli. Uruchomiono punkty poboru wody",
+      "summary": "Państwowy Powiatowy Inspektor Sanitarny w Rybniku wydał pilny komunikat dotyczący jakości wody w budynku wielorodzinnym przy ulicy Dworcowej w Suminie. W związku z wykryciem bakterii grupy coli woda z kranu nie nadaje się do picia ani do celów sanitarno-higienicznych. Urząd Gminy Lyski zorganizował…",
+      "link": "https://www.rybnik.com.pl/wiadomosci,woda-w-czesci-suminy-niezdatna-do-spozycia-z-powodu-bakterii-grupy-coli-uruchomiono-punkty-poboru-wody,wia5-3266-66789.html",
+      "published": "2026-11-19T08:30",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "ALERT"
     },
     {
       "id": "imgw-9e688eea1ca525c9b1da152662b76dbad93398fb",
@@ -1156,6 +1146,16 @@
       "published": "2026-11-17T10:01",
       "source": "IMGW",
       "category": "Ostrzeżenia",
+      "priority": "ALERT"
+    },
+    {
+      "id": "db0dcd5b70356afc6df8d155ae18ca447c0de068",
+      "title": "Pilne komunikaty GIS! Pleśń w popularnej wodzie mineralnej i ryzyko szkła w puddingu proteinowym",
+      "summary": "Główny Inspektorat Sanitarny wydał dwa ważne ostrzeżenia publiczne dotyczące bezpieczeństwa żywności. Ze sklepów w trybie pilnym znikają konkretne partie popularnej wody mineralnej oraz deseru białkowego. Zobacz, na jakie numery partii należy zwrócić uwagę i jak zachować się, jeśli masz te produkty…",
+      "link": "https://www.rybnik.com.pl/wiadomosci,pilne-komunikaty-gis-plesn-w-popularnej-wodzie-mineralnej-i-ryzyko-szkla-w-puddingu-proteinowym,wia5-3266-66726.html",
+      "published": "2026-11-13T08:00",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
       "priority": "ALERT"
     },
     {
@@ -1207,13 +1207,6 @@
       "source": "tuRybnik.pl",
       "category": "Poradniki",
       "priority": "NORMAL"
-    }
-  ],
-  "degraded": [
-    {
-      "source": "rybnik.com.pl",
-      "via": "google_news",
-      "error": "403 Client Error: Forbidden for url: https://www.rybnik.com.pl/feed,feed0.html"
     }
   ]
 }
