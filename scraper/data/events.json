@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:56:09",
+  "generated_at": "2026-12-16T17:09:22",
   "sources": [
     "DK Boguszowice",
     "DK Chwałowice",
@@ -7,7 +7,7 @@
     "biletyna.pl",
     "iRybnik"
   ],
-  "count": 145,
+  "count": 144,
   "failures": [
     {
       "source": "DK Niedobczyce",
@@ -15,28 +15,6 @@
     }
   ],
   "events": [
-    {
-      "id": "bilnya-galeria-sztuki-rzeczna-202612160900",
-      "title": "Galeria Sztuki Rzeczna",
-      "category": "Wystawa",
-      "start": "2026-12-16T09:00",
-      "end": "2026-12-16T10:30",
-      "venue": "Galeria Sztuki \"Rzeczna\", Rzeczna 1",
-      "description": null,
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/wystawa/Galeria-Sztuki-Rzeczna?eid=726899#opis"
-    },
-    {
-      "id": "iryb-podroze-po-kulturze-spotkanie-autorskie-przy-kawie-z-markiem",
-      "title": "Podróże po kulturze. Spotkanie autorskie przy kawie z Markiem Żyłą w Rybniku",
-      "category": "Warsztaty",
-      "start": "2026-12-16T10:00",
-      "end": null,
-      "venue": "Teatr Ziemi Rybnickiej",
-      "description": "16 grudnia 2026 roku w Galerii Sztuki Rzeczna w Rybniku odbędzie się spotkanie autorskie przy kawie z Markiem Żyłą w ramach cyklu „Podróże po kulturze”. Wydarzenie rozpocznie się o godz. 10:00 i będzie poświęcone działalności rybnickiego lalkarza, scenarzysty oraz reżysera. Wstęp jest wolny. Więcej lokalnych informacji z Rybnika jest na irybnik.pl . Sprawdź też, co dzieje się w najbliższych dniach – wydarzenia i imprezy zbieramy na irybnik.pl/wydarzenie . Spotkanie będzie poświęcone Markowi Żyle, rybnickiemu lalkarzowi, scenarzyście i reżyserowi oraz twórcy Teatru Lalek. Od 2016 roku przygotował kilkanaście spektakli indywidualnych i kilka realizowanych z innymi artystami. Przedstawienia były prezentowane kilkaset razy w Polsce, także podczas festiwali ogólnopolskich i międzynarodowych. Z Teatrem Ziemi Rybnickiej Żyła stworzył trzy spektakle: „Opowieść Wigilijną” z 2021 roku, „Alicję w Krainie Czarów” z 2022 roku oraz „Dziadka do Orzechów” z 2024 roku. Obejrzało je kilka tysięcy widzów, a przedstawienia zapoczątkowały własny repertuar rybnickiego teatru.",
-      "sourceName": "iRybnik",
-      "sourceUrl": "https://irybnik.pl/wydarzenie/podroze-po-kulturze-spotkanie-autorskie-przy-kawie-z-markiem-zyla-w-rybniku"
-    },
     {
       "id": "iryb-przystan-swiatecznej-magii-kiermasz-i-wstepy-bozonarodzeniow",
       "title": "Przystań Świątecznej Magii - kiermasz i wstępy bożonarodzeniowe w SP10",
@@ -1009,7 +987,7 @@
       "id": "tzr-godej-do-mie-rybnicka-premiera-filmu-w-rezyserii-roberta-talarczyka",
       "title": "\"Godej do mie\". Rybnicka premiera filmu w reżyserii Roberta Talarczyka",
       "category": "Film",
-      "start": "2027-01-19T18:00",
+      "start": "2027-01-19T19:00",
       "end": "2027-01-19T20:30",
       "venue": "Teatr Ziemi Rybnickiej",
       "description": "„Godej do mie” to intymny dramat psychologiczny, opowiadający o małżeństwie mierzącym się z traumą po stracie dziecka. Podczas gdy Agnieszka zamyka się w sobie, Darek wraca do śląskich korzeni. Próbuje odnaleźć w nich tożsamość, by zbudować siebie na nowo i tym samym uratować relację z żoną. Śląsk jest tutaj równorzędnym bohaterem opowieści – z całą swoją specyfiką, odrębnością i językiem. Tytułowe „GODANIE” symbolizuje głęboką potrzebę porozumienia oraz bliskości. Tragedia prowadzi bohaterów przez bolesny proces konfrontacji z własnym egoizmem, stawiając jednocześnie pytanie, czy ból może stać się szansą na odrodzenie związku. To poruszająca opowieść o godzeniu się z losem, powrocie do korzeni oraz próbie odnalezienia nowego, emocjonalnego języka, na którym małżonkowie mogliby na nowo oprzeć swoje życie.",
@@ -1490,11 +1468,22 @@
       "sourceUrl": "https://biletyna.pl/film/Sekrety-i-klamstwa?eid=729637#opis"
     },
     {
+      "id": "bilnya-sztywny-pal-azji-202702262000",
+      "title": "Sztywny Pal Azji",
+      "category": "Koncert",
+      "start": "2027-02-26T20:00",
+      "end": "2027-02-26T21:30",
+      "venue": "Klub Odyseja, Raciborska 9",
+      "description": "🎤 Koncert legendarnej grupy Sztywny Pal Azji - nie przegap tego niezapomnianego wydarzenia muzycznego! Kup bilet już teraz! 🎶🎸.",
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/koncert/Sztywny-Pal-Azji?eid=722959#opis"
+    },
+    {
       "id": "tzr-rubinowe-gody",
       "title": "Rubinowe Gody",
       "category": "Spektakl",
       "start": "2027-02-27T17:00",
-      "end": null,
+      "end": "2027-02-27T18:30",
       "venue": "Teatr Ziemi Rybnickiej",
       "description": "informujemy, że spektakl „Rubinowe Gody”, zaplanowany na 12 grudnia 2026 r., został przeniesiony na 27 lutego 2027 r. Miejsce oraz godzina wydarzenia pozostają bez zmian. Wszystkie bilety zakupione na pierwotny termin zachowują ważność i nie wymagają wymiany. Przepraszamy za wszelkie niedogodności związane ze zmianą terminu i dziękujemy za Państwa wyrozumiałość Agencja Brussa",
       "sourceName": "TZR",
