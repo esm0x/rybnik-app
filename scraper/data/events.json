@@ -1,34 +1,20 @@
 {
-  "generated_at": "2026-12-17T05:46:52",
+  "generated_at": "2026-12-17T12:57:20",
   "sources": [
     "DK Boguszowice",
     "DK Chwałowice",
     "TZR",
+    "biletyna.pl",
     "iRybnik"
   ],
-  "count": 115,
+  "count": 133,
   "failures": [
-    {
-      "source": "biletyna.pl",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://biletyna.pl/Rybnik"
-    },
     {
       "source": "DK Niedobczyce",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://dkniedobczyce.pl/terminarz/"
     }
   ],
   "events": [
-    {
-      "id": "iryb-wystawa-rybnik-miasto-z-piernika",
-      "title": "WYSTAWA | Rybnik. Miasto z piernika",
-      "category": "Wystawa",
-      "start": "2026-12-17T09:00",
-      "end": null,
-      "venue": "Rybnik",
-      "description": "W Edukatorium Juliusz w Rybniku odbędzie się wystawa prac konkursowych uczniów Branżowej Szkoły I Stopnia Izby Rzemieślniczej w Rybniku. Ekspozycja będzie prezentowana od 17 grudnia 2026 roku do 10 stycznia 2027 roku, a w dniu otwarcia zaplanowano rozstrzygnięcie konkursu i wręczenie nagród. Główną atrakcją będą miniatury rybnickich budynków, ulic i placów wykonane z piernikowego ciasta. Najświeższe wiadomości z Rybnika czekają na stronie głównej irybnik.pl , a koncerty, spotkania i imprezy na najbliższe dni – w kalendarzu wydarzeń . Ekspozycja prezentuje prace przygotowane w ramach szkolnego konkursu cukierniczego Branżowej Szkoły I Stopnia Izby Rzemieślniczej w Rybniku. Młodzi cukiernicy odtworzyli w pierniku wybrane elementy zabytkowej i współczesnej architektury miasta, w tym budynki, fragmenty ulic oraz place. Przygotowanie miniatur łączyło naukę rzemiosła z pracą twórczą. Uczestnicy dokumentowali wybrane obiekty, wykonywali szkice i poznawali ich architektoniczny charakter.",
-      "sourceName": "iRybnik",
-      "sourceUrl": "https://irybnik.pl/wydarzenie/wystawa-rybnik-miasto-z-piernika"
-    },
     {
       "id": "iryb-kreatywne-czwartki-w-bezpieczniku-w-rybniku",
       "title": "kreatywne czwARTki w bezpieczniku w Rybniku",
@@ -61,6 +47,17 @@
       "description": "Giełda płyt winylowych i CD odbędzie się w Rybnik Plaza od 18 do 20 grudnia. Wydarzenie jest skierowane do miłośników muzyki i kolekcjonerów. Na stoiskach będzie można znaleźć winyle, płyty CD i kasety. Giełda potrwa trzy dni: od piątku do niedzieli. Giełda płyt winylowych i CD / Rybnik Plaza — 27 marca Najświeższe wiadomości z Rybnika czekają na stronie głównej irybnik.pl , a koncerty, spotkania i imprezy na najbliższe dni – w kalendarzu wydarzeń . W Rybnik Plaza będzie można przeglądać stoiska z płytami winylowymi, CD i kasetami. Wydarzenie ma być okazją do spotkania osób zainteresowanych muzyką i poszukiwania muzycznych prezentów na święta.",
       "sourceName": "iRybnik",
       "sourceUrl": "https://irybnik.pl/wydarzenie/gielda-plyt-winylowych-i-cd-rybnik-plaza"
+    },
+    {
+      "id": "bilnya-galeria-sztuki-rzeczna-202612181100",
+      "title": "Galeria Sztuki Rzeczna",
+      "category": "Wystawa",
+      "start": "2026-12-18T11:00",
+      "end": "2026-12-18T12:30",
+      "venue": "Galeria Sztuki \"Rzeczna\", Rzeczna 1",
+      "description": null,
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/wystawa/Galeria-Sztuki-Rzeczna?eid=726901#opis"
     },
     {
       "id": "dk-bog-11145-ogolnopolski-konkurs-plastyczny-moj-przyjaciel-wyobraznia",
@@ -140,6 +137,17 @@
       "sourceUrl": "https://dkboguszowice.pl/wydarzenie/poranek-z-zefirkiem-kultowy-sam-w-wielkim-miescie/"
     },
     {
+      "id": "bilnya-galeria-sztuki-rzeczna-202612191100",
+      "title": "Galeria Sztuki Rzeczna",
+      "category": "Wystawa",
+      "start": "2026-12-19T11:00",
+      "end": "2026-12-19T12:30",
+      "venue": "Galeria Sztuki \"Rzeczna\", Rzeczna 1",
+      "description": null,
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/wystawa/Galeria-Sztuki-Rzeczna?eid=726902#opis"
+    },
+    {
       "id": "iryb-warsztaty-godne-swieta-w-rybniku-o-slaskich-tradycjach-bozon",
       "title": "Warsztaty „Godne święta” w Rybniku o śląskich tradycjach bożonarodzeniowych",
       "category": "Warsztaty",
@@ -162,15 +170,37 @@
       "sourceUrl": "https://irybnik.pl/wydarzenie/rybnik-turniej-mtg-cube-draft"
     },
     {
+      "id": "bilnya-rodzinne-soboty-w-rzecznej-202612191130",
+      "title": "Rodzinne soboty w Rzecznej",
+      "category": "DlaDzieci",
+      "start": "2026-12-19T11:30",
+      "end": "2026-12-19T13:00",
+      "venue": "Galeria Sztuki \"Rzeczna\", Rzeczna 1",
+      "description": null,
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/inne/Rodzinne-soboty-w-Rzecznej?eid=726910#opis"
+    },
+    {
       "id": "iryb-targi-terrarystyczne-exoticarium-rybnik-2026",
       "title": "Targi Terrarystyczne Exoticarium - Rybnik 2026",
       "category": "Impreza",
       "start": "2026-12-19T12:00",
-      "end": null,
+      "end": "2026-12-19T13:30",
       "venue": "Sala widowiskowa Fundacji Elektrowni Rybnik",
       "description": "Targi Terrarystyczne Exoticarium odbędą się 19 grudnia 2026 roku w Fundacji Elektrowni Rybnik przy ul. Podmiejskiej 43. Wydarzenie jest skierowane do doświadczonych hodowców, osób rozpoczynających przygodę z terrarystyką oraz rodzin. W programie znajdą się spotkania z hodowcami, prezentacje węży, jaszczurek, żółwi i żab, a także roślin oraz akcesoriów do terrariów. Jedną z atrakcji będzie wystawa pająków. Więcej lokalnych informacji z Rybnika jest na irybnik.pl . Sprawdź też, co dzieje się w najbliższych dniach – wydarzenia i imprezy zbieramy na irybnik.pl/wydarzenie . Podczas targów w Rybniku będzie można spotkać hodowców z całej Polski i poznać różne gatunki zwierząt terraryjnych. Wśród zapowiedzianych zwierząt są węże, jaszczurki, żółwie i żaby. Na miejscu mają być również prezentowane rośliny i akcesoria do terrariów. Program obejmuje także wystawę pająków, poświęconą tym zwierzętom i ich życiu. Wydarzenie jest adresowane zarówno do osób z doświadczeniem w hodowli, jak i początkujących miłośników terrarystyki.",
       "sourceName": "iRybnik",
       "sourceUrl": "https://irybnik.pl/wydarzenie/targi-terrarystyczne-exoticarium-rybnik-2026"
+    },
+    {
+      "id": "bilnya-krolewna-sniezka-i-7-rybnickich-krasnoludkow-202612191300",
+      "title": "Królewna Śnieżka i 7 rybnickich krasnoludków",
+      "category": "Spektakl",
+      "start": "2026-12-19T13:00",
+      "end": "2026-12-19T14:30",
+      "venue": "Teatr Ziemi Rybnickiej, ul. Plac Teatralny im. Kazimierza Kutza 1",
+      "description": "Premiera „Królewny Śnieżki i 7 rybnickich krasnoludków” – lokalna bajka z gwiazdami Rybnika! 🎭.",
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/spektakl/Krolewna-Sniezka-i-7-rybnickich-krasnoludkow?eid=722203#opis"
     },
     {
       "id": "iryb-domek-piernikowy-wlasnej-roboty-w-rybniku",
@@ -226,6 +256,17 @@
       "description": "Szczodre Gody. Spotkanie astronomiczne w Kopalni Ignacy odbędzie się 19 grudnia 2026 roku o godz. 17:30 w Zabytkowej Kopalni Ignacy w Rybniku. Wydarzenie jest skierowane do rodzin z dziećmi, młodzieży i osób zainteresowanych astronomią. Uczestnicy poznają przyczyny zmian długości dnia i nocy oraz powstawania pór roku. Jeśli pogoda pozwoli, spotkanie obejmie także obserwację gwiazd na zewnątrz. Więcej lokalnych informacji z Rybnika jest na irybnik.pl . Sprawdź też, co dzieje się w najbliższych dniach – wydarzenia i imprezy zbieramy na irybnik.pl/wydarzenie . Spotkanie poprowadzi Grzegorz Przybyła . W programie znajdą się zagadnienia związane z ruchem Ziemi i zmianami zachodzącymi w ciągu roku. Uczestnicy porozmawiają o tym: Jeśli warunki pogodowe będą sprzyjające i niebo się rozpogodzi, uczestnicy wyjdą na zewnątrz, by obserwować gwiazdy podczas jednej z najdłuższych nocy w roku.",
       "sourceName": "iRybnik",
       "sourceUrl": "https://irybnik.pl/wydarzenie/szczodre-gody-spotkanie-astronomiczne-w-kopalni-ignacy"
+    },
+    {
+      "id": "bilnya-candle-live-music-koncert-przy-swiecach-202612191800",
+      "title": "Candle Live Music: Koncert przy świecach",
+      "category": "Koncert",
+      "start": "2026-12-19T18:00",
+      "end": "2026-12-19T19:30",
+      "venue": "Dom Kultury w Rybniku - Chwałowicach, ul. 1 Maja 91B",
+      "description": "✨ Koncert instrumentalny przy świecach to wyjątkowe muzyczne przeżycie, które łączy klasykę, jazz, pop i filmowe hity w magicznych aranżacjach 🎻🕯️W blasku świec czeka Cię intymna atmosfera i emocje, które zostają na długo..",
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/koncert/Candle-Live-Music-Koncert-przy-swiecach?eid=721984#opis"
     },
     {
       "id": "iryb-koncert-patriotyczny-forteca-i-pozytywka-w-rybniku",
@@ -305,6 +346,17 @@
       "sourceUrl": "https://irybnik.pl/wydarzenie/jingle-bass-w-fokus-pfk-sub-club"
     },
     {
+      "id": "bilnya-galeria-sztuki-rzeczna-202612201100",
+      "title": "Galeria Sztuki Rzeczna",
+      "category": "Wystawa",
+      "start": "2026-12-20T11:00",
+      "end": "2026-12-20T12:30",
+      "venue": "Galeria Sztuki \"Rzeczna\", Rzeczna 1",
+      "description": null,
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/wystawa/Galeria-Sztuki-Rzeczna?eid=726903#opis"
+    },
+    {
       "id": "tzr-najdrozszy-122026",
       "title": "Najdroższy",
       "category": "Spektakl",
@@ -314,6 +366,17 @@
       "description": "Zapraszamy na rozbrajający spektakl komediowy o cenie, jaką trzeba zapłacić za szaloną odmianę losu. Kto z nas byłby gotów sięgnąć po skrajności, aby poprawić swój status społeczny? Zaskakujące zwroty akcji i błyskotliwe dialogi i sprawią, że „Najdroższy” rozśmieszy Cię do łez! Poznaj historię największego pechowca i nieudacznika, który pewnego dnia postanawia odmienić swój los. Gdy w życiu bohatera przelała się czara goryczy, wpada na genialny pomysł i z dnia na dzień, jak za dotknięciem czarodziejskiej różdżki, odmienia swój los. Czy odnajdzie szczęście w tej uplecionej przez siebie złotej klatce, czy może los trzyma dla niego w zanadrzu coś jeszcze lepszego? Zapraszamy na zabawny i błyskotliwy wieczór z wyborną komedią w paryskim stylu. „Najdroższy” to wspaniała podróż przez absurdalne sytuacje i zakręcone losy bohatera, która bawi i wzrusza. Sprawdź repertuar i zarezerwuj bilety na ten spektakl komediowy.",
       "sourceName": "TZR",
       "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/najdrozszy-122026.html"
+    },
+    {
+      "id": "bilnya-najdrozszy-spektakl-komediowy-202612201500",
+      "title": "Najdroższy - spektakl komediowy",
+      "category": "Spektakl",
+      "start": "2026-12-20T15:00",
+      "end": "2026-12-20T16:30",
+      "venue": "Teatr Ziemi Rybnickiej, ul. Plac Teatralny im. Kazimierza Kutza 1",
+      "description": "🎭✨ \"Najdroższy\" to błyskotliwa komedia o pechowcu, który za wszelką cenę próbuje odmienić swój los! 😄 Absurdalne sytuacje, zaskakujące zwroty akcji i humor w paryskim stylu – baw się do łez! Sprawdź repertuar i zarezerwuj bilety już dziś! 🎟️❤️.",
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/spektakl/Najdrozszy?eid=707088#opis"
     },
     {
       "id": "dk-bog-11185-swiateczny-koncert-charytatywny-i-kiermasz-dla-tomka",
@@ -331,7 +394,7 @@
       "title": "Najlepsza owsianka na świecie",
       "category": "Film",
       "start": "2026-12-21T15:30",
-      "end": null,
+      "end": "2026-12-21T17:00",
       "venue": "Teatr Ziemi Rybnickiej",
       "description": "Raz w roku uczestnicy z całego świata zjeżdżają się do malowniczej wioski na północy Szkocji, by rywalizować o tytuł mistrza świata w... przyrządzaniu owsianki! W filmie dokumentalnym \"Najlepsza owsianka na świecie\" za zaciętą kulinarną rywalizacją kryje się ciepła i pełna humoru opowieść o ekscentrycznych mieszkańcach, żywej tradycji, lokalnym dziedzictwie i wspólnocie, której częścią chciałoby się zostać.",
       "sourceName": "TZR",
@@ -382,6 +445,17 @@
       "sourceUrl": "https://irybnik.pl/wydarzenie/zimowa-herbatka-za-rozmowe-o-miescie-w-rybniku"
     },
     {
+      "id": "bilnya-galeria-sztuki-rzeczna-202612221200",
+      "title": "Galeria Sztuki Rzeczna",
+      "category": "Wystawa",
+      "start": "2026-12-22T12:00",
+      "end": "2026-12-22T13:30",
+      "venue": "Galeria Sztuki \"Rzeczna\", Rzeczna 1",
+      "description": null,
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/wystawa/Galeria-Sztuki-Rzeczna?eid=726904#opis"
+    },
+    {
       "id": "iryb-oprowadzanie-kuratorskie-apolonii-dwurnik-po-wystawie-autopo",
       "title": "Oprowadzanie kuratorskie Apolonii Dwurnik po wystawie „Autoportret, portret” w Rybniku",
       "category": "Wystawa",
@@ -426,11 +500,22 @@
       "sourceUrl": "https://irybnik.pl/wydarzenie/przybiezeli-do-fejsa-i-dzien-swiat-w-f2f-w-rybniku"
     },
     {
+      "id": "bilnya-galeria-sztuki-rzeczna-202612271100",
+      "title": "Galeria Sztuki Rzeczna",
+      "category": "Wystawa",
+      "start": "2026-12-27T11:00",
+      "end": "2026-12-27T12:30",
+      "venue": "Galeria Sztuki \"Rzeczna\", Rzeczna 1",
+      "description": null,
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/wystawa/Galeria-Sztuki-Rzeczna?eid=726905#opis"
+    },
+    {
       "id": "tzr-violetta-villas",
       "title": "Violetta Villas",
       "category": "Film",
       "start": "2026-12-28T15:30",
-      "end": null,
+      "end": "2026-12-28T17:00",
       "venue": "Teatr Ziemi Rybnickiej",
       "description": "Historia najsłynniejszej w historii polskiej divy muzycznej, którą talent i pasja wyniosły na największe sceny Paryża i Las Vegas, opowiedziana z perspektywy jej syna – mimowolnego świadka narodzin i upadku gwiazdy. Walcząc o miłość matki, przegrywa z jej uzależnieniem od wolności, kariery i leków. Paradoksalnie odrzucenie staje się jego ocaleniem.",
       "sourceName": "TZR",
@@ -459,15 +544,48 @@
       "sourceUrl": "https://irybnik.pl/wydarzenie/44-miedzynarodowy-turniej-szachowy-rybnik-2026-w-rybniku"
     },
     {
-      "id": "tzr-golo-i-wesolo-sylwester-w-teatrze",
-      "title": "Goło i wesoło. Sylwester w Teatrze",
-      "category": "Impreza",
+      "id": "bilnya-galeria-sztuki-rzeczna-202612290900",
+      "title": "Galeria Sztuki Rzeczna",
+      "category": "Wystawa",
+      "start": "2026-12-29T09:00",
+      "end": "2026-12-29T10:30",
+      "venue": "Galeria Sztuki \"Rzeczna\", Rzeczna 1",
+      "description": null,
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/wystawa/Galeria-Sztuki-Rzeczna?eid=726906#opis"
+    },
+    {
+      "id": "bilnya-galeria-sztuki-rzeczna-202612300900",
+      "title": "Galeria Sztuki Rzeczna",
+      "category": "Wystawa",
+      "start": "2026-12-30T09:00",
+      "end": "2026-12-30T10:30",
+      "venue": "Galeria Sztuki \"Rzeczna\", Rzeczna 1",
+      "description": null,
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/wystawa/Galeria-Sztuki-Rzeczna?eid=726907#opis"
+    },
+    {
+      "id": "bilnya-galeria-sztuki-rzeczna-202612310900",
+      "title": "Galeria Sztuki Rzeczna",
+      "category": "Wystawa",
+      "start": "2026-12-31T09:00",
+      "end": "2026-12-31T10:30",
+      "venue": "Galeria Sztuki \"Rzeczna\", Rzeczna 1",
+      "description": null,
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/wystawa/Galeria-Sztuki-Rzeczna?eid=726908#opis"
+    },
+    {
+      "id": "bilnya-golo-i-wesolo-202612311800",
+      "title": "Goło i Wesoło",
+      "category": "Spektakl",
       "start": "2026-12-31T18:00",
-      "end": "2026-12-31T21:30",
-      "venue": "Teatr Ziemi Rybnickiej",
-      "description": "Kto z nas nie marzył o wielkiej karierze gwiazdy filmu czy rock'n'rolla? Na prawie taki sam pomysł wpadła grupka przyjaciół, która postanowiła zostać... striptizerami. Jak im poszło? Dowiecie się w przezabawnym spektaklu Goło i wesoło. Jedno jest pewne - będzie gorąco!",
-      "sourceName": "TZR",
-      "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/golo-i-wesolo-sylwester-w-teatrze.html"
+      "end": "2026-12-31T20:30",
+      "venue": "Teatr Ziemi Rybnickiej, ul. Plac Teatralny im. Kazimierza Kutza 1",
+      "description": "🤔 Kto z nas nie marzył o wielkiej karierze gwiazdy filmu czy rock'n'rolla? 🎸 Na prawie taki sam pomysł wpadła grupka przyjaciół, która postanowiła zostać... striptizerami 🙊 Jak im poszło? Dowiecie się w przezabawnym spektaklu Goło i wesoło. Jedno jest pewne - będzie gorąco! 🔥.",
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/spektakl/Golo-i-Wesolo?eid=712049#opis"
     },
     {
       "id": "iryb-kulturalny-sylwester-z-bolsem-w-kulturalnym-clubie-witamy-no",
@@ -518,7 +636,7 @@
       "title": "Skrzypek na dachu - wersja filmowa!",
       "category": "Film",
       "start": "2027-01-03T16:00",
-      "end": null,
+      "end": "2027-01-03T19:15",
       "venue": "Teatr Ziemi Rybnickiej",
       "description": "Nagrodzona trzema Oscarami ekranizacja słynnego musicalu. Ubogi Tewje Mleczarz (Topol) mieszka wraz z żoną i trzema córkami w Anatewce, małej wiosce zagubionej gdzieś na rubieżach carskiej Rosji. Zdając sobie sprawę z nieuchronności nadchodzących przemian, Tewje wadzi się z Bogiem w takt sławnej piosenki \"Gdybym był bogaczem\"...",
       "sourceName": "TZR",
@@ -529,8 +647,8 @@
       "title": "A z nami kolęda...",
       "category": "Impreza",
       "start": "2027-01-06T18:00",
-      "end": null,
-      "venue": "Teatr Ziemi Rybnickiej",
+      "end": "2027-01-06T19:30",
+      "venue": "Klub Kultury Harcówka, ul. Zakątek 19",
       "description": "6 stycznia 2027 roku w Klubie Kultury Harcówka w Rybniku odbędzie się wspólne śpiewanie kolęd i pastorałek „A z nami kolęda…”. Wydarzenie jest skierowane do osób zainteresowanych polskimi i światowymi utworami bożonarodzeniowymi oraz wspólnym muzykowaniem. W programie znalazły się występy Rybnickiego Chóru Kameralnego „Autograph” i Zespołu Ligocianki i Przyjaciele, a także śpiewanie z udziałem solistów. Początek zaplanowano na godz. 18:00. Najświeższe wiadomości z Rybnika czekają na stronie głównej irybnik.pl , a koncerty, spotkania i imprezy na najbliższe dni – w kalendarzu wydarzeń . W Rybniku zabrzmią tradycyjne kolędy i pastorałki, w tym znane i mniej popularne utwory polskie oraz światowe. Wystąpi Rybnicki Chór Kameralny „Autograph” pod dyrekcją Joanny Glenc oraz Zespół Ligocianki i Przyjaciele , którym kieruje Jerzy Kleczka . Wspólne śpiewanie kolęd odbędzie się z udziałem Sabiny Olbrich-Szafraniec i Mieczysława Błaszczyka . Wykonawcom będą towarzyszyć Grażyna Griner na fortepianie, Adam Zając i Ewa Zając na skrzypcach oraz Adam Markwica na wiolonczeli. Wydarzenie odbędzie się w świątecznej scenografii, a na miejscu mają być dostępne pierniczki, kawa i herbata.",
       "sourceName": "iRybnik",
       "sourceUrl": "https://irybnik.pl/wydarzenie/a-z-nami-koleda"
@@ -591,6 +709,28 @@
       "sourceUrl": "https://irybnik.pl/wydarzenie/asany-i-tany-joga-i-improwizacja-taneczna-w-pracowni-z-wyboru"
     },
     {
+      "id": "iryb-dobrogranie-u-antoniczka-koncert-charytatywny-dla-pawla-reka",
+      "title": "Dobrogranie u Antoniczka – koncert charytatywny dla Pawła Reka",
+      "category": "Koncert",
+      "start": "2027-01-10T19:00",
+      "end": null,
+      "venue": "Rybnik",
+      "description": "Pierwsza edycja koncertu „Dobrogranie u Antoniczka” odbędzie się 10 stycznia 2027 roku o godz. 19:00 w Bazylice św. Antoniego w Rybniku. Wystąpią dzieci i młodzież ze szkół muzycznych Yamaha oraz rybnickich domów kultury. W wydarzenie włączą się także młodzi zawodnicy MKMŻ Rybki Rybnik, którzy będą wolontariuszami. Dochód z koncertu zostanie przeznaczony na wsparcie rehabilitacji 21-letniego rybniczanina Pawła Reka. Zbiórkę można wesprzeć również za pośrednictwem serwisu zrzutka.pl. Młodzi artyści zagrają dla Pawła. Dochód z koncertu wesprze jego rehabilitację Codziennie nowe informacje z Rybnika publikujemy na irybnik.pl . Planujesz wolny czas? Aktualne wydarzenia i imprezy znajdziesz zawsze na irybnik.pl/wydarzenie . Koncert połączy występy młodych wykonawców z działaniami na rzecz Pawła Reka. Dochód z wydarzenia wesprze rehabilitację 21-letniego rybniczanina. Zbiórkę można wesprzeć także przez serwis zrzutka.pl.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/dobrogranie-u-antoniczka-koncert-charytatywny-dla-pawla-reka"
+    },
+    {
+      "id": "bilnya-wiklinowy-maz-202701111530",
+      "title": "Wiklinowy mąż",
+      "category": "Film",
+      "start": "2027-01-11T15:30",
+      "end": "2027-01-11T17:15",
+      "venue": "Teatr Ziemi Rybnickiej, ul. Plac Teatralny im. Kazimierza Kutza 1",
+      "description": null,
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/film/Wiklinowy-maz?eid=729622#opis"
+    },
+    {
       "id": "iryb-przez-sciane-w-rybniku-pokaz-filmu-w-teatrze-ziemi-rybnickie",
       "title": "PRZEZ ŚCIANĘ w Rybniku – pokaz filmu w Teatrze Ziemi Rybnickiej",
       "category": "Film",
@@ -600,6 +740,17 @@
       "description": "Pokaz filmu „PRZEZ ŚCIANĘ” odbędzie się w poniedziałek 11 stycznia 2027 roku o godz. 19:00 w Sali Widowiskowej Teatru Ziemi Rybnickiej w Rybniku. Polska produkcja z 2026 roku w reżyserii Macieja Sobieszczańskiego trwa 120 minut. Jej akcja rozgrywa się w Warszawie w 1947 roku, gdzie Wiesławę Pajdak i Jerzego Śmiechowskiego dzieli ściana więziennych cel. Więcej aktualności z Rybnika znajdziesz na stronie głównej irybnik.pl , a wydarzenia i imprezy na najbliższe dni zawsze na irybnik.pl/wydarzenie . Akcja filmu rozgrywa się w Warszawie w 1947 roku. Wiesławę Pajdak i Jerzego Śmiechowskiego dzieli ściana więziennych cel. Wystukiwane alfabetem Morse’a wiadomości stają się początkiem ich znajomości. Film wyreżyserował Maciej Sobieszczański . To polska produkcja z 2026 roku , trwająca 120 minut .",
       "sourceName": "iRybnik",
       "sourceUrl": "https://irybnik.pl/wydarzenie/przez-sciane-w-rybniku-pokaz-filmu-w-teatrze-ziemi-rybnickiej"
+    },
+    {
+      "id": "bilnya-utrata-rownowagi-202701120815",
+      "title": "Utrata równowagi",
+      "category": "Film",
+      "start": "2027-01-12T08:15",
+      "end": "2027-01-12T09:45",
+      "venue": "Teatr Ziemi Rybnickiej, ul. Plac Teatralny im. Kazimierza Kutza 1",
+      "description": null,
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/film/Utrata-rownowagi?eid=721628#opis"
     },
     {
       "id": "iryb-rybnik-nie-popisuj-sie-stand-up",
@@ -617,7 +768,7 @@
       "title": "Orkiestra Księżniczek - Noworoczny Koncert Wiedeński",
       "category": "Koncert",
       "start": "2027-01-14T19:00",
-      "end": null,
+      "end": "2027-01-14T20:30",
       "venue": "Teatr Ziemi Rybnickiej",
       "description": "Tak rozpoczyna się Nowy Rok. Niepowtarzalny wieczór, najlepsze muzyczne widowisko, które pokochała publiczność z całego świata! Jedyna na świecie Orkiestra Księżniczek Światowy hit już w Polsce Ponad 1 000 000 sprzedanych biletów Noworoczny Koncert Wiedeński Orkiestry Księżniczek to wyjątkowe wydarzenie, które łączy ponadczasową muzykę, światowej klasy solistów, zachwycające choreografie, humor i spektakularną oprawę sceniczną. Rozpocznij Nowy Rok koncertem, który pozostaje w pamięci na długo. To nie jest zwykły koncert. To muzyczne widowisko, które od lat zachwyca publiczność w całej Polsce i sprawia, że Nowy Rok zaczyna się naprawdę wyjątkowo. Jeżeli będzie to Twoje pierwsze spotkanie z Orkiestrą Księżniczek, przygotuj się na wieczór pełen emocji, wzruszeń i niezapomnianych chwil. Jeżeli byłeś już z nami wcześniej, wiesz, że Noworoczny Koncert Wiedeński to wydarzenie, którego po prostu nie można przegapić. To właśnie pierwsza część, od której rozpoczyna się muzyczny świat Orkiestry Księżniczek. Nie czekaj! Najlepsze miejsca znikają jako pierwsze.",
       "sourceName": "TZR",
@@ -672,7 +823,7 @@
       "title": "Rybnik – Igor Kwiatkowski – Introwertyk",
       "category": "Impreza",
       "start": "2027-01-16T18:00",
-      "end": null,
+      "end": "2027-01-16T19:30",
       "venue": "Teatr Ziemi Rybnickiej",
       "description": "16 stycznia 2027 roku w Teatrze Ziemi Rybnickiej Igor Kwiatkowski zaprezentuje swój trzeci solowy program „Introwertyk”. Występ odbędzie się w godzinach 18:00–19:30 i będzie poświęcony między innymi codziennym absurdom, introwertyzmowi oraz doświadczeniom komika. W programie znajdą się także historie o pracy w telewizji, życiu rodzinnym, serwisach streamingowych i francuskiej muzyce. Najświeższe wiadomości z Rybnika czekają na stronie głównej irybnik.pl , a koncerty, spotkania i imprezy na najbliższe dni – w kalendarzu wydarzeń . W trzecim solowym programie Igor Kwiatkowski opowiada o tym, jak wygląda bycie introwertycznym komikiem. Porusza też temat swoich początków w telewizji oraz codziennych sytuacji, które bywają źródłem humoru i refleksji. Wśród wątków pojawiają się życie z żoną, randki, serwisy streamingowe i francuska muzyka. Kwiatkowski mówi między innymi o tym, co byłby w stanie zrobić dla żony i dlaczego nie płaci na randkach. Program dotyczy także tego, jak introwertyzm i codzienne wyzwania wpływają na postawy oraz zachowania.",
       "sourceName": "iRybnik",
@@ -690,37 +841,48 @@
       "sourceUrl": "https://irybnik.pl/wydarzenie/sandbreaker-mors-stupor-w-rybniku"
     },
     {
-      "id": "dk-chw-koncert-best-film-soundtracks-20270116",
-      "title": "Koncert \"Best Film Soundtracks\"",
+      "id": "bilnya-piano-best-covers-best-film-soundtracks-202701161900",
+      "title": "Piano Best Covers: Best Film Soundtracks",
       "category": "Koncert",
       "start": "2027-01-16T19:00",
-      "end": null,
-      "venue": "Dom Kultury Rybnik-Chwałowice",
-      "description": "Uwaga! Zmiana terminu koncertu! Nowa data: 16.01.2027 r. o 19:00. Organizatorem koncertu jest Alliance Art.",
-      "sourceName": "DK Chwałowice",
-      "sourceUrl": "https://www.dkchwalowice.pl/?news=51977"
+      "end": "2027-01-16T20:30",
+      "venue": "Dom Kultury w Rybniku - Chwałowicach, ul. 1 Maja 91B",
+      "description": "🎬 Najpiękniejsza muzyka filmowa w wyjątkowym wydaniu! Dombrova Piano Duo zagra na fortepianach kultowe melodie Zimmera, Williamsa, Morricone i innych mistrzów. 🎹✨ Zanurz się w świecie kina i wielkich emocji!.",
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/koncert/Piano-Best-Covers-Best-Film-Soundtracks-Candles?eid=696728#opis"
+    },
+    {
+      "id": "bilnya-festiwal-ezoteryki-i-rozwoju-osobistego-ezofest-202701171000",
+      "title": "Festiwal Ezoteryki i Rozwoju Osobistego EzoFest",
+      "category": "Festiwal",
+      "start": "2027-01-17T10:00",
+      "end": "2027-01-17T11:30",
+      "venue": "Fundacja Elektrowni Rybnik, ul. Podmiejska 43",
+      "description": null,
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/festiwal/Festiwal-Ezoteryki-i-Rozwoju-Osobistego-EzoFest?eid=730018#opis"
     },
     {
       "id": "iryb-gielda-bizuterii-mineralow-i-skamienialosci-rybnik",
       "title": "Giełda Biżuterii, Minerałów i Skamieniałości / Rybnik",
       "category": "Impreza",
       "start": "2027-01-17T10:00",
-      "end": null,
+      "end": "2027-01-17T11:30",
       "venue": "Sala widowiskowa Fundacji Elektrowni Rybnik",
       "description": "Giełda Biżuterii, Minerałów i Skamieniałości odbędzie się 17 stycznia 2027 roku w Fundacji Elektrowni Rybnik. Wydarzenie jest skierowane do miłośników geologii i biżuterii, a także rodzin z dziećmi. W programie znajdą się minerały, kamienie szlachetne, meteoryty, skamieniałości oraz ręcznie wykonywana biżuteria. Giełda będzie otwarta w godzinach 10:00–18:00. Codziennie nowe informacje z Rybnika publikujemy na irybnik.pl . Planujesz wolny czas? Aktualne wydarzenia i imprezy znajdziesz zawsze na irybnik.pl/wydarzenie . W Rybniku będzie można obejrzeć minerały, kamienie szlachetne, okazy geologiczne, meteoryty i skamieniałości. Wydarzenie obejmie także prezentację biżuterii, w tym ręcznie wykonywanych ozdób i autorskich projektów. Giełda ma być również okazją do spotkań z osobami dzielącymi się wiedzą o minerałach i świecie natury. Wydarzenie jest adresowane także do rodzin z dziećmi.",
       "sourceName": "iRybnik",
       "sourceUrl": "https://irybnik.pl/wydarzenie/gielda-bizuterii-mineralow-i-skamienialosci-rybnik"
     },
     {
-      "id": "tzr-zakonnice-w-przebraniu",
+      "id": "bilnya-zakonnice-w-przebraniu-202701171530",
       "title": "Zakonnice w przebraniu",
       "category": "Spektakl",
       "start": "2027-01-17T15:30",
-      "end": "2027-01-17T18:30",
-      "venue": "Teatr Ziemi Rybnickiej",
-      "description": "„Zakonnice w przebraniu” org. tytuł: \"Drinking habbits\" autorstwa Toma Smitha to pełna energii i błyskotliwego humoru farsa, która wciąga widza w świat sekretów, nieporozumień i komicznych zbiegów okoliczności.",
-      "sourceName": "TZR",
-      "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/zakonnice-w-przebraniu.html"
+      "end": "2027-01-17T17:00",
+      "venue": "Teatr Ziemi Rybnickiej, ul. Plac Teatralny im. Kazimierza Kutza 1",
+      "description": "🤣🍷 Sekrety klasztoru, lawina pomyłek i humor, który nie zwalnia ani na chwilę! \"Zakonnice w przebraniu\" to zwariowana komedia pełna przebieranek, nieoczekiwanych zwrotów akcji i doskonałej zabawy. 🎭 Nie przegap tego teatralnego hitu!.",
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/spektakl/Zakonnice-w-przebraniu?eid=720309#opis"
     },
     {
       "id": "iryb-polkolonie-zimowe-2027-w-rybniku",
@@ -767,6 +929,17 @@
       "sourceUrl": "https://dkboguszowice.pl/wydarzenie/zimowy-poranek-z-zefirkiem-wielki-pies-i-jeszcze-wieksze-zamieszanie/"
     },
     {
+      "id": "bilnya-ojczyzna-rezyseria-pawel-pawlikowski-francja-niemcy-polska-w-202701181530",
+      "title": "„Ojczyzna” | reżyseria: Paweł Pawlikowski | Francja, Niemcy, Polska, Włochy 2026",
+      "category": "Film",
+      "start": "2027-01-18T15:30",
+      "end": "2027-01-18T16:52",
+      "venue": "Teatr Ziemi Rybnickiej, ul. Plac Teatralny im. Kazimierza Kutza 1",
+      "description": null,
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/film/Ojczyzna-rezyseria-Pawel-Pawlikowski-Francja-Niemcy-Polska-Wlochy-2026?eid=729623#opis"
+    },
+    {
       "id": "iryb-natura-milosci-w-rybniku",
       "title": "NATURA MIŁOŚCI w Rybniku",
       "category": "Impreza",
@@ -782,18 +955,29 @@
       "title": "\"Godej do mie\". Rybnicka premiera filmu w reżyserii Roberta Talarczyka",
       "category": "Film",
       "start": "2027-01-19T19:00",
-      "end": null,
+      "end": "2027-01-19T20:30",
       "venue": "Teatr Ziemi Rybnickiej",
       "description": "„Godej do mie” to intymny dramat psychologiczny, opowiadający o małżeństwie mierzącym się z traumą po stracie dziecka. Podczas gdy Agnieszka zamyka się w sobie, Darek wraca do śląskich korzeni. Próbuje odnaleźć w nich tożsamość, by zbudować siebie na nowo i tym samym uratować relację z żoną. Śląsk jest tutaj równorzędnym bohaterem opowieści – z całą swoją specyfiką, odrębnością i językiem. Tytułowe „GODANIE” symbolizuje głęboką potrzebę porozumienia oraz bliskości. Tragedia prowadzi bohaterów przez bolesny proces konfrontacji z własnym egoizmem, stawiając jednocześnie pytanie, czy ból może stać się szansą na odrodzenie związku. To poruszająca opowieść o godzeniu się z losem, powrocie do korzeni oraz próbie odnalezienia nowego, emocjonalnego języka, na którym małżonkowie mogliby na nowo oprzeć swoje życie.",
       "sourceName": "TZR",
       "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/godej-do-mie-rybnicka-premiera-filmu-w-rezyserii-roberta-talarczyka.html"
     },
     {
+      "id": "bilnya-pawel-chalupka-nowy-program-zycie-jest-nobelon-202701201900",
+      "title": "Paweł Chałupka - nowy program: Życie jest nobelon",
+      "category": "Kabaret",
+      "start": "2027-01-20T19:00",
+      "end": "2027-01-20T20:30",
+      "venue": "Dom Kultury w Rybniku - Chwałowicach, ul. 1 Maja 91B",
+      "description": "🎤 Paweł Chałupka wraca z nowym programem \"Życie jest nobelon\"! Czeka Cię jazda bez trzymanki przez polską codzienność – absurdalną, szczerą i piekielnie zabawną. Nie przegap tej stand-upowej petardy! 🤯😂.",
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/stand-up/Pawel-Chalupka/Zycie-jest-nobelon?eid=723777#opis"
+    },
+    {
       "id": "tzr-ballady-rockowe-przy-swiecach-polskie-legendy-najwazniejsze-utwory-polskiego-rocka-w-jednym-koncercie",
       "title": "Ballady Rockowe przy Świecach: Polskie Legendy. Najważniejsze utwory polskiego rocka w jednym koncercie",
       "category": "Koncert",
       "start": "2027-01-21T19:30",
-      "end": null,
+      "end": "2027-01-21T21:00",
       "venue": "Teatr Ziemi Rybnickiej",
       "description": "„Ballady Rockowe przy Świecach” to cykl kameralnych koncertów przy blasku świec, który zdobył uznanie publiczności dzięki swojej wyjątkowej atmosferze i brzmieniu na żywo. Projekt zachwycił już ponad 70 000 widzów podczas ponad 100 występów w ośmiu krajach, potwierdzając swoją popularność i uniwersalność formatu. W ramach tej serii kultowe rockowe ballady zyskują nowe, bardziej subtelne, akustyczne i emocjonalne oblicze, pozwalając odkryć ich głębię, lirykę i siłę na nowo. Projekt nieustannie się rozwija, otwierając kolejne muzyczne kierunki. Jednym z nich jest program poświęcony polskiemu rockowi – legendarnym utworom, które stały się symbolem całej epoki. Piosenki takich zespołów jak Dżem, Perfect, Lady Pank, Budka Suflera, Maanam i wielu innych zabrzmią w nowej, bardziej intymnej i poruszającej interpretacji. Delikatne światło świec podkreśli romantyzm i subtelność ballad polskiego rocka, zachowując jednocześnie ich siłę i energię, czyniąc ten wieczór naprawdę magicznym. Starannie dobrany repertuar koncertu „Ballady Rockowe przy Świecach” nie pozostawi obojętnym żadnego słuchacza. Głębia uczuć i emocji zawarta w każdej piosence poruszy najczulsze struny duszy – od miłości, szczęścia, inspiracji i nostalgii, po stratę, poszukiwanie sensu życia, samotność i wewnętrzne przeżycia. To doskonała okazja, aby oderwać się od miejskiego zgiełku, zanurzyć się w świecie legendarnego polskiego rocka i zapomnieć o codziennych troskach. Spędź ten wieczór z bliskimi i przyjaciółmi, delektując się wspomnieniami i tworząc nowe. Dlaczego warto wybrać się na koncert „Ballady Rockowe przy Świecach: Polskie Legendy”? Ponownie przeżyć najpiękniejsze momenty swojego życia Usłyszeć wyjątkowe aranżacje poruszających ballad polskiego rocka przy blasku świec. Spędzić ciepły wieczór w gronie najbliższych. Czy już wiesz, z kim chcesz przeżyć te niezapomniane emocje? Zaproś bliskich i spędźcie razem wyjątkowy wieczór! Pamiętaj, że liczba biletów jest ograniczona – im dłużej zwlekasz, tym szybciej znikają najlepsze miejsca.",
       "sourceName": "TZR",
@@ -1216,6 +1400,17 @@
       "description": "Chcecie zobaczyć Dowborów na żywo? Zapraszamy! Joanna Koroniewska i Maciej Dowbor. Razem. Na jednej scenie. Dwoje ludzi, którzy od lat udowadniają, że udane małżeństwo wcale nie musi polegać na tym, żeby zawsze się ze sobą zgadzać. Przydaje się za to dystans, poczucie humoru, refleks i czasem odpowiednio szybko włączona kamera. Znamy ich z telewizji, kina, teatru i mediów społecznościowych. Tym razem spotkamy się bez ekranu pomiędzy nami. Porozmawiamy o życiu w Polsce i Hiszpanii, rodzinie i wychowywaniu dzieci, małżeństwie z konkretnym przebiegiem, pracy razem i odpoczywaniu od siebie. Będzie też o Instagramie, popularności, hejcie i komentarzach ludzi, którzy czasem wiedzą o ich życiu zdecydowanie więcej niż oni sami. Zapytamy, ile prawdziwego życia mieści się w social mediach, co świadomie zostaje poza kadrem i czy Joanna i Maciej są dokładnie tacy sami, kiedy telefon przestaje nagrywać. A ponieważ tym razem nie będzie montażu, dubla ani możliwości wycięcia niewygodnego fragmentu, może być naprawdę interesująco. Dwa mikrofony. Jedno małżeństwo. Dwie wersje tej samej historii. Dzień Kobiet z Joanną Koroniewską i Maciejem Dowborem na żywo. Takie spotkania zdarzają się rzadko, dlatego tego dnia zapraszamy aż dwukrotnie: KUP BILET na godz. 19.00 Bilety w cenie 149 zł do nabycia również w kasie Domu Kultury w każdy wtorek i czwartek w godz. 11.00–19.00.",
       "sourceName": "DK Boguszowice",
       "sourceUrl": "https://dkboguszowice.pl/wydarzenie/dzien-kobiet-z-joanna-koroniewska-i-maciejem-dowborem-2/"
+    },
+    {
+      "id": "dk-bog-11280-filmowy-zefir-milosc-maniery-i-sztuka-swatania-bezplatny-seans",
+      "title": "Filmowy Zefir - Miłość, maniery i sztuka swatania | Bezpłatny seans",
+      "category": "Film",
+      "start": "2027-03-12T18:00",
+      "end": "2027-03-12T19:30",
+      "venue": "Dom Kultury Boguszowice",
+      "description": "Zapraszamy na bezpłatny seans filmowy, podczas którego przeniesiemy się na XIX-wieczną angielską prowincję, gdzie dobre maniery, życie towarzyskie i sprawy sercowe potrafią być źródłem wyjątkowo zabawnych komplikacji. Są bowiem ludzie, którzy doskonale wiedzą, kto do kogo pasuje. Przynajmniej tak im się wydaje… Piękna, inteligentna, zamożna i nieco rozpieszczona młoda dama ma dość nietypowe hobby – uwielbia swatać innych. Sama nie zamierza wychodzić za mąż, za to z ogromnym zaangażowaniem organizuje życie uczuciowe swoich znajomych. Niestety, jej misternie ułożone plany nie zawsze uwzględniają tak drobny szczegół jak… uczucia zainteresowanych. Na ekranie znakomita Anya Taylor-Joy w ekranizacji jednej z najpopularniejszych powieści Jane Austen. To niezwykle urokliwa komedia kostiumowa, pełna inteligentnego humoru, błyskotliwych dialogów, towarzyskich intryg i romantycznych perypetii. Zachwyca pięknymi kostiumami, malowniczymi angielskimi wnętrzami i subtelną ironią, z jaką przygląda się ludzkim słabościom. Bo choć od czasów Jane Austen minęło ponad 200 lat, w sprawach sercowych wciąż potrafimy sobie koncertowo komplikować życie! Miłośników dobrego kina, angielskiego humoru i romantycznych historii z charakterem zapraszamy na wyjątkowo elegancki wieczór w Kinie Zefir. Będzie dowcipnie, z wdziękiem i odrobiną towarzyskiego zamieszania. Wstęp wolny!",
+      "sourceName": "DK Boguszowice",
+      "sourceUrl": "https://dkboguszowice.pl/wydarzenie/filmowy-zefir-milosc-maniery-i-sztuka-swatania-bezplatny-seans/"
     },
     {
       "id": "dk-bog-11264-ekofest-wiosna-jarmark-zdrowej-zywnosci-i-produktow-naturalnych",
