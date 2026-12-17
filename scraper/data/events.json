@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:09:22",
+  "generated_at": "2026-12-17T00:00:58",
   "sources": [
     "DK Boguszowice",
     "DK Chwałowice",
@@ -7,7 +7,7 @@
     "biletyna.pl",
     "iRybnik"
   ],
-  "count": 144,
+  "count": 142,
   "failures": [
     {
       "source": "DK Niedobczyce",
@@ -15,28 +15,6 @@
     }
   ],
   "events": [
-    {
-      "id": "iryb-przystan-swiatecznej-magii-kiermasz-i-wstepy-bozonarodzeniow",
-      "title": "Przystań Świątecznej Magii - kiermasz i wstępy bożonarodzeniowe w SP10",
-      "category": "Impreza",
-      "start": "2026-12-16T15:00",
-      "end": null,
-      "venue": "Rybnik",
-      "description": "16 grudnia 2026 roku w Szkole Podstawowej z Oddziałami Mistrzostwa Sportowego nr 10 w Rybniku odbędzie się Przystań Świątecznej Magii. Wydarzenie potrwa od godz. 15:00 do 20:30. W programie znalazły się kiermasz bożonarodzeniowy oraz dwa przedstawienia przygotowane przez uczniów klas 1–3 i 4–8. Codziennie nowe informacje z Rybnika publikujemy na irybnik.pl . Planujesz wolny czas? Aktualne wydarzenia i imprezy znajdziesz zawsze na irybnik.pl/wydarzenie . W ramach wydarzenia odbędzie się kiermasz bożonarodzeniowy . Program obejmuje także dwa przedstawienia przygotowane przez uczniów rybnickiej SP10: Formularz wymaga JavaScriptu — napisz do nas na adres podany niżej.",
-      "sourceName": "iRybnik",
-      "sourceUrl": "https://irybnik.pl/wydarzenie/przystan-swiatecznej-magii-kiermasz-i-wstepy-bozonarodzeniowe-w-sp10"
-    },
-    {
-      "id": "iryb-zdolni-i-skromni-nowe-skecze-w-chwalowicach",
-      "title": "Zdolni i Skromni: nowe skecze w Chwałowicach",
-      "category": "Impreza",
-      "start": "2026-12-16T18:00",
-      "end": "2026-12-16T19:30",
-      "venue": "Dom Kultury Rybnik-Chwałowice",
-      "description": "Zdolni i Skromni przyjadą do Rybniku-Chwałowic, by sprawdzić premierowe skecze przed publicznością. To część przygotowań do dużego projektu telewizyjnego, więc można się spodziewać świeżych pomysłów, muzyki i sporej dawki scenicznego chaosu. 16 grudnia 2026 roku (środa), godz. 18:00 Dom Kultury w Rybniku-Chwałowicach Codziennie nowe informacje z Rybnika publikujemy na irybnik.pl . Planujesz wolny czas? Aktualne wydarzenia i imprezy znajdziesz zawsze na irybnik.pl/wydarzenie . Zanim kabaret zaprezentuje swój duży projekt telewizyjny, jego członkowie spędzą kilka dni w górskim domku, pracując nad nowym materiałem. Potem przyjdzie pora na sprawdzian przed żywą widownią — to już trzecie takie testy w tym roku.",
-      "sourceName": "iRybnik",
-      "sourceUrl": "https://irybnik.pl/wydarzenie/zdolni-i-skromni-nowe-skecze-w-chwalowicach"
-    },
     {
       "id": "bilnya-galeria-sztuki-rzeczna-202612170900",
       "title": "Galeria Sztuki Rzeczna",

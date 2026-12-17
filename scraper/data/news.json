@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:11:11",
+  "generated_at": "2026-12-17T00:02:14",
   "count": 120,
   "failures": [
     {
@@ -9,22 +9,112 @@
   ],
   "items": [
     {
+      "id": "a32e5a8d4a0bee89ffefa260e4e33d7e5e9e4107",
+      "title": "Ubezpieczenie OC i AC na Śląsku – na co zwrócić uwagę?",
+      "summary": "Codzienne dojazdy do pracy między Rybnikiem, Żorami a Jastrzębiem-Zdrojem wystawiają Twój samochód na ciągłe próby. Gęsty ruch na trasach łączących Wodzisław Śląski i Racibórz zwiększa ryzyko drobnej stłuczki lub parkingowej obcierki. Jednocześnie rosnące koszty utrzymania auta oraz drożejące…",
+      "link": "https://www.radio90.pl/ubezpieczenie-oc-i-ac-na-slasku-na-co-zwrocic-uwage.html",
+      "published": "2026-12-16T23:06",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "738e72ec83c8123e5b3a13c649427f6e0a961e38",
+      "title": "Rada miasta uchwaliła budżet dla Raciborza na 2027 rok. Według prezydenta - konserwatywny i realny, dla opozycji „mało ambitny”",
+      "summary": "Jacek Wojciechowicz podkreślał, że to pierwszy budżet, w którym zahamowano wzrost wydatków na oświatę, a na inwestycje Miasto wyda 70 mln zł. Radny Dariusz Polowy przyznał, że drży o ten budżet, bo nie ufa skarbnikowi. Dominik Konieczny nazwał budżet słabym, a Magdalena Kusy zauważyła, że…",
+      "link": "https://www.nowiny.pl/wiadomosci/252937-rada-miasta-uchwalila-budzet-dla-raciborza-na-2027-rok-wedlug-prezydenta-konserwatywny-i-realny-dla-opozycji-malo-ambitny.html",
+      "published": "2026-12-16T22:45",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "61bd3fdc0ab5a8c6b0d463d3f55955b68f6dc3e9",
+      "title": "Spór o lotnisko w Gotartowicach. Dwa aerokluby i ponad 41 hektarów miejskiego majątku",
+      "summary": "Z końcem grudnia wygasa umowa dzierżawy lotniska w Gotartowicach z Aeroklubem Rybnickiego Okręgu Węglowego. Miasto chce wydzierżawić teren innemu stowarzyszeniu. Sprawdziliśmy dokumenty i rozmawialiśmy z Ireneuszem Wilguckim, prezesem dotychczasowego aeroklubu.",
+      "link": "https://www.nowiny.pl/wiadomosci/252936-spor-o-lotnisko-w-gotartowicach-dwa-aerokluby-i-ponad-41-hektarow-miejskiego-majatku.html",
+      "published": "2026-12-16T21:52",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "30ac304795ba06d44bd2beaf9a9de608db1adad4",
+      "title": "Jak dobrać łóżko do sypialni na poddaszu, żeby skosy nie odbierały ci wygody",
+      "summary": "Sypialnia na poddaszu ma w sobie coś przytulnego, ale skosy potrafią mocno skomplikować ustawienie mebli. Kto choć raz uderzył głową w belkę, siadając rano na łóżku, wie, że w takim wnętrzu liczy się każdy centymetr. Dobra wiadomość jest taka, że wygodne, nawet wysokie łóżko zmieścisz pod dachem…",
+      "link": "https://www.nowiny.pl/wiadomosci/252927-jak-dobrac-lozko-do-sypialni-na-poddaszu-zeby-skosy-nie-odbieraly-ci-wygody.html",
+      "published": "2026-12-16T21:00",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "46fb8cbf661b54ebbd6127735d5a47cd934b84f3",
+      "title": "Policja zakończyła poszukiwania Piotra, który jechał z Gdańska do Rybnika",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQc0o5dlBQSXBCTkoyOENGdnctbXVINTBHNHBZNnZjLVQwTkJDN2tmc3V2bFJSTEtJbUNJR1FKMWVDVzhDZ3dMbmtRTmVSSTFmZEVTTm9hd0MyeWZFWlNfdWR2UngzS2RWVUE3WnY0cjBieG9IbDlBSEZPd25kRVhHTER1NVBEZ2gwSnZ3SW41VWtMeGtZUUhaX091UEI0Nkc1RlJPbVBwcHBER3BDT1czTHkxQkZEd1JycmlTbUc4UlVWRHNfYWtZWFBR?oc=5",
+      "published": "2026-12-16T20:42",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "eacb69d68a6b085d687cbf4cff26358cc2ec3525",
+      "title": "Zadaszone boisko w Jastrzębiu. Jest projekt i pozwolenie na budowę. Co dalej?",
+      "summary": "Czy w Jastrzębiu-Zdroju powstanie zadaszone boisko piłkarskie, na które od lat czekają młodzi zawodnicy? Tematem zainteresowała się Ewelina Auguścik, przewodnicząca Zarządu Osiedla Gwarków. W odpowiedzi na jej pismo Urząd Miasta poinformował, że zakończono już prace projektowe dotyczące zadaszenia…",
+      "link": "https://jastrzebieonline.pl/wiadomosci/252933-zadaszone-boisko-w-jastrzebiu-jest-projekt-i-pozwolenie-na-budowe-co-dalej.html",
+      "published": "2026-12-16T19:32",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "a230a0d7f2c74a1e457585e3b6cdc0e1449a1ecb",
+      "title": "Lodowisko na rynku w Rybniku do demontażu. Sprawa może trafić do sądu",
+      "summary": "Miało działać do 6 stycznia, ale zamknięto je po kilku dniach. Syntetyczne lodowisko na rybnickim rynku zostanie zdemontowane. Nierozstrzygnięta pozostaje kwestia zapłaty 90 tys. zł za jego wynajem.",
+      "link": "https://www.nowiny.pl/wiadomosci/252932-lodowisko-na-rynku-w-rybniku-do-demontazu-sprawa-moze-trafic-do-sadu.html",
+      "published": "2026-12-16T19:28",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "31a9b60540bc522fdae5a8bf88651d8fae138d2c",
+      "title": "Nowe harmonogramy wywozu śmieci w Rybniku na 2027 rok. Od stycznia zapłacimy więcej",
+      "summary": "Rybniczanie mogą już sprawdzić terminy odbioru odpadów na 2027 rok. Od stycznia miesięczna opłata za śmieci wzrośnie z 34 do 39 zł od osoby. To druga podwyżka w ciągu dwóch lat.",
+      "link": "https://www.nowiny.pl/wiadomosci/252931-nowe-harmonogramy-wywozu-smieci-w-rybniku-na-2027-rok-od-stycznia-zaplacimy-wiecej.html",
+      "published": "2026-12-16T18:59",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "d32b820f89df499d22987451f3752fe8b32b9c8d",
+      "title": "Prawie 1,9 mln zł na samochód i sprzęt dla strażaków z Niewiadomia",
+      "summary": "Dwa lata temu strażacy z Niewiadomia doczekali się własnej remizy. Teraz najmłodsza jednostka OSP w Rybniku ma otrzymać ciężki samochód ratowniczo-gaśniczy i wyposażenie warte łącznie prawie 1,9 mln zł.",
+      "link": "https://www.nowiny.pl/wiadomosci/252930-prawie-19-mln-zl-na-samochod-i-sprzet-dla-strazakow-z-niewiadomia.html",
+      "published": "2026-12-16T18:29",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "b423a85b781fea98036c4b216e8b48f7e306e336",
+      "title": "Pierwsze raty malejące a budżet na wykończenie mieszkania - SprawdzonyEkspert.pl podpowiada, jak zaplanować wydatki",
+      "summary": "Odbiór kluczy do nowego mieszkania to często początek kolejnych wydatków. Trzeba kupić podłogi, drzwi, wyposażenie łazienki i zamówić zabudowę kuchenną, a jednocześnie zacząć spłacać kredyt hipoteczny. W przypadku rat malejących największe obciążenie budżetu przypada na pierwsze miesiące spłaty…",
+      "link": "https://www.nowiny.pl/wiadomosci/252926-pierwsze-raty-malejace-a-budzet-na-wykonczenie-mieszkania-sprawdzonyekspertpl-podpowiada-jak-zaplanowac-wydatki.html",
+      "published": "2026-12-16T18:00",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
       "id": "35fe3be90c16ca5687a3c65b9235cb89c2ec535d",
       "title": "Policjant z Rybnika uratował życie ochroniarza w markecie. Ruszył z pomocą 51-latkowi, który przestał oddychać",
       "summary": "Był na zakupach z córką, kiedy zauważył leżącego przed sklepem mężczyznę. Okazało się, że 51-letni pracownik ochrony marketu przy Wodzisławskiej nie oddycha.",
       "link": "https://www.radio90.pl/policjant-z-rybnika-uratowal-zycie-ochroniarza-w-markecie-ruszyl-z-pomoca-51-latkowi-ktory-przestal-oddychac.html",
       "published": "2026-12-16T17:00",
       "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "9e5380682ad9bb5e5d292f5f28e9ab515a54f2c4",
-      "title": "Odwodnienie ul. Rudzkiej: jak inwestycja za 30 mln złotych wpłynie na codzienność Rybniczan?",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOemNSbTYwaUp2ckllM1g3MDlXMHQyeEdTMDdmazRfa2hfdXU5MS1hWDJlOURIQXhyZEpCTFlHbEw4RmpwcEFyWVZmc0N4MGFRamJuLXp2ZUs3OTRFZVBlMENxTUhNdjVrRWdTTzR5OHB6OG9FQU1INUdERjBJNVV4QWRuSXpVWGZwMnN3ZnlZWjIzMVVBaXc0XzVfWEZKYlBfRWlrQUlONHVkSkZqdDZRcFRQdXZMMGU1SnlMN0Y0Mkh1R1VHTy1rOVRmTmplOUk0bGhyRHBlV2Y0NFZGYTZyYQ?oc=5",
-      "published": "2026-12-16T17:00",
-      "source": "rybnik.com.pl",
       "category": "Wiadomości",
       "priority": "NORMAL"
     },
@@ -149,16 +239,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "a845951940e874d3f9df1f0ff7d947966303cf8d",
-      "title": "Firmowa poczta w Gmailu: od stycznia 2027 część firm musi zmienić sposób odbierania i wysyłania wiadomości",
-      "summary": "Jeśli czytasz firmową pocztę, np. biuro@salonania.pl, w zwykłym Gmailu na komputerze i z niego odpisujesz, od stycznia 2027 to przestanie działać. Google wycofuje dwie funkcje, na których opiera się takie ustawienie. Poniżej sprawdzisz w minutę, czy to Ciebie dotyczy i jak to zastąpić.",
-      "link": "https://www.nowiny.pl/wiadomosci/252924-firmowa-poczta-w-gmailu-od-stycznia-2027-czesc-firm-musi-zmienic-sposob-odbierania-i-wysylania-wiadomosci.html",
-      "published": "2026-12-16T13:05",
-      "source": "nowiny.pl",
-      "category": "Region",
-      "priority": "NORMAL"
-    },
-    {
       "id": "b9a884fdccffacdb2ae2886cc7a862d1489a2f40",
       "title": "Magistrat odpowiada na burzę wokół lotniska: „nie kończymy działalności Aeroklubu ROW, stawiamy na otwarcie dla mieszkańców”",
       "summary": "",
@@ -189,16 +269,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "067814cf79d154ed078090ca8e1b5e73ad0ffe65",
-      "title": "Czytanie nie boli. Bibliotekarka z Jastrzębia zachęca dzieci do czytania",
-      "summary": "Codzienna praca w bibliotece rzadko trafia na pierwsze strony gazet. Tym bardziej cieszy wiadomość, że działania prowadzone w Jastrzębiu-Zdroju zostały dostrzeżone na ogólnopolskim forum. Małgorzata Janecka, kierownik Wypożyczalni Literatury dla Dzieci w Miejskiej Bibliotece Publicznej, zdobyła…",
-      "link": "https://jastrzebieonline.pl/wiadomosci/252921-czytanie-nie-boli-bibliotekarka-z-jastrzebia-zacheca-dzieci-do-czytania.html",
-      "published": "2026-12-16T11:41",
-      "source": "nowiny.pl",
-      "category": "Region",
-      "priority": "NORMAL"
-    },
-    {
       "id": "f8432a4f77a106194c5d17e75a27eed55c2efa42",
       "title": "Można było z niego korzystać przez zaledwie kilka dni… Lodowisko na rynku w Rybniku zostanie rozebrane",
       "summary": "To już pewne. W tym roku nie pojeździmy na łyżwach na rybnickim rynku. Jedna z największych atrakcji jarmarku ma zostać rozebrana, bo zdaniem urzędników lodowisko nie jest takie jakie być powinno.",
@@ -206,16 +276,6 @@
       "published": "2026-12-16T11:15",
       "source": "Radio 90",
       "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "21988fe68d2a881fe033166a4e4973cfb53962a7",
-      "title": "Akcja ratunkowa przed sklepem przy Wodzisławskiej w Rybniku",
-      "summary": "Pracownik ochrony leżał przed jednym ze sklepów przy ul. Wodzisławskiej w Rybniku. Mężczyzna nie oddychał. Z pomocą ruszył policjant, który spędzał czas wolny z córką.",
-      "link": "https://www.nowiny.pl/wiadomosci/252920-akcja-ratunkowa-przed-sklepem-przy-wodzislawskiej-w-rybniku.html",
-      "published": "2026-12-16T11:01",
-      "source": "nowiny.pl",
-      "category": "Region",
       "priority": "NORMAL"
     },
     {
@@ -229,71 +289,21 @@
       "priority": "NORMAL"
     },
     {
-      "id": "a3fc92a2c3cfecdd964a7d759ece2832296973dc",
-      "title": "Wszechświat zadrży! OFF Festival 2027 Katowice ogłasza kolejnych artystów, których musisz zobaczyć na żywo",
-      "summary": "Najlepszy prezent pod choinkę nie istn...? To sprawdź to ogłoszenie: Bassvictim, Bleech 9:3, Russian Circles, My New Band Believe, DJ Ramon Sucesso i Knats meldują się na OFF-ie! Już teraz wszystkim fanom muzyki alternatywnej życzymy Wesołych Świąt, a w nowym, 2027 roku zapraszamy 6-8 sierpnia do…",
-      "link": "https://www.nowiny.pl/wiadomosci/252917-wszechswiat-zadrzy-off-festival-2027-katowice-oglasza-kolejnych-artystow-ktorych-musisz-zobaczyc-na-zywo.html",
-      "published": "2026-12-16T09:43",
-      "source": "nowiny.pl",
-      "category": "Region",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "77ff4646239795fe9abaa6d4155226eaca3b1aae",
-      "title": "Ponad 450 osób pobiegło dla Blanki. Tort wylicytowano za 4200 zł",
-      "summary": "Sportową rywalizację z pomocą 13-letniej Blance Trawnickiej połączyli uczestnicy VIII Cukierkowego Biegu i III Słodkiego Biegu w Jastrzębiu-Zdroju. Na starcie w Parku Zdrojowym stanęło ponad 450 osób.",
-      "link": "https://jastrzebieonline.pl/wiadomosci/252916-ponad-450-osob-pobieglo-dla-blanki-tort-wylicytowano-za-4200-zl.html",
-      "published": "2026-12-16T08:46",
-      "source": "nowiny.pl",
-      "category": "Region",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "f8ef9ddd5803700b0040e5319b733a241b4bff0b",
-      "title": "Uwaga! Zaginął 23-letni Piotr Przybyła. Ostatni ślad urywa się w Katowicach [Aktualizacja]",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPU1ZSZUk0YWFHbjBhbjlZdnJxZS1SNHFxYzNra0gwLUhVYl9OY0hEQklxcE9XdDhEa3Z6Y29tdHBPV2ViMGdaVkhPckluSy02c011RVRtem11VEgtT2pFZi1HaElnMGNBSDRJVUpkYVN6bUgzVGNnOE5lX3hrYWhOUE96S04xalU2c2ozaVRwenpUTWxqYnhFcGd0a0NFbGZjdk41UzQ5bXhVdG1rYzJaLUJVei1hYU9lbUc3WXhXUXlWSDZSaHNtNTJMS04zR1hmOTVYREpFQXN0OWdo?oc=5",
-      "published": "2026-12-16T08:44",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "3be6133e59dbb5ea7167eb37a6b2f3e7cfda07f6",
-      "title": "W gospodarstwie nie wszystko można przewidzieć. Wielu wypadkom można zapobiec",
-      "summary": "Kiedy Urszula i Krystian Kretkowie przejmowali gospodarstwo od rodziców, mieli około 40 krów. Dzisiaj mają ich cztery razy więcej, a w oborze pracuje pięć robotów. W 2023 roku zajęli drugie miejsce w wojewódzkim etapie konkursu „Bezpieczne Gospodarstwo Rolne”. Krystian pod względem zagrożeń…",
-      "link": "https://agronowiny.pl/wiadomosci/252914-w-gospodarstwie-nie-wszystko-mozna-przewidziec-wielu-wypadkom-mozna-zapobiec.html",
-      "published": "2026-12-16T08:44",
-      "source": "nowiny.pl",
-      "category": "Region",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "2116de986ea852b2ffa0489d20fefd2e246683b2",
-      "title": "W naszym regionie ubyło prawie 5 tys. pracujących. Jastrzębie-Zdrój, Rybnik i powiat wodzisławski na czele rankingu spadków",
-      "summary": "W żadnym z 36 powiatów województwa śląskiego nie wzrosła liczba pracujących mieszkańców. Szczególnie niekorzystnie sytuacja wygląda jednak w naszym regionie. Przeanalizowaliśmy dane Głównego Urzędu Statystycznego.",
-      "link": "https://www.nowiny.pl/wiadomosci/252915-w-naszym-regionie-ubylo-prawie-5-tys-pracujacych-jastrzebie-zdroj-rybnik-i-powiat-wodzislawski-na-czele-rankingu-spadkow.html",
-      "published": "2026-12-16T08:26",
-      "source": "nowiny.pl",
-      "category": "Region",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "0081f4f64ff3c7511ea422663e761a339da18656",
-      "title": "#5pytańDO: Szymon Lechocki zawodnik Górnika Pszów [CYKL]",
-      "summary": "Dlaczego Górnik Pszów nie stawia sobie za cel awansu? Czy gra w B-klasie jest dla niego optymalnym rozwiązaniem, a może wciąż drzemie w nim potencjał na występy na wyższym szczeblu? W kolejnej odsłonie cyklu #5pytańDO rozmawiamy z zawodnikiem Górnika Pszów, który bez owijania w bawełnę opowiada o…",
-      "link": "https://sport.nowiny.pl/sport/252908-5pytando-szymon-lechocki-zawodnik-gornika-pszow-cykl.html",
-      "published": "2026-12-16T08:00",
-      "source": "nowiny.pl",
-      "category": "Region",
-      "priority": "NORMAL"
-    },
-    {
       "id": "3e29d926b7e6e263e015f701252b6e47cf8c2d78",
       "title": "Jak będą kursować autobusy w okresie świąteczno-noworocznym? Zobacz, rozkład jazdy",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSUdWTnVnU0R2Z2xsQ20tWTZuT01JSTFKemV5VElGTk9hZFVfcU1yTkJINE8zQUkyLXBJVnNocXQyRjZWY21rbkRIcFZ5cWx6OEZMYndQYWxKNTlZTE9uMkVVVWI4UjdSUkg4cDNQclNReFVGZzJ2Z09BekdUSE5vM1h3TU45RENPNFA3V2FIcWNiY252dkpodGlwYzZjNXE0bjFpb3MzUVp1clg5anhJdHlXVzZ6WHI3ZDJBX0E0U3c1NGtZTXBIRzJROVh3bU9waXJDSQ?oc=5",
       "published": "2026-12-16T07:00",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "a83da1cb83d9c8791e461815e1ad047c221e29e2",
+      "title": "Opony zimowe czy całoroczne do Dacii Sandero i Renault Clio? Poradnik doboru ogumienia do polskich warunków i stylu jazdy",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOcno1MUNrOXRCZUdSc19RR1NfNmV1bTJHUGdwN1o3QmJ0Q3NDNVc0ejFXWGpBc3luaXh4OEJ0Nk9FWVFNNHVjNDRCcnF6MVl1ZUZaY0hib01Kenl4T1NDTnJrVUt6ZFBqb1ZydnBZakcyOU1hNVlyLVpGc3h4S2ZacDhiYVdxU0FHdG1VeGdwZFE2ZjBFUEdZUlRkMXRWanJOQ1RSa0tpa1FSbWk5X3J4RndRLVN1d0V3N0V0em1DbGZFYU5Bck9oV3ZEU0RsS2FpZkZMbGFlaktmRTZGNGhmWnJmdmVxcVJ2aVV3bDBKRjZtQzVJT0RnQ2U2Ty13S3FyZUVtYnlNbTdmdw?oc=5",
+      "published": "2026-12-16T06:55",
       "source": "rybnik.com.pl",
       "category": "Wiadomości",
       "priority": "NORMAL"
@@ -504,16 +514,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPYVlxMy1BaXlVQ2VxS3JDcmVYM1Jydm9FNGF5UC0ybWpiUVJrcWhpQlMwd25iNUFBV2Fva3BkZ2syWlJnVnVOVFJyeUZnT2VDZC1MY0FnR3lQN1hvR0l0elhkX1BlcE5Gc1NXMi03eENSVDR2bGd2OWVFUnFieF90alp1aldjSFlZdF8wcnJTejhTWXBLQmRKT29iVkJyaDU3cE5SNkpTR2wxbGlCbWx5Y1lQS05zbGQ3bkZfQllEeHNQWFZYSkRxOXFLQXQ4QTRKNWVNQVhodWlQb0kyb0xzTFN0d19ySzlJZTIxNGNBRl9wdDZxVDVid1F1MGZjNkJMbUtIUkhmdw?oc=5",
       "published": "2026-12-15T11:32",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "5e813627ff19130312596b72b655efb0e578d8ad",
-      "title": "Jeszcze szukasz prezentu? Laptopy od 699 zł i dodatkowe 5% rabatu w Nitrocomp",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcHlEcVdnRXhaYjY5VDk0a0k2WTVxeE1oOVhGUWFtejJJaEJMS3ZxODBpcVlfRWtVS2Naa292TDlpM3dQR3VjMWhyblpyeGY5V0dZZ05tbG50alNJMTc4YlFxZFZUN2M2RTZtRi1lMl9SVVYxcmI1azFhd29nc0dZaWUxbEMtVlhnZUtYa2x5M2FvRkZWNkRqZVZkMkpxeFo5VXFxdTdMU3NnMHZLOXdpSldmMlBFVXJNZUtuVldMRW04U3RicXM3a3dINXliQQ?oc=5",
-      "published": "2026-12-15T11:00",
       "source": "rybnik.com.pl",
       "category": "Wiadomości",
       "priority": "NORMAL"
@@ -889,16 +889,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "95f72bc056d07c0aa383cc6bc0c41bf9d6c6d353",
-      "title": "Młodzież Akademickiego Liceum Ogólnokształcącego w Gliwicach z ciekawym projektem w olimpiadzie Zwolnieni z Teorii",
-      "summary": "Są pułapką, a nie stylem życia. Takie przesłanie dotyczące e-papierosów płynie z kampanii, którą prowadzi grupa uczniów Akademickiego Liceum Ogólnokształcącego gliwickiej Politechniki Śląskiej pod opieką swojej nauczycielki chemii. - Chcemy, aby młodzi ludzie odkryli ich szkodliwość - wskazują…",
-      "link": "https://www.radio90.pl/mlodziez-akademickiego-liceum-ogolnoksztalcacego-w-gliwicach-z-ciekawym-projektem-w-olimpiadzie-zwolnieni-z-teorii.html",
-      "published": "2026-12-13T11:05",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "b1e98a9d38eab31962efd658ce07900a0055078b",
       "title": "Święto Makówek 2026 za nami! Kolejki po pyszne makówki i mnóstwo świątecznej radości – zobacz zdjęcia!",
       "summary": "",
@@ -924,6 +914,16 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUmVkNkROOWVwNFdTSXJ1eE5TSUN5Y3FLR3UwbDgwMktxM09uOWczSER0eEwzTGlaOHZyX2FadGZOOUxORkZ4dG5Md20xS2x2aTRsSVctMGl6UTVSeG1kZG1qMHM2MGs0Z1RZVkhaTk5WQXd6WGZBZ2xac0FxVi1HbDNmd2hiUHJ0NHp3eDBQbENuTGVudVR6S1IxZGg3SjBxaWpwRU8wSURrTGptTTdiSlhQeG1vY0Z3UnF4TGxadXNrSGlPTnIzc0N3?oc=5",
       "published": "2026-12-13T08:00",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "903d08ff66b70d368af6fa1798c61902a1a19926",
+      "title": "Nerwowa końcówka w hali „Ekonomika”. Koszykarze MKKS-u Rybnik pokonali MKS II Dąbrowa Górnicza",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQ1ROMEl4N1duZVVTNWxCbWljaUl2cU5JQ0dNVXhBSUhxaWR4M0lQVzJkZGhuMnJYYkY5ZUNITXZQVm9CVktwc0NpTy1vclA3QW04bGt1c2dMem5SbWtJdzFhX0paTnNpbnNmZTE5cWJtX2RaTXV3LVgzSG1XcThwdHNlRVBkdlFhcGw5NGEwQTdxOUZPeGFLbm84OWl2VUU3Umx3azVHRy1vVXZrMXFJbEtMaUs4Q01jc3ZYRnJRVzNhaFdnQVZoM01mSVNneU83emNKZTd5RHJIQXlyaGtqMDRtSQ?oc=5",
+      "published": "2026-12-12T21:09",
       "source": "rybnik.com.pl",
       "category": "Wiadomości",
       "priority": "NORMAL"
