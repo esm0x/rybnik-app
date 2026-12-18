@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T05:15:54",
+  "generated_at": "2026-12-18T12:40:05",
   "count": 120,
   "failures": [
     {
@@ -9,10 +9,250 @@
   ],
   "items": [
     {
+      "id": "b66ed045e379436ce058df0fba2ff3d98e2f1ff6",
+      "title": "Dziś rusza jarmark bożonarodzeniowy w Jastrzębiu-Zdroju. W programie koncerty, karuzele i wigilia dla mieszkańców",
+      "summary": "Trzy dni koncertów, przejażdżki bryczką, zagroda z alpakami, diabelski młyn i wspólna wigilia dla mieszkańców. W piątek, 18 grudnia, rozpoczyna się jarmark bożonarodzeniowy w Jastrzębiu-Zdroju. Na wydarzenie będzie można dotrzeć bezpłatnymi autobusami z muzyką na żywo.",
+      "link": "https://jastrzebieonline.pl/wiadomosci/252982-dzis-rusza-jarmark-bozonarodzeniowy-w-jastrzebiu-zdroju-w-programie-koncerty-karuzele-i-wigilia-dla-mieszkancow.html",
+      "published": "2026-12-18T12:17",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "7b811b1a120ee7a358d974d7577e4df9d12ae703",
+      "title": "UOKiK nałożył milionowe kary na przewoźników. Wśród nich firma z Żor",
+      "summary": "Przedsiębiorstwo Transportowe Kłosok z Żor ma zapłacić 18,2 mln zł kary nałożonej przez Urząd Ochrony Konkurencji i Konsumentów. Sprawa dotyczy przetargu na obsługę przewozów autobusowych w Górnośląsko-Zagłębiowskiej Metropolii, wartego ponad 1,3 mld zł. Według ustaleń urzędu dziesięciu…",
+      "link": "https://ezory.pl/wiadomosci/252981-uokik-nalozyl-milionowe-kary-na-przewoznikow-wsrod-nich-firma-z-zor.html",
+      "published": "2026-12-18T12:08",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "4e93050775a30acb25fdba9c2a76822d5e7f2bac",
+      "title": "Nowy sąd w centrum Rybnika. Miasto przekazuje działkę Skarbowi Państwa",
+      "summary": "W centrum Rybnika planowana jest budowa nowej siedziby Sądu Rejonowego. Rada Miasta wyraziła zgodę na nieodpłatne przekazanie Skarbowi Państwa nieruchomości położonej między ulicami Miejską i 3 Maja. Koncepcja zakłada budynek o powierzchni użytkowej ponad 15,5 tys. m², z podziemnym parkingiem.",
+      "link": "https://www.nowiny.pl/wiadomosci/252976-nowy-sad-w-centrum-rybnika-miasto-przekazuje-dzialke-skarbowi-panstwa.html",
+      "published": "2026-12-18T11:28",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "187ed4a19f88f50909e010a2eb0e54ef7f96e1e6",
+      "title": "Budżet Rybnika na 2027 roku uchwalony. Dwóch radnych było przeciwko",
+      "summary": "Rybnik ma budżet na 2027 rok. Radni przyjęli go podczas ostatniej sesji. Za projektem zagłosowało 23 z 25 obecnych na sali, dwóch było przeciw.",
+      "link": "https://www.radio90.pl/budzet-rybnika-na-2027-roku-uchwalony-dwoch-radnych-bylo-przeciwko.html",
+      "published": "2026-12-18T11:05",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "caa34ebf0b1991950542c3827d4bf88e6393a7f4",
+      "title": "Rybnicki szpital na krawędzi: „zdrowie i życie mieszkańców nie mogą być zakładnikami niewydolnego systemu”. Radni apelują do ministerstwa",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOa0kxU3Q5QThQWC1PMVY4LW9FUVIxbUxCazNWOXdOcWlqWFNCTGdTU0hTZ19LbE90cXp2cks4aVkyaTNMWVhhOUZsYi1fSTNSZmpobE51RjdRdUlhaTA5UlRfQ3J1T2dtZzVkUVluVEVZNWFOUEtZdVhLSkF1ME0zZnEzeHpRTjhTaVpvWUJCajRhaWRET2JnTjFSMklZUEcxVi1wdVpIdG8wQnhJcXRnRjJXTUpCTGRfN0g0SkFDSmtNX0lkdnU2amQ1TDJQbjN5SkF6UGdfOGU0dmY0N2c5NldHYmhTQnFsUlpUTmZnZllaam5peWZOMXVUeE1sTFI0VkpqaEZ5c2xSY21ZRzBQc3E4aUNlNVhSR2tr?oc=5",
+      "published": "2026-12-18T11:00",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "17aa9576a0815f935f09b8663e5119ae431a611c",
+      "title": "Sportowa rywalizacja z ważnym przesłaniem. W Wodzisławiu będą zbierać fundusze na leczenie 13-letniego Mateusza",
+      "summary": "W sobotę, 19 grudnia, w Szkole Podstawowej nr 28 w Wodzisławiu Śląskim odbędą się zawody organizowane przez Akademię Sportową Top Team. Tym razem sportowej rywalizacji będzie towarzyszył wyjątkowy cel – pomoc 13-letniemu Mateuszowi, który zmaga się z ostrą białaczką i potrzebuje wsparcia w…",
+      "link": "https://www.nowiny.pl/wiadomosci/252974-sportowa-rywalizacja-z-waznym-przeslaniem-w-wodzislawiu-beda-zbierac-fundusze-na-leczenie-13-letniego-mateusza.html",
+      "published": "2026-12-18T11:00",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "a0380b626641d1b1a6512059b1eab4a1b4ed75c8",
+      "title": "Nowy inwestor w Jastrzębiu-Zdroju. W planach zakład produkcyjny i 200 miejsc pracy",
+      "summary": "Firma działająca w branży meblarskiej planuje budowę zakładu produkcyjnego z zapleczem magazynowym w Jastrzębiu-Zdroju. Sfinalizowano już sprzedaż miejskiej nieruchomości, na której ma powstać inwestycja.",
+      "link": "https://jastrzebieonline.pl/wiadomosci/252973-nowy-inwestor-w-jastrzebiu-zdroju-w-planach-zaklad-produkcyjny-i-200-miejsc-pracy.html",
+      "published": "2026-12-18T10:56",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "fdd27470f51e2b77fa04ce1c16c61876f4139756",
+      "title": "Legendy Odry znów na boisku. Turniej na 30-lecie historycznego awansu",
+      "summary": "Jan Woś, Marcin Malinowski, Tomasz Sosna i inni byli piłkarze Odry Wodzisław Śląski ponownie zaprezentują się przed miejscową publicznością. W sobotę, 19 grudnia, odbędzie się turniej piłki halowej upamiętniający awans klubu do najwyższej klasy rozgrywkowej.",
+      "link": "https://sport.nowiny.pl/sport/252972-legendy-odry-znow-na-boisku-turniej-na-30-lecie-historycznego-awansu.html",
+      "published": "2026-12-18T10:49",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "f6e32d894a046479e7c63553c8bec9319c65ad83",
+      "title": "Konie i baranek biegały nocą po ulicach Jastrzębia-Zdroju. Interweniowały służby",
+      "summary": "Nietypowe zgłoszenie otrzymali w nocy jastrzębscy policjanci. Po ulicach miasta biegały konie i baranek, które wydostały się z zagrody przez uszkodzone ogrodzenie.",
+      "link": "https://jastrzebieonline.pl/wiadomosci/252971-konie-i-baranek-biegaly-noca-po-ulicach-jastrzebia-zdroju-interweniowaly-sluzby.html",
+      "published": "2026-12-18T10:39",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "6d6d61fcfa2437c3e5ce37b04e34645173932462",
+      "title": "Lodowisko znika z rybnickiego rynku. Miasto nie wypłaciło wykonawcy 92 tys. zł",
+      "summary": "Mniejsze wymiary tafli, braki w wyposażeniu i problemy z montażem – takie zastrzeżenia do syntetycznego lodowiska przedstawia Urząd Miasta Rybnika w odpowiedzi na pytania Nowin. Według magistratu wykonawca uważa jednak, że wywiązał się z umowy. Spór może znaleźć finał w sądzie.",
+      "link": "https://www.nowiny.pl/wiadomosci/252970-lodowisko-znika-z-rybnickiego-rynku-miasto-nie-wyplacilo-wykonawcy-92-tys-zl.html",
+      "published": "2026-12-18T10:22",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "c472485ecdf657404af9dfcbd5593ccc64c5c131",
+      "title": "Prezent dla kierowców na święta. DW 925 od Rybnika do Rudy Śląskiej oficjalnie otwarta [ZDJĘCIA, WIDEO]",
+      "summary": "Przebudowana droga wojewódzka 925 z Rybnika do węzła A1 w Bełku i dalej do Rudy Śląskiej wystarczy na 50 lat - zapewnia Wojciech Saługa Marszałek Województwa Śląskiego.",
+      "link": "https://www.radio90.pl/prezent-dla-kierowcow-na-swieta-dw-925-od-rybnika-do-rudy-slaskiej-oficjalnie-otwarta-zdjecia-wideo.html",
+      "published": "2026-12-18T10:20",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "2a81f3f37258abbae6b4afac64a123ed9015aefb",
+      "title": "Punkt krwiodawstwa w Wodzisławiu Śląskim zawiesza działalność. Zmiany od 1 stycznia",
+      "summary": "Od 1 stycznia 2027 roku krwiodawcy nie będą mogli oddawać krwi w dotychczasowej siedzibie terenowego oddziału przy ul. Radlińskiej w Wodzisławiu Śląskim. Powodem zawieszenia działalności punktu jest upływ okresu najmu lokalu. – Chcemy jednak zapewnić, że zależy nam na powrocie do Wodzisławia…",
+      "link": "https://www.nowiny.pl/wiadomosci/252969-punkt-krwiodawstwa-w-wodzislawiu-slaskim-zawiesza-dzialalnosc-zmiany-od-1-stycznia.html",
+      "published": "2026-12-18T10:17",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "128771ed23326edbca73d89dc0d48e749951c555",
+      "title": "Pędził 139 km/h ulicą Skrzyszowską w Wodzisławiu Śląskim. Stracił prawo jazdy",
+      "summary": "28-letni kierowca Audi przekroczył dopuszczalną prędkość w obszarze zabudowanym aż o 89 km/h. Kontrola drogowa zakończyła się wysokim mandatem i zatrzymaniem prawa jazdy.",
+      "link": "https://www.nowiny.pl/wiadomosci/252968-pedzil-139-km-h-ulica-skrzyszowska-w-wodzislawiu-slaskim-stracil-prawo-jazdy.html",
+      "published": "2026-12-18T10:09",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "72ee6678507ebf55c76b06a749efd9c06ed0b78c",
+      "title": "Raport śląskiej drogówki: coraz więcej potrąceń pieszych, jedno z nich miało miejsce w Knurowie",
+      "summary": "Wczoraj na śląskich drogach doszło do 236 zdarzeń drogowych, w których ranne zostały 3 osoby. Policjanci podkreślają niepokojącą tendencję wzrostową, jeśli chodzi o potrącenia pieszych na przejściach.",
+      "link": "https://www.radio90.pl/raport-slaskiej-drogowki-coraz-wiecej-potracen-pieszych.html",
+      "published": "2026-12-18T09:50",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "53bee6fed59ddafe15e454644fa0b1188fccb4b0",
+      "title": "Nowa strefa gospodarcza w Raciborzu niepokoi mieszkańców Studziennej. „Najbardziej spokojny zakątek”",
+      "summary": "Prezydent Jacek Wojciechowicz od początku kadencji zapowiada utworzenie nowej strefy gospodarczej przy ul. Sosnowieckiej w dzielnicy Studzienna, nieopodal dawnego Rafako i Zbiornika Racibórz Dolny. Na grudniowej sesji rady miasta odniósł się do tych planów radny Roman Wałach ze Studziennej…",
+      "link": "https://www.nowiny.pl/wiadomosci/252967-nowa-strefa-gospodarcza-w-raciborzu-niepokoi-mieszkancow-studziennej-najbardziej-spokojny-zakatek.html",
+      "published": "2026-12-18T09:06",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "b71fb3c9a0cbe66854a9f3b5f1bbb5d6609bfe52",
+      "title": "Nowy gmach sądu w centrum Rybnika. Miast przekazało działkę Skarbowi Państwa (foto)",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRldFM0pHcVVPaW9FZHJFZjhsNVhEbVA2YkVmYkVVMmxuRXoxelRGSS1xS2J0enMweFBxYzZqU1NnNXJ3Y1dERUM1Q0lhOTlpZmo2NWE0YmJuZlV2Mkx3c1dSTnZHeC1CRlZnV1JJeUxFbGlJS2FYTWN2a01sTnJKYlBtOTZNNi1nTzBlLTNJUGV6QzN5X3ZhbmhacUlENG1fb0hkY2x5UmVRMk9YaTgzVmNRU3NNOWFhdlpYWmpnU1ZLS3FjYkVoNjRLUFhaWTBodUxCeQ?oc=5",
+      "published": "2026-12-18T09:00",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "4648e9cdb2d43dd5c8fa52554331ef8e2ca17c46",
+      "title": "Jeszcze przed świętami pojedziemy nowym mostem na Odrze między gminami Nędza i Rudnik. Znamy termin otwarcia",
+      "summary": "Już nie promem, a mostem będzie można przedostać się przez Odrę pomiędzy gminami Nędza i Rudnik. Otwarcie nowej przeprawy zaplanowano na poniedziałek 21 grudnia, a więc przed pierwotnie zakładanym terminem. Tym samym zakończy się ponad 80-letnie oczekiwanie na stałe połączenie drogowe. Most powstał…",
+      "link": "https://www.nowiny.pl/wiadomosci/252966-jeszcze-przed-swietami-pojedziemy-nowym-mostem-na-odrze-miedzy-gminami-nedza-i-rudnik-znamy-termin-otwarcia.html",
+      "published": "2026-12-18T08:54",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "7441837e41c107e67132cd8dbd4a87daf4497c9c",
+      "title": "Ciechowice. Wieś, w której most nie miał szczęścia, a ludzie mieli fantazję",
+      "summary": "Czy można zazdrościć mieszkańcom niewielkiej wsi, że mają taką sołtyskę? W Ciechowicach najwyraźniej można. Regina Pieruszka zapewniała, że wystarczy jeden telefon, by wszyscy ruszyli do pomocy. A kiedy przychodziło do przygotowania korony żniwnej, chętnych było tylu, że trudno było ich pomieścić w…",
+      "link": "https://historion.pl/historia/252199-ciechowice-wies-w-ktorej-most-nie-mial-szczescia-a-ludzie-mieli-fantazje.html",
+      "published": "2026-12-18T08:30",
+      "source": "nowiny.pl",
+      "category": "Region",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "23f44c6c98041ea3c355d435bf61ab76345e2733",
+      "title": "Pociąg Świątecznych Marzeń. Koleje Śląskie dla dzieci i młodzieży z niepełnosprawnościami",
+      "summary": "Wyjątkowy przejazd i wyjątkowi pasażerowie Kolei Śląskich. W piątek, 18 grudnia, na tory wyjedzie Pociąg Świątecznych Marzeń i zabierze na pokład dzieci ze szkół i placówek opiekuńczych. To kolejne przedsięwzięcie przewoźnika promujące dostępność transportu kolejowego.",
+      "link": "https://www.radio90.pl/pociag-swiatecznych-marzen-koleje-slaskie-dla-dzieci-i-mlodziezy-z-niepelnosprawnosciami.html",
+      "published": "2026-12-18T07:30",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "3f3dd43988b43cbdf15a05abe4540c8671331829",
+      "title": "Jarmark Świąteczny w Żorach. Trzy dni atrakcji na Rynku",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOFZnTjlQNmd0dWQtOVNPVHZlWnVITzFsYkd1VlljOWtCUFl6OWJmWW9xUUJqSGFPLWZtM3UtWmltd3VWVWtpV0I5MXloYTlnYWZLZlY4VFozakVWbzdoQkt4bXMwQUxMcFI0Yll2Mksxb3MzVS1Xc0daaUdqSXZoLTFFR1ZMUTh6X3A5am5RR2lSeHZQdnJFazFlOVVyY1RkLWwyU1hjam81UXFyLXZ1cG93?oc=5",
+      "published": "2026-12-18T06:58",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "f1da5e1d03f80fc84cc17384b4c9121fa21f08b8",
+      "title": "Lotnisko w Gotartowicach będzie zarządzane przez Aeroklub Rybnicki. „Zależy nam na tym, aby rozwinąć lotnisko”",
+      "summary": "Chcemy z lotniska w Gotartowicach stworzyć chlubę Rybnika - mówi Kamil Nędza, członek zarządu Aeroklubu Rybnickiego, nowego stowarzyszenia, które ma przejąć zarządzanie lotniskiem.",
+      "link": "https://www.radio90.pl/lotnisko-w-gotartowicach-bedzie-zarzadzane-przez-aeroklub-rybnicki-zalezy-nam-na-tym-aby-rozwinac-lotnisko.html",
+      "published": "2026-12-18T05:00",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "616a2d5a2f5299d7d45b51e60f82e027b3172be9",
+      "title": "67 uczniów zostało mediatorami rówieśniczymi. Finał projektu „mediujeMY!”",
+      "summary": "67 uczniów z czterech rybnickich szkół odebrało certyfikaty mediatorów rówieśniczych podczas gali, która odbyła się 18 grudnia w auli Uniwersytetu Ekonomicznego. Był to finał projektu „mediujeMY!”, promującego pokojowe rozwiązywanie konfliktów.",
+      "link": "https://www.rybnik.eu/dla-mieszkancow/aktualnosci/aktualnosc/67-uczniow-zostalo-mediatorami-rowiesniczymi-final-projektu-mediujemy",
+      "published": "2026-12-18T00:00",
+      "source": "rybnik.eu",
+      "category": "Komunikaty",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "00334872d0ae3efe6c9abe46a230c5726688fde8",
+      "title": "Fundacja Donamed z nowatorskim wsparciem dla walczących z chorobą Parkinsona",
+      "summary": "Indywidualne podejście do każdego pacjenta, holistyczne podejście i najnowocześniejsze metody rehabilitacji neurologicznej - to między innymi na tym opiera się pilotażowy program rehabilitacji dla osób z chorobą Parkinsona realizowany przez Fundację Donamed z Rybnika.",
+      "link": "https://www.radio90.pl/fundacja-donamed-z-nowatorskim-wsparciem-dla-walczacych-z-choroba-parkinsona.html",
+      "published": "2026-12-17T23:20",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
       "id": "4c900fba03bc39e1665563774f8dd7bee91b990c",
       "title": "Wniosek pożyczkowy można już wypełnić głosowo. Jak to działa?",
       "summary": "Za pomocą głosu wyszukujemy informacje w internecie, ustawiamy nawigację i wysyłamy wiadomości. Teraz w podobny sposób można również wypełnić wniosek pożyczkowy. Zamiast wpisywać dane w kolejnych rubrykach, użytkownik odpowiada na pytania asystenta sztucznej inteligencji. Co zmienia taka forma…",
       "link": "https://www.radio90.pl/wniosek-pozyczkowy-mozna-juz-wypelnic-glosowo-jak-to-dziala.html",
+      "published": "2026-12-17T23:01",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "aa3f27cc665ac248a8954d28b3e61b7900abc36d",
+      "title": "Bowling, zajęcia w ogrodzie, aktywizacja zawodowa, czyli program “Rehabilitacja 25 plus”",
+      "summary": "Ponownie po prawie dwóch miesiącach zaglądamy do Zespołu Placówek Szkolno - Wychowawczo - Rewalidacyjnego, gdzie jest realizowany na wniosek Powiatu Wodzisławskiego program “Rehabilitacja 25 plus”.",
+      "link": "https://www.radio90.pl/bowling-zajecia-w-ogrodzie-aktywizacja-zawodowa-czyli-program-rehabilitacja-25-plus.html",
       "published": "2026-12-17T23:01",
       "source": "Radio 90",
       "category": "Wiadomości",
@@ -29,36 +269,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "d7546fd63e4fd54b7747e8ac15c7c9b1c5ae25bb",
-      "title": "Kolędy, pastorałki i dziecięce talenty. Świąteczny koncert rozbrzmiał w ZSP nr 3 w Wodzisławiu Śląskim [ZDJĘCIA]",
-      "summary": "Świąteczna atmosfera, muzyka i dziecięca radość wypełniły mury Zespołu Szkolno-Przedszkolnego nr 3 w Wodzisławiu Śląskim. Odbył się tam wyjątkowy koncert kolęd i pastorałek, podczas którego na scenie zaprezentowali się młodzi artyści z placówki.",
-      "link": "https://www.nowiny.pl/wiadomosci/252960-koledy-pastoralki-i-dzieciece-talenty-swiateczny-koncert-rozbrzmial-w-zsp-nr-3-w-wodzislawiu-slaskim-zdjecia.html",
-      "published": "2026-12-17T18:32",
-      "source": "nowiny.pl",
-      "category": "Region",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "a03b2b729483add890bff09eca00c38a1d9af269",
-      "title": "Radni Rybnika podnieśli sobie diety. Dwóch zagłosowało przeciw",
-      "summary": "Za podwyżkami zagłosowało 21 rybnickich radnych. Miesięczne diety mogą wzrosnąć od 334 do 862 zł. Projekt uzyskał pozytywną opinię komisji jeszcze przed zakończeniem trzydniowych konsultacji.",
-      "link": "https://www.nowiny.pl/wiadomosci/252959-radni-rybnika-podniesli-sobie-diety-dwoch-zaglosowalo-przeciw.html",
-      "published": "2026-12-17T18:25",
-      "source": "nowiny.pl",
-      "category": "Region",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "da9ea0e5b8b899ee346b175b413be376fb1c4e7e",
-      "title": "Owsiak rezygnuje z kierowania WOŚP. W Jastrzębiu-Zdroju sztab nie zmienia planów. Poseł Matusiak ostro komentuje",
-      "summary": "Jerzy Owsiak po 35 latach ogłosił rezygnację z kierowania Wielką Orkiestrą Świątecznej Pomocy. Powodem jest fala hejtu i oskarżeń, która nasiliła się po ujawnieniu tragicznych losów 67-letniej kobiety z Torunia. Sprawa odbiła się szerokim echem w całej Polsce. W Jastrzębiu-Zdroju wywołała odmienne…",
-      "link": "https://jastrzebieonline.pl/wiadomosci/252958-owsiak-rezygnuje-z-kierowania-wosp-w-jastrzebiu-zdroju-sztab-nie-zmienia-planow-posel-matusiak-ostro-komentuje.html",
-      "published": "2026-12-17T18:19",
-      "source": "nowiny.pl",
-      "category": "Region",
-      "priority": "NORMAL"
-    },
-    {
       "id": "f3d9301b289484607433e45b1f2856bec52f6349",
       "title": "Radni dali sobie podwyżki. „Pieniądze nie śmierdzą”",
       "summary": "",
@@ -69,61 +279,11 @@
       "priority": "NORMAL"
     },
     {
-      "id": "d1f57597f9065d0f7a0a15f3117c646c2b0451f9",
-      "title": "Zmarł ks. Edward Piegza. Swoją kapłańską posługę rozpoczął w Rybniku-Boguszowicach",
-      "summary": "W wieku 84 lat zmarł ks. Edward Piegza, emerytowany proboszcz parafii św. Mikołaja w Wilczy. Z Rybnikiem łączył go nie tylko okres emerytury. To właśnie w Boguszowicach, w parafii Najświętszego Serca Pana Jezusa, rozpoczął swoją kapłańską posługę. Zmarł 16 grudnia 2026 roku.",
-      "link": "https://www.nowiny.pl/wiadomosci/252957-zmarl-ks-edward-piegza-swoja-kaplanska-posluge-rozpoczal-w-rybniku-boguszowicach.html",
-      "published": "2026-12-17T17:30",
-      "source": "nowiny.pl",
-      "category": "Region",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "19c346fbb564e9ed5c1366bc9182262e81189643",
-      "title": "„Obiecujesz, że nigdy nie umrzesz?”. Wiktor Słojkowski o babci, która nauczyła go kochać",
-      "summary": "Potrafi spokojnie opowiadać o przemocy, której doświadczył w dzieciństwie. Kiedy jednak dziennikarka pyta go, czy pogodził się ze śmiercią babci, rozpada się jak sześciolatek. 13 stycznia 2027 roku ukaże się „Umarłem, bo moja babcia nie żyje” Wiktora Słojkowskiego, najbardziej osobista opowieść…",
-      "link": "https://www.nowiny.pl/wiadomosci/252848-obiecujesz-ze-nigdy-nie-umrzesz-wiktor-slojkowski-o-babci-ktora-nauczyla-go-kochac.html",
-      "published": "2026-12-17T17:00",
-      "source": "nowiny.pl",
-      "category": "Region",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "d22e33212cd24f6edf75632cbfc34cb5e25920fd",
-      "title": "Jastrzębie-Zdrój z budżetem na 2027 rok. Radni przyjęli uchwałę bez głosów sprzeciwu",
-      "summary": "Rada Miasta Jastrzębie-Zdrój uchwaliła budżet na 2027 rok. Podczas sesji 17 grudnia za przyjęciem uchwały budżetowej opowiedziało się 20 radnych, dwóch wstrzymało się od głosu. Nikt nie głosował przeciw. Przyszłoroczne finanse miasta obejmują wydatki przekraczające miliard złotych, z czego ponad…",
-      "link": "https://jastrzebieonline.pl/wiadomosci/252956-jastrzebie-zdroj-z-budzetem-na-2027-rok-radni-przyjeli-uchwale-bez-glosow-sprzeciwu.html",
-      "published": "2026-12-17T16:49",
-      "source": "nowiny.pl",
-      "category": "Region",
-      "priority": "NORMAL"
-    },
-    {
       "id": "d6df5247743e6702401db58be9f508c94ef05772",
       "title": "Volley Rybnik już w tym roku nie zagra. Mecz przełożony",
       "summary": "To miał być mecz na szczycie w drugiej lidze siatkówki, ale już wiemy, że do niego nie dojdzie w tym roku. W sobotę (19.12) siatkarze Volley Rybnik, lidera grupy 5 mieli podejmować czwarty zespół tabeli Feniks Heron Przeworsk.",
       "link": "https://www.radio90.pl/volley-rybnik-juz-w-tym-roku-nie-zagra-mecz-przelozony.html",
       "published": "2026-12-17T16:45",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "f8f030c834a15cb8300dc8b37716324dd19181e5",
-      "title": "Krwiodawcy czynią dobro. RCKiK z Lasami Państwowymi odwdzięczyli się im choinką na święta",
-      "summary": "W środę 16 grudnia pod siedzibą raciborskiego krwiodawstwa zrobiło się zielono, bo leśnicy z Rud przywieźli tu ponad 100 choinek i wręczali je honorowym dawcom, którzy tego dnia zdecydowali się na donację. - Rozdawaliśmy świerk serbski z plantacji choinkowej w Siewierzu - informował nas leśniczy…",
-      "link": "https://www.nowiny.pl/wiadomosci/252955-krwiodawcy-czynia-dobro-rckik-z-lasami-panstwowymi-odwdzieczyli-sie-im-choinka-na-swieta.html",
-      "published": "2026-12-17T16:25",
-      "source": "nowiny.pl",
-      "category": "Region",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "30e37b3560fa61dd7e967d2f862b9f9ccd223227",
-      "title": "PCK w Rybniku bez kontraktu od nowego roku",
-      "summary": "PCK w Rybniku nie będzie już świadczył usług opiekuńczych w mieście. Od 1 stycznia przyszłego roku zadanie przejmie firma z Siemianowic Śląskich, która wygrała przetarg.",
-      "link": "https://www.radio90.pl/pck-w-rybniku-bez-kontraktu-od-nowego-roku.html",
-      "published": "2026-12-17T16:00",
       "source": "Radio 90",
       "category": "Wiadomości",
       "priority": "NORMAL"
@@ -139,13 +299,13 @@
       "priority": "NORMAL"
     },
     {
-      "id": "95acef6764df60e6bd777546ab9d9ff8152f3114",
-      "title": "Pożar domu w Gołkowicach. Dwie osoby trafiły do szpitala, zginęło piętnaście zwierząt [ZDJĘCIA]",
-      "summary": "Dwie osoby trafiły do szpitala w wyniku pożaru domu jednorodzinnego przy ulicy 1 Maja w Gołkowicach. W budynku zginęło 11 kotów i 4 psy.",
-      "link": "https://www.nowiny.pl/wiadomosci/252954-pozar-domu-w-golkowicach-dwie-osoby-trafily-do-szpitala-zginelo-pietnascie-zwierzat-zdjecia.html",
-      "published": "2026-12-17T15:31",
-      "source": "nowiny.pl",
-      "category": "Region",
+      "id": "30e37b3560fa61dd7e967d2f862b9f9ccd223227",
+      "title": "PCK w Rybniku bez kontraktu od nowego roku",
+      "summary": "PCK w Rybniku nie będzie już świadczył usług opiekuńczych w mieście. Od 1 stycznia przyszłego roku zadanie przejmie firma z Siemianowic Śląskich, która wygrała przetarg.",
+      "link": "https://www.radio90.pl/pck-w-rybniku-bez-kontraktu-od-nowego-roku.html",
+      "published": "2026-12-17T16:00",
+      "source": "Radio 90",
+      "category": "Wiadomości",
       "priority": "NORMAL"
     },
     {
@@ -156,16 +316,6 @@
       "published": "2026-12-17T15:20",
       "source": "Radio 90",
       "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "b5bd0cc7eb33ae2099aa06d38197dadc868c5bee",
-      "title": "Nietypowy prezent dla fana futbolu – trójwymiarowe stadiony do samodzielnego złożenia",
-      "summary": "",
-      "link": "https://www.nowiny.pl/wiadomosci/252945-nietypowy-prezent-dla-fana-futbolu-trojwymiarowe-stadiony-do-samodzielnego-zlozenia.html",
-      "published": "2026-12-17T15:00",
-      "source": "nowiny.pl",
-      "category": "Region",
       "priority": "NORMAL"
     },
     {
@@ -209,16 +359,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "d93280428178b8e0dc53c88d4d5c5ca7b7cca308",
-      "title": "Tomasz Gawlik został prezesem zarządu JSW SA",
-      "summary": "Rada nadzorcza Jastrzębskiej Spółki Węglowej SA poinformowała o powołaniu na stanowisko prezesa zarządu spółki Tomasza Gawlika, który do tej pory pełnił funkcję zastępcy prezesa ds. rozwoju.",
-      "link": "https://www.nowiny.pl/wiadomosci/252952-tomasz-gawlik-zostal-prezesem-zarzadu-jsw-sa.html",
-      "published": "2026-12-17T13:01",
-      "source": "nowiny.pl",
-      "category": "Region",
-      "priority": "NORMAL"
-    },
-    {
       "id": "955f9fe2b3bd020cefb35a1629ceee0a4c472520",
       "title": "Prezent, który ma smak. Podaruj bliskim kulinarne doświadczenie w Aromatach",
       "summary": "",
@@ -249,16 +389,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "22ed2de2f195fb9af63baa6183286f37a9e833af",
-      "title": "Wodzisław Śląski: Adepci wushu zdali egzamin na wyższe stopnie [ZDJĘCIA]",
-      "summary": "W Klubie Sztuk Walki \"Sanda\" w Wodzisławiu Śląskim - Zawadzie odbyły się egzminy na wyższe stopnie dla osób uczęszczających na zajęcia klubu. Wśród adeptów były również osoby, zdające na stopnie mistrzowskie.",
-      "link": "https://www.nowiny.pl/sport/252951-wodzislaw-slaski-adepci-wushu-zdali-egzamin-na-wyzsze-stopnie-zdjecia.html",
-      "published": "2026-12-17T12:35",
-      "source": "nowiny.pl",
-      "category": "Region",
-      "priority": "NORMAL"
-    },
-    {
       "id": "d1b957b73ea4e1bc2c662b80aad648ca71ef0d2b",
       "title": "Opowieść Wigilijna w Chwałęcicach w niezwykłym wykonaniu. Publiczność była zachwycona",
       "summary": "„Opowieść Wigilijna” połączyła mieszkańców Chwałęcic i okolic! Wyjątkowy spektakl pełen emocji i świątecznej magii.",
@@ -269,16 +399,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "9563567fe77e458ef2f67ba5ac0502e56155c1c5",
-      "title": "Jak wygląda profesjonalne zakładanie ogrodów w Rybniku",
-      "summary": "Profesjonalne zakładanie ogrodów w Rybniku to wieloetapowy proces, który wykracza daleko poza sadzenie roślin. Kluczowe jest połączenie wiedzy z zakresu architektury krajobrazu, gleboznawstwa i inżynierii. Od przygotowania terenu, przez instalację systemów nawadniających i oświetleniowych, po dobór…",
-      "link": "https://www.nowiny.pl/wiadomosci/252943-jak-wyglada-profesjonalne-zakladanie-ogrodow-w-rybniku.html",
-      "published": "2026-12-17T12:00",
-      "source": "nowiny.pl",
-      "category": "Region",
-      "priority": "NORMAL"
-    },
-    {
       "id": "7a304699533a27d88daeaf284e2d2495b1e0e9aa",
       "title": "Wybudują nowy orlik w Dębieńsku i nowy PSZOK. Budżet Czerwionki-Leszczyn na 2027 rok przyjęty",
       "summary": "Jednogłośnie i bez sprzeciwu. Radni Czerwionki-Leszczyn przyjęli budżet gminy na 2027 rok. Za uchwałą zagłosowało wszystkich 20 obecnych na sesji radnych.",
@@ -286,16 +406,6 @@
       "published": "2026-12-17T11:55",
       "source": "Radio 90",
       "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "7f8c4f43aafbe865127d1bb23cada554aacf907f",
-      "title": "13-letni Mateusz z Gorzyc walczy z białaczką. Potrzebuje leku z USA za ponad milion złotych",
-      "summary": "Trwa dramatyczna walka o zdrowie i życie 13-letniego Mateusza z Gorzyc. U chłopca zdiagnozowano ostrą białaczkę limfoblastyczną z rearanżacją KMT2A. Mimo intensywnego leczenia choroba powróciła jeszcze w trakcie podstawowej terapii. Kolejne zastosowane leki nie przyniosły oczekiwanych rezultatów…",
-      "link": "https://www.nowiny.pl/wiadomosci/252949-13-letni-mateusz-z-gorzyc-walczy-z-bialaczka-potrzebuje-leku-z-usa-za-ponad-milion-zlotych.html",
-      "published": "2026-12-17T11:36",
-      "source": "nowiny.pl",
-      "category": "Region",
       "priority": "NORMAL"
     },
     {
@@ -439,31 +549,11 @@
       "priority": "NORMAL"
     },
     {
-      "id": "00334872d0ae3efe6c9abe46a230c5726688fde8",
-      "title": "Fundacja Donamed z nowatorskim wsparciem dla walczących z chorobą Parkinsona",
-      "summary": "Indywidualne podejście do każdego pacjenta, holistyczne podejście i najnowocześniejsze metody rehabilitacji neurologicznej - to między innymi na tym opiera się pilotażowy program rehabilitacji dla osób z chorobą Parkinsona realizowany przez Fundację Donamed z Rybnika.",
-      "link": "https://www.radio90.pl/fundacja-donamed-z-nowatorskim-wsparciem-dla-walczacych-z-choroba-parkinsona.html",
-      "published": "2026-12-16T23:20",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "a32e5a8d4a0bee89ffefa260e4e33d7e5e9e4107",
       "title": "Ubezpieczenie OC i AC na Śląsku – na co zwrócić uwagę?",
       "summary": "Codzienne dojazdy do pracy między Rybnikiem, Żorami a Jastrzębiem-Zdrojem wystawiają Twój samochód na ciągłe próby. Gęsty ruch na trasach łączących Wodzisław Śląski i Racibórz zwiększa ryzyko drobnej stłuczki lub parkingowej obcierki. Jednocześnie rosnące koszty utrzymania auta oraz drożejące…",
       "link": "https://www.radio90.pl/ubezpieczenie-oc-i-ac-na-slasku-na-co-zwrocic-uwage.html",
       "published": "2026-12-16T23:06",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "aa3f27cc665ac248a8954d28b3e61b7900abc36d",
-      "title": "Bowling, zajęcia w ogrodzie, aktywizacja zawodowa, czyli program “Rehabilitacja 25 plus”",
-      "summary": "Ponownie po prawie dwóch miesiącach zaglądamy do Zespołu Placówek Szkolno - Wychowawczo - Rewalidacyjnego, gdzie jest realizowany na wniosek Powiatu Wodzisławskiego program “Rehabilitacja 25 plus”.",
-      "link": "https://www.radio90.pl/bowling-zajecia-w-ogrodzie-aktywizacja-zawodowa-czyli-program-rehabilitacja-25-plus.html",
-      "published": "2026-12-16T23:01",
       "source": "Radio 90",
       "category": "Wiadomości",
       "priority": "NORMAL"
@@ -769,26 +859,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "6e44fea8df7f1c1187d7efc5b49666d19fa82d28",
-      "title": "Szpital w Rybniku chce finansowego wsparcia od miasta. Na co potrzebuje 12 milionów złotych?",
-      "summary": "Czy Miasto Rybnik przekaże 12 mln złotych na modernizację Szpitalnego Oddziału Ratunkowego? Kilka tygodni temu dyrektor Wojewódzkiego Szpitala Specjalistycznego nr 3 w Rybniku, zwrócił się z takim pismem do prezydenta Rybnika Piotra Kuczery.",
-      "link": "https://www.radio90.pl/szpital-w-rybniku-chce-finansowego-wsparcia-od-miasta-na-co-potrzebuje-12-milionow-zlotych.html",
-      "published": "2026-12-15T13:25",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "56b7c814a931d241e89b697d15dbc35b66760688",
-      "title": "Lotnisko w Gotartowicach: czy Aeroklub ROW przestanie nim zarządzać? Wilgucki: To zemsta prezydenta Kuczery",
-      "summary": "Aeroklub ROW zakłada Komitet Obrony Lotniska, bo miasto Rybnik nie zamierza przedłużać z nimi umowy dzierżawy. W ocenie prezydenta lotnisko nie rozwija się odpowiednio, nie odbywają się na nim wydarzenia, a działalność ograniczona jest wąskiego grona osób.",
-      "link": "https://www.radio90.pl/lotnisko-w-gotartowicach-czy-aeroklub-row-przestanie-nim-zarzadzac-wilgucki-to-zemsta-prezydenta-kuczery.html",
-      "published": "2026-12-15T12:30",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "0118708823f72459e0b48b975b96b0bb48050fe2",
       "title": "Podczepił się pod pługopiaskarkę w Czerwionce-Leszczynach. Policja wie o sprawie",
       "summary": "",
@@ -799,21 +869,21 @@
       "priority": "NORMAL"
     },
     {
-      "id": "174fccbac35718fe6582bd1aa6305fd32a95ffef",
-      "title": "Hybrydowe wsparcie dla śląskiej Policji. Cztery nowe radiowozy trafią do Rybnika (foto)",
+      "id": "a2a2a0f1b421a053463e5d1278c3d265b59bb342",
+      "title": "Zaczepił się o jadącą pługopiaskarkę w centrum Czerwionki. Nagranie trafiło do sieci, sprawą zajmuje się policja (wideo)",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMnVCM09aOXc5RDJTOHhNMHdDLXBKTms4VjQ1QW1naDRFeGtERG13aERSaGlqblB1X0YwaHJKVWFqSWFqNXUwbTB4UXVNUjBHeGU3TmVFR0pFa3JRdDNFa29yQnA1U1pJMWxLQWVrUi1UZDIzbTVJc0JNVk04SVloaXdkMmhGMlFXLVVkWS14b3Z4b2F2VmJOZ0RpRmdhTkZualpxbXVJOEllX1lCdExUYmlnRnJXRDYtN05MTXJrM1FnU21Iak5VaGw4aGZFUllFQlZBX1VQNTl1dw?oc=5",
-      "published": "2026-12-15T09:00",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOZ1ZQZ0xKdDhUbEdVYllQakU1WXRYdmpjU0swaFlvUW1xTC1aOUdCWEc1TDlZcW9tTGJNLVh2UHA3YWthYnlzNDFmV3pUMHdOTzMyS0hXOVpKUWhUM3A4dTdFYXVtUURJc3VVWVo3REFpQ09BRW5oWTlISDRkOXNoVjJfSzdrT3MwcS04RFBzVk9DSkJfRlhoTUtTMTIyaTZpM25LTnNicVBRS2M0blZtVnVxMGZob0VHa2tFb29pb212UkhBNnJiTjhxQzI5TXR5amlMcDNrOHpWU2hTOF9UbXd2MFVBbUlycjI4MmVDdG5EaXZ3WGtBM2RrRlIzMkhQa2VoNQ?oc=5",
+      "published": "2026-12-15T10:30",
       "source": "rybnik.com.pl",
       "category": "Wiadomości",
       "priority": "NORMAL"
     },
     {
-      "id": "935a1a7d03ee67337373d3ac59e5d463e25638e0",
-      "title": "Sportowe otwarcie roku w FACTORY Gliwice. Jedyny w Polsce outlet INTERSPORT",
+      "id": "174fccbac35718fe6582bd1aa6305fd32a95ffef",
+      "title": "Hybrydowe wsparcie dla śląskiej Policji. Cztery nowe radiowozy trafią do Rybnika (foto)",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVGN3ZS1IMm1CSktqb2lKdHNPZzFJODRubmh0al9XVUR5Qm9DalN6UGp5aFZQaElCb0VGRjVGcHctUjFJVXBkTjlRc0JSWl9rVGxyMXVaOHdPdVRlMVVNX1N5Q0R4UHFnMXpXUEtvMWxPY09JMkZ0ekVoUkNzYzJwczNLQlBka1dMUU5DR1ZMVXc4Wl9BSjMtU3h4Y201N09xVndTMDNEZExHUUVNV1VIMGpJWWJoelBOSjFCYmtTbXpuWmxKUU9xMVpaX2o?oc=5",
-      "published": "2026-12-15T08:00",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMnVCM09aOXc5RDJTOHhNMHdDLXBKTms4VjQ1QW1naDRFeGtERG13aERSaGlqblB1X0YwaHJKVWFqSWFqNXUwbTB4UXVNUjBHeGU3TmVFR0pFa3JRdDNFa29yQnA1U1pJMWxLQWVrUi1UZDIzbTVJc0JNVk04SVloaXdkMmhGMlFXLVVkWS14b3Z4b2F2VmJOZ0RpRmdhTkZualpxbXVJOEllX1lCdExUYmlnRnJXRDYtN05MTXJrM1FnU21Iak5VaGw4aGZFUllFQlZBX1VQNTl1dw?oc=5",
+      "published": "2026-12-15T09:00",
       "source": "rybnik.com.pl",
       "category": "Wiadomości",
       "priority": "NORMAL"
@@ -876,76 +946,6 @@
       "published": "2026-12-15T00:00",
       "source": "rybnik.eu",
       "category": "Edukacja",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "960885f62b0f3e4230af9fb5c2c85291204d8cae",
-      "title": "Kalendarz \"Jestem z Rybnika\" 2027",
-      "summary": "Najnowsza edycja kalendarza miejskiego „Jestem z Rybnika” prezentuje rybnickich ambasadorów śląskiej tożsamości i tradycji. Premiera kalendarza na 2027 rok już za nami.",
-      "link": "https://www.rybnik.eu/dla-mieszkancow/aktualnosci/aktualnosc/kalendarz-jestem-z-rybnika-2027",
-      "published": "2026-12-15T00:00",
-      "source": "rybnik.eu",
-      "category": "Wydarzenia",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "766c955daabbf06f05c8cf23f8781214cc72d825",
-      "title": "Śląskie przyśpiewki i zabawy weselne – tradycja, która ożywia każde przyjęcie",
-      "summary": "Wesele na Śląsku ma swój niepowtarzalny charakter, w którym tradycja często przeplata się z nowoczesną formą zabawy. Wspólne śpiewanie przy stołach, regionalne zwyczaje oraz dobrze dobrane zabawy potrafią zintegrować gości w różnym wieku i stworzyć ciepłą, rodzinną atmosferę. Kluczem jest jednak…",
-      "link": "https://www.radio90.pl/slaskie-przyspiewki-i-zabawy-weselne-tradycja-ktora-ozywia-kazde-przyjecie.html",
-      "published": "2026-12-14T23:03",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "44d7bc453c1463bb5e908045c4fb19eb5f5810c3",
-      "title": "Masaż relaksacyjny – sposób na odpoczynek od codziennego stresu. Czy każdy może się go nauczyć?",
-      "summary": "Wielogodzinna praca, obowiązki domowe, pośpiech i nadmiar bodźców sprawiają, że czasem trudno odpocząć nawet po zakończeniu dnia. Napięte barki, uczucie ciężkości nóg czy trudności z wyciszeniem mogą towarzyszyć nam również w wolnych chwilach. Jednym ze sposobów na odprężenie jest masaż…",
-      "link": "https://www.radio90.pl/masaz-relaksacyjny-sposob-na-odpoczynek-od-codziennego-stresu-czy-kazdy-moze-sie-go-nauczyc.html",
-      "published": "2026-12-14T23:01",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "0cac8758b218290e3c0f375d5a474f89339f0862",
-      "title": "Koszykarze i koszykarki z Rybnika ze zwycięstwami",
-      "summary": "To był dobry weekend dla koszykarek i koszykarze z Rybnika. Obie nasze drużyny zaliczyły wygraną.",
-      "link": "https://www.radio90.pl/koszykarze-i-koszykarki-z-rybnika-ze-zwyciestwami.html",
-      "published": "2026-12-14T19:45",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "b22d4a1f73dbd1f90b668cbe672515167a0b9997",
-      "title": "Wypowiedzenia pielęgniarek z rybnickiego SOR-u? Szpital odpowiada i przyznaje, że są opóźnienia w wypłatach kontraktowych",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQUlFwZzVwQVRTVFR2NG9UVVU3Z3FRTGV6YUdYM0UwWk9VY3NHcm9zLWlzbG9jWWRMcDl5cHE2eFdOVDRTWXZMbDJuQ2JFV1B3R0tHV1RFOEVQcGJmU2xGYlNYTmFsTldxYjNuek1Sd3hlQThvOGE5X1NkV1JDdDVkb2VSZG5MbUZqLXUtdmE0OGdHMjl0R0VIYTdJdFk3SnlOMng2UHZiZG9ZTTZzdVRlUzFGeTRoQ2VlLWtya09JeENJUGpOUVBJYWVFUmFKZGVILVZrMVFJNHBBZWxkRlczcjh2SkZSTGp6cHNiSHBoblh2b2Q1UlNFY01WN0o2ZUxYUkZZNE4zbUM?oc=5",
-      "published": "2026-12-14T15:00",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "889c61d41f14f5be53a3a25183bb1c6fb86fb05c",
-      "title": "58 rodzin ze wsparciem w rejonie Czerwionki-Leszczyn. Tak wyglądał Finał Weekendu Cudów",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWE5UYWtyM0JCcWd3dS02d3k0Tll2ajI0ZVJmamJuOGtGTFlNQWRneFpJVWhuUkNZa0ZjZklzdzh2SHpfZHkwV0k1OEd1MkxDMWVILWo1LThFRXA2NzJnUTNEWnd4bjVRbjg2aHgtX1pSR0RGbng5MGl1Y0hKUWdQREZtWkpBSjFYcU92MHBOZHphVkQ5aU5fVkx6bVYzNDZEM1lxUGZISEhRS1p3bzdqeVdjVDhHV1lwUDAzRVZMaGxVUW1HZ2xFRHhzVE11dXBJWFRweWZXYmQ?oc=5",
-      "published": "2026-12-14T14:06",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "dd25fce396f9ac75628362e04308b844533f3504",
-      "title": "Policja dementuje! Zmanipulowane nagranie to próba groźnego wyłudzenia",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWXYwQTlUdzF5Qk9qZ3EtNE1pck9oWTVUMVptSUJJSUk3Zl9aY0lvMnRCbElNLU1MLTZUN3l3N29TZE9xRk5XX0k3d0szeVUyUktEejE0SjRJRGxtLV9PclBBcFN6dGFWanRxaFJsWU9OTnJudnJlOU5CR0FqU0dTeXhxZ1FHb2JuSjFkZ3dyYUdOcVFmTlhWQ2I4d29weWtpODVLa0QxMlVIekhaWDh1UmhFcmhzRnU1RGtEbmRBQkNxNFF5VFE?oc=5",
-      "published": "2026-12-14T13:00",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
       "priority": "NORMAL"
     },
     {
