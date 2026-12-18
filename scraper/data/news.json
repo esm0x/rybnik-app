@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:03:03",
+  "generated_at": "2026-12-18T05:15:54",
   "count": 120,
   "failures": [
     {
@@ -8,6 +8,16 @@
     }
   ],
   "items": [
+    {
+      "id": "4c900fba03bc39e1665563774f8dd7bee91b990c",
+      "title": "Wniosek pożyczkowy można już wypełnić głosowo. Jak to działa?",
+      "summary": "Za pomocą głosu wyszukujemy informacje w internecie, ustawiamy nawigację i wysyłamy wiadomości. Teraz w podobny sposób można również wypełnić wniosek pożyczkowy. Zamiast wpisywać dane w kolejnych rubrykach, użytkownik odpowiada na pytania asystenta sztucznej inteligencji. Co zmienia taka forma…",
+      "link": "https://www.radio90.pl/wniosek-pozyczkowy-mozna-juz-wypelnic-glosowo-jak-to-dziala.html",
+      "published": "2026-12-17T23:01",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
     {
       "id": "32bc7ba7cbc9e71258fa8360135c8d5d1ce79486",
       "title": "Pożegnanie na jubileuszu i nowy początek. Anna Kuczera zamknęła zawodniczy rozdział, ale zostaje przy judo",
@@ -334,6 +344,16 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNnBydU5DQ3k1bHI0aVBvQlpNbkQtWUtIeVVEMjZBaWlGb0oyYkRVdHhaSm5VZENnWTlLd2tOMWxkX0J0RVRPSzQzZ21pUzR5cUR6Tzc0cmM3T1ZkS2J1VFZuOVY1X0hCY3JyQThZQ25EYWJwRGdJRFJ3SWE3UjRJX09xOTJ1Snl0ekEyREVCWFpBYzlkazREc0JVWmNtSzlGMm0tNzFuSUZvbkRSWU5JUERPLUN5RDZOWDdtRnlfYVJVQjRzRTJ1ZWFJMm9INlJ4QlVkUkdUam00MjB3azdmZVJNbl9hTTR0NnhLeW04VGxNVmJ3?oc=5",
       "published": "2026-12-17T09:12",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "9b274832767e329f2fe952db057eeb81281a75fe",
+      "title": "Kolorowa biżuteria na zimę. Jak nosić energetyczne dodatki w szarym sezonie?",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWlRpeEZZbU53bE5OYU5QNzVaODZBZFY4dWJzMVlvWmx0LWd1N3lxbHMyTHI3eUFYUXlBYmFXV3c0VXVkSFdhNTlicFo1Um1WNVQ3N0hJRjFjdjE5V3RwQUk1ZHEtVE5IVDlLLW1WNnJycy1CaWFVM0JZN3hoT1FXOER3QzYzZVNuejFtVlJ1M3BCTjJVeXdlN1U1RGZpMHdEbDNjVWVMYUl3UHQ4T1YyVk1QeDdBLTVnVmY1bWw4OG9hcWc5cmtUdmZ1VTI?oc=5",
+      "published": "2026-12-17T08:50",
       "source": "rybnik.com.pl",
       "category": "Wiadomości",
       "priority": "NORMAL"
@@ -679,26 +699,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "a40839287f3d4c96c199b3cd0932bedf216bcc13",
-      "title": "Dobre występy szpadzistek RMKS-u w Pucharze Polski w Rybniku",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcWpzeDl6akdVTUk4YU9JZExhQnYxUW02VEQySVRUczR6dmFodHhUTXRYTk9GQkRnMDcwQmRUZUFNQjhLcmlZSDN3YmVjQk8yd2tKMUxwVmhyVV9OSGpKZGxyQ3pvaTZiUXRhMGRYeGZZZnd6Zk5UNnNpTEpCV3NvdFcxdnJjdWZnX1lkeEJSUEpuOUJkbkxvTVMwbjdJbkZSTFVLS2dqSEs4UERnMWRxWkpMcmJvendxR1E?oc=5",
-      "published": "2026-12-15T21:08",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "b832adb032d52edaa76e95e225ec7c372add30cb",
-      "title": "Osobiste niechęci ważniejsze niż bezpieczeństwo? Burza wokół spotkania w UG Świerklany",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYXB4amw5MXZjV1NkNEdRVHA5cVN1NnB5NnRnNElkV01fSzh1UHJYMU5RRGZyVGIxZUxqemlUVGxUc3BYdV9pRGhlQjZjUy0zWTBfcVo2V2xtanN2SU5ZcVVLUWZQX01IV2FyUVhnTEwwZGI3andQQmMtMVdQTTBXSXdBVnJSazVkbXVfMl9PdmFOcVBCMG5WeWtyZ19QTHJFMlRtSmNOdEZTS1g3SWdfYTcwRkptWGpNbnRvV2NGajJTNUg3S0N2RFJ5UzV0SVZkMGJKOGJxQ2ktMEE?oc=5",
-      "published": "2026-12-15T18:30",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "9237140b27a15d212c87e17ef5b95cd77d2d5f55",
       "title": "Zwrot w przetargu na rybnicką velostradę! Wybór wykonawcy unieważniony, oferty znów pod lupą",
       "summary": "",
@@ -794,16 +794,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPYVlxMy1BaXlVQ2VxS3JDcmVYM1Jydm9FNGF5UC0ybWpiUVJrcWhpQlMwd25iNUFBV2Fva3BkZ2syWlJnVnVOVFJyeUZnT2VDZC1MY0FnR3lQN1hvR0l0elhkX1BlcE5Gc1NXMi03eENSVDR2bGd2OWVFUnFieF90alp1aldjSFlZdF8wcnJTejhTWXBLQmRKT29iVkJyaDU3cE5SNkpTR2wxbGlCbWx5Y1lQS05zbGQ3bkZfQllEeHNQWFZYSkRxOXFLQXQ4QTRKNWVNQVhodWlQb0kyb0xzTFN0d19ySzlJZTIxNGNBRl9wdDZxVDVid1F1MGZjNkJMbUtIUkhmdw?oc=5",
       "published": "2026-12-15T11:32",
-      "source": "rybnik.com.pl",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "a2a2a0f1b421a053463e5d1278c3d265b59bb342",
-      "title": "Zaczepił się o jadącą pługopiaskarkę w centrum Czerwionki. Nagranie trafiło do sieci, sprawą zajmuje się policja (wideo)",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOZ1ZQZ0xKdDhUbEdVYllQakU1WXRYdmpjU0swaFlvUW1xTC1aOUdCWEc1TDlZcW9tTGJNLVh2UHA3YWthYnlzNDFmV3pUMHdOTzMyS0hXOVpKUWhUM3A4dTdFYXVtUURJc3VVWVo3REFpQ09BRW5oWTlISDRkOXNoVjJfSzdrT3MwcS04RFBzVk9DSkJfRlhoTUtTMTIyaTZpM25LTnNicVBRS2M0blZtVnVxMGZob0VHa2tFb29pb212UkhBNnJiTjhxQzI5TXR5amlMcDNrOHpWU2hTOF9UbXd2MFVBbUlycjI4MmVDdG5EaXZ3WGtBM2RrRlIzMkhQa2VoNQ?oc=5",
-      "published": "2026-12-15T10:30",
       "source": "rybnik.com.pl",
       "category": "Wiadomości",
       "priority": "NORMAL"
@@ -929,22 +919,32 @@
       "priority": "NORMAL"
     },
     {
-      "id": "ab4f04776cb0def8757a329d56638729890c12e7",
-      "title": "14. Bieg po Moczkę i Makówki ponownie w Stanowicach. Świąteczne ściganie z przymrużeniem oka (patronat)",
+      "id": "b22d4a1f73dbd1f90b668cbe672515167a0b9997",
+      "title": "Wypowiedzenia pielęgniarek z rybnickiego SOR-u? Szpital odpowiada i przyznaje, że są opóźnienia w wypłatach kontraktowych",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMllGUjRwZGNzZWozRFJzeE5xeERFcmlmWnV6YlNjMVdBb2dNVDBsajhWc1VUWWJURU9zQ25zYnFYNDhUTE9iZlYtMUFIVFFwREtGYVhZa280WFp6TmRUbnN3UFM5N2lFZ1ItMGw3bEVKYlBIcmdxdVVGVjdZbVpRZzJkbm1BaHBkajVHa3BNYXlONjdYbmNtbl85eUF0cXJmYXpoSFhCYUxpanM0anU0OUdjTENXYnAzSFpLNldXbzViRWtVcGdSNkctcE1zN2pRYmQ0eXM2TmN3XzFSR0pPSlFPTy1IZDQwOG5kOFVn?oc=5",
-      "published": "2026-12-14T17:00",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQUlFwZzVwQVRTVFR2NG9UVVU3Z3FRTGV6YUdYM0UwWk9VY3NHcm9zLWlzbG9jWWRMcDl5cHE2eFdOVDRTWXZMbDJuQ2JFV1B3R0tHV1RFOEVQcGJmU2xGYlNYTmFsTldxYjNuek1Sd3hlQThvOGE5X1NkV1JDdDVkb2VSZG5MbUZqLXUtdmE0OGdHMjl0R0VIYTdJdFk3SnlOMng2UHZiZG9ZTTZzdVRlUzFGeTRoQ2VlLWtya09JeENJUGpOUVBJYWVFUmFKZGVILVZrMVFJNHBBZWxkRlczcjh2SkZSTGp6cHNiSHBoblh2b2Q1UlNFY01WN0o2ZUxYUkZZNE4zbUM?oc=5",
+      "published": "2026-12-14T15:00",
       "source": "rybnik.com.pl",
       "category": "Wiadomości",
       "priority": "NORMAL"
     },
     {
-      "id": "51b4e9632718ca31e8f213533c01e50885527e1c",
-      "title": "Barwne przebrania, dobra zabawa! Bieg po moczkę i makówki już po raz 14 [PATRONAT]",
-      "summary": "Bieg po moczkę i makówki odbędzie się już po raz 14. To wydarzenie w najbliższą sobotę. Tutaj najważniejszy nie jest czas w jakim przebiegnie się 10 kilometrów, a dobra zabawa! Patronat nad tym wydarzeniem objęło Radio 90.",
-      "link": "https://www.radio90.pl/barwne-przebrania-dobra-zabawa-bieg-po-moczke-i-makowki-juz-po-raz-14-patronat.html",
-      "published": "2026-12-14T16:45",
-      "source": "Radio 90",
+      "id": "889c61d41f14f5be53a3a25183bb1c6fb86fb05c",
+      "title": "58 rodzin ze wsparciem w rejonie Czerwionki-Leszczyn. Tak wyglądał Finał Weekendu Cudów",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWE5UYWtyM0JCcWd3dS02d3k0Tll2ajI0ZVJmamJuOGtGTFlNQWRneFpJVWhuUkNZa0ZjZklzdzh2SHpfZHkwV0k1OEd1MkxDMWVILWo1LThFRXA2NzJnUTNEWnd4bjVRbjg2aHgtX1pSR0RGbng5MGl1Y0hKUWdQREZtWkpBSjFYcU92MHBOZHphVkQ5aU5fVkx6bVYzNDZEM1lxUGZISEhRS1p3bzdqeVdjVDhHV1lwUDAzRVZMaGxVUW1HZ2xFRHhzVE11dXBJWFRweWZXYmQ?oc=5",
+      "published": "2026-12-14T14:06",
+      "source": "rybnik.com.pl",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "dd25fce396f9ac75628362e04308b844533f3504",
+      "title": "Policja dementuje! Zmanipulowane nagranie to próba groźnego wyłudzenia",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWXYwQTlUdzF5Qk9qZ3EtNE1pck9oWTVUMVptSUJJSUk3Zl9aY0lvMnRCbElNLU1MLTZUN3l3N29TZE9xRk5XX0k3d0szeVUyUktEejE0SjRJRGxtLV9PclBBcFN6dGFWanRxaFJsWU9OTnJudnJlOU5CR0FqU0dTeXhxZ1FHb2JuSjFkZ3dyYUdOcVFmTlhWQ2I4d29weWtpODVLa0QxMlVIekhaWDh1UmhFcmhzRnU1RGtEbmRBQkNxNFF5VFE?oc=5",
+      "published": "2026-12-14T13:00",
+      "source": "rybnik.com.pl",
       "category": "Wiadomości",
       "priority": "NORMAL"
     },
