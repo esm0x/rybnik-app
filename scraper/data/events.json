@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T05:04:29",
+  "generated_at": "2026-12-19T11:58:42",
   "sources": [
     "DK Boguszowice",
     "DK Chwałowice",
@@ -7,7 +7,7 @@
     "biletyna.pl",
     "iRybnik"
   ],
-  "count": 158,
+  "count": 145,
   "failures": [
     {
       "source": "DK Niedobczyce",
@@ -27,26 +27,15 @@
       "sourceUrl": "https://dkboguszowice.pl/wydarzenie/ogolnopolski-konkurs-plastyczny-moj-przyjaciel-wyobraznia/"
     },
     {
-      "id": "dk-bog-11189-poranek-z-zefirkiem-sam-w-wielkim-miescie-klopoty-gwarantowane",
-      "title": "Poranek z Zefirkiem | Sam w wielkim mieście... Kłopoty gwarantowane!",
+      "id": "iryb-poranek-z-zefirkiem-sam-w-wielkim-miescie-klopoty-gwarantowa",
+      "title": "Poranek z Zefirkiem - Sam w wielkim mieście. Kłopoty gwarantowane! w Rybniku",
       "category": "DlaDzieci",
       "start": "2026-12-19T10:00",
-      "end": "2026-12-19T11:30",
-      "venue": "Dom Kultury Boguszowice",
-      "description": "Zapraszamy na KULTOWĄ świąteczną komedię familijną. Nowy Jork, święta i chłopiec, którego naprawdę nie warto zostawiać bez opieki! Miał być rodzinny wyjazd na Florydę, słońce i wspólnie spędzony czas. Jednak wystarczyło jedno lotniskowe zamieszanie, by nasz mały bohater zamiast pod palmami wylądował w samym sercu Nowego Jorku. I wcale nie zamierza rozpaczać! Luksusowy hotel, świątecznie udekorowane ulice, wielkomiejskie atrakcje i karta kredytowa taty. Wszystko zapowiada się znakomicie. Przynajmniej do chwili, gdy na jego drodze ponownie pojawiają się dwaj wyjątkowo niezdarni włamywacze. Rozpoczyna się seria zabawnych nieporozumień, szalonych pościgów i pomysłowych pułapek, które wystawią cierpliwość przestępców na ciężką próbę. Zapraszamy na film, do którego chętnie wracają kolejne pokolenia widzów, a znajomość zakończenia wcale nie przeszkadza w świetnej zabawie. Zachęcamy do wspólnego seansu dzieci, rodziców i dziadków. To doskonała okazja, by najmłodsi odkryli filmowy klasyk, a dorośli przypomnieli sobie, dlaczego pewien rezolutny chłopak od lat niepodzielnie rządzi świątecznym zamieszaniem. Wstęp wolny.",
-      "sourceName": "DK Boguszowice",
-      "sourceUrl": "https://dkboguszowice.pl/wydarzenie/poranek-z-zefirkiem-kultowy-sam-w-wielkim-miescie/"
-    },
-    {
-      "id": "bilnya-galeria-sztuki-rzeczna-202612191100",
-      "title": "Galeria Sztuki Rzeczna",
-      "category": "Wystawa",
-      "start": "2026-12-19T11:00",
-      "end": "2026-12-19T12:30",
-      "venue": "Galeria Sztuki \"Rzeczna\", Rzeczna 1",
-      "description": null,
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/wystawa/Galeria-Sztuki-Rzeczna?eid=726902#opis"
+      "end": null,
+      "venue": "Rybnik",
+      "description": "Poranek z Zefirkiem odbędzie się w sobotę 19 grudnia 2026 roku o godz. 10:00 w Rybniku. Wydarzenie jest skierowane do rodzin z dziećmi i obejmuje pokaz świątecznej komedii o chłopcu, który trafia do Nowego Jorku. W programie są także filmowe pułapki, pościgi i humor. Wstęp jest wolny. Więcej aktualności z Rybnika znajdziesz na stronie głównej irybnik.pl , a wydarzenia i imprezy na najbliższe dni zawsze na irybnik.pl/wydarzenie . W programie zaplanowano pokaz świątecznej komedii o chłopcu, który wskutek pomyłki na lotnisku trafia do Nowego Jorku zamiast na rodzinne wakacje na Florydzie. W wielkim mieście korzysta z hotelowych wygód i karty kredytowej ojca, aż ponownie spotyka dwóch włamywaczy. Filmowa historia obejmuje pomysłowe zasadzki, pułapki i pościgi. Wydarzenie jest adresowane do dzieci, rodziców i dziadków.",
+      "sourceName": "iRybnik",
+      "sourceUrl": "https://irybnik.pl/wydarzenie/poranek-z-zefirkiem-sam-w-wielkim-miescie-klopoty-gwarantowane-w-rybniku"
     },
     {
       "id": "iryb-warsztaty-godne-swieta-w-rybniku-o-slaskich-tradycjach-bozon",
@@ -69,17 +58,6 @@
       "description": "Turniej Magic: The Gathering w formacie Cube Draft odbędzie się 19 grudnia 2026 roku w sklepie Jaskinia Trolla w Rybniku. Wydarzenie jest przeznaczone dla graczy MTG, a przygotowany przez lokalnego gracza Bzyka zestaw kart obejmuje między innymi motywy Goblinów, kotów, blinkowania i proliferacji. Początek zaplanowano na godzinę 11:00, a limit uczestników wynosi 16 osób. Wpisowe to 20 zł, przeznaczone na nagrody. Więcej aktualności z Rybnika znajdziesz na stronie głównej irybnik.pl , a wydarzenia i imprezy na najbliższe dni zawsze na irybnik.pl/wydarzenie . Zestaw kart przygotował Bzyk , lokalny gracz. Wśród motywów dostępnych w Cube znalazły się: Na miejscu będą dostępne koszulki, podstawowe lądy i tokeny, więc nie trzeba przynosić własnych. Kostki mogą przydać się do prywatnego użytku. W Cube nie ma planeswalkerów, bitew, sag, ekwipunków, aur, pojazdów, kart dwustronnych, kart zakrytych ani kart split. Wykluczono również bezkolorowe koszty z symbolami Diamond i Waste.",
       "sourceName": "iRybnik",
       "sourceUrl": "https://irybnik.pl/wydarzenie/rybnik-turniej-mtg-cube-draft"
-    },
-    {
-      "id": "bilnya-rodzinne-soboty-w-rzecznej-202612191130",
-      "title": "Rodzinne soboty w Rzecznej",
-      "category": "DlaDzieci",
-      "start": "2026-12-19T11:30",
-      "end": "2026-12-19T13:00",
-      "venue": "Galeria Sztuki \"Rzeczna\", Rzeczna 1",
-      "description": null,
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/inne/Rodzinne-soboty-w-Rzecznej?eid=726910#opis"
     },
     {
       "id": "iryb-targi-terrarystyczne-exoticarium-rybnik-2026",
@@ -1017,17 +995,6 @@
       "sourceUrl": "https://dkboguszowice.pl/wydarzenie/zimowy-poranek-z-zefirkiem-wielki-pies-i-jeszcze-wieksze-zamieszanie-2/"
     },
     {
-      "id": "bilnya-trzy-pozegnania-202701251530",
-      "title": "Trzy pożegnania",
-      "category": "Film",
-      "start": "2027-01-25T15:30",
-      "end": "2027-01-25T17:30",
-      "venue": "Teatr Ziemi Rybnickiej, ul. Plac Teatralny im. Kazimierza Kutza 1",
-      "description": null,
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/film/Trzy-pozegnania?eid=729626#opis"
-    },
-    {
       "id": "iryb-debiut-w-rybniku-pokaz-filmu-w-teatrze-ziemi-rybnickiej",
       "title": "DEBIUT w Rybniku. Pokaz filmu w Teatrze Ziemi Rybnickiej",
       "category": "Film",
@@ -1054,22 +1021,11 @@
       "title": "Noworoczna Gala – Koncert Wiedeński 2027 w Rybniku",
       "category": "Koncert",
       "start": "2027-01-26T18:00",
-      "end": "2027-01-26T20:00",
+      "end": null,
       "venue": "Teatr Ziemi Rybnickiej",
       "description": "26 stycznia 2027 roku w Teatrze Ziemi Rybnickiej odbędzie się Noworoczna Gala – Koncert Wiedeński 2027. Wydarzenie jest propozycją dla miłośników muzyki klasycznej, opery, operetki i musicalu. W programie znajdą się utwory Johanna Straussa i przeboje musicalowe, a wystąpią między innymi orkiestra symfoniczna, soliści, balet oraz specjalny gość. Codziennie nowe informacje z Rybnika publikujemy na irybnik.pl . Planujesz wolny czas? Aktualne wydarzenia i imprezy znajdziesz zawsze na irybnik.pl/wydarzenie . Koncert obejmie muzykę z repertuaru opery, operetki i musicalu. Wśród zapowiedzianych utworów znajdą się kompozycje króla walca Johanna Straussa oraz przeboje musicalowe o broadwayowskim charakterze. Na scenie wystąpi ponad 30-osobowy zespół, w tym Orkiestra Symfoniczna Filharmonii w Tarnopolu , soliści i artyści baletu tej filharmonii. Orkiestrę poprowadzi Maestro Mirosław Krill , kompozytor i autor aranżacji.",
       "sourceName": "iRybnik",
       "sourceUrl": "https://irybnik.pl/wydarzenie/noworoczna-gala-koncert-wiedenski-2027-w-rybniku"
-    },
-    {
-      "id": "bilnya-eleni-zlote-przeboje-teatr-ziemi-rybnickiej-202701271800",
-      "title": "Eleni - Złote Przeboje, Teatr Ziemi Rybnickiej",
-      "category": "Koncert",
-      "start": "2027-01-27T18:00",
-      "end": "2027-01-27T19:40",
-      "venue": "Teatr Ziemi Rybnickiej, ul. Plac Teatralny im. Kazimierza Kutza 1",
-      "description": "🎶 Przeżyj wyjątkowy koncert Eleni i wybierz się w sentymentalną podróż przez 50 lat jej muzycznej kariery! Największe przeboje, greckie rytmy i ukochane melodie, które łączą pokolenia, zapewnią niezapomniany wieczór. 🇬🇷❤️.",
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/koncert/Eleni-Zlote-Przeboje-Teatr-Ziemi-Rybnickiej?eid=719204#opis"
     },
     {
       "id": "tzr-eleni-50-lat-na-scenie-koncert-jubileuszowy",
@@ -1087,29 +1043,29 @@
       "title": "Rybnik – 4 Pory Roku – Antonio Vivaldi przy Świecach",
       "category": "Impreza",
       "start": "2027-01-28T19:30",
-      "end": "2027-01-28T21:00",
+      "end": null,
       "venue": "Teatr Ziemi Rybnickiej",
       "description": "Koncert „Cztery pory roku” Antonio Vivaldiego odbędzie się 28 stycznia 2027 roku w Teatrze Ziemi Rybnickiej. Wydarzenie jest skierowane do miłośników muzyki klasycznej oraz osób szukających kameralnego czasu z bliskimi lub w pojedynkę. Główną atrakcją będzie muzyka Vivaldiego w otoczeniu blasku świec. Koncert zaplanowano w godzinach 19:30–21:00. Codziennie nowe informacje z Rybnika publikujemy na irybnik.pl . Planujesz wolny czas? Aktualne wydarzenia i imprezy znajdziesz zawsze na irybnik.pl/wydarzenie . Program koncertu koncentruje się na „Czterech porach roku” Antonia Vivaldiego . Utwór zabrzmi w kameralnej atmosferze, przy blasku świec. Wydarzenie ma pozwolić na spokojne słuchanie muzyki bez ekranów i pośpiechu. Koncert może być okazją do wspólnego wyjścia z rodziną lub partnerem, a także do spędzenia czasu samodzielnie.",
       "sourceName": "iRybnik",
       "sourceUrl": "https://irybnik.pl/wydarzenie/rybnik-4-pory-roku-antonio-vivaldi-przy-swiecach"
     },
     {
-      "id": "bilnya-malgorzata-ostrowska-45-lat-koncert-jubileuszowy-202701291800",
+      "id": "tzr-malgorzata-ostrowska-45-lat-koncert-jubileuszowy",
       "title": "Małgorzata Ostrowska - 45 lat: koncert jubileuszowy",
       "category": "Koncert",
       "start": "2027-01-29T18:00",
-      "end": "2027-01-29T19:30",
-      "venue": "Teatr Ziemi Rybnickiej, ul. Plac Teatralny im. Kazimierza Kutza 1",
-      "description": "🎤🔥 Małgorzata Ostrowska świętuje 45 lat na scenie! Legenda polskiego rocka wraca z jubileuszową trasą pełną kultowych hitów i niezwykłej energii. 💫 Dołącz do muzycznej podróży przez lata – emocje gwarantowane! 🎶🎟️.",
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/koncert/Malgorzata-Ostrowska/45-lat-koncert-jubileuszowy?eid=671663#opis"
+      "end": null,
+      "venue": "Teatr Ziemi Rybnickiej",
+      "description": "Małgorzata Ostrowska, legenda polskiej piosenki, zaprasza na jubileuszowe koncerty z okazji 45-lecia pracy artystycznej!",
+      "sourceName": "TZR",
+      "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/malgorzata-ostrowska-45-lat-koncert-jubileuszowy.html"
     },
     {
       "id": "iryb-ponad-chmurami-w-rybniku-koncert-promujacy-album-zaprowadz-m",
       "title": "Ponad Chmurami w Rybniku. Koncert promujący album „Zaprowadź mnie”",
       "category": "Koncert",
       "start": "2027-01-29T19:00",
-      "end": "2027-01-29T20:30",
+      "end": null,
       "venue": "Dom Kultury Rybnik-Chwałowice",
       "description": "Zespół Ponad Chmurami wystąpi 29 stycznia 2027 roku o godz. 19:00 w Domu Kultury w Rybniku-Chwałowicach. Koncert jest propozycją dla osób zainteresowanych muzyką i poetyckimi tekstami. W programie znajdą się utwory z najnowszego albumu „Zaprowadź mnie” oraz piosenki z wcześniejszego repertuaru grupy. Ponad Chmurami w Rybniku - koncert, który prowadzi przez historie bliskie każdemu Więcej lokalnych informacji z Rybnika jest na irybnik.pl . Sprawdź też, co dzieje się w najbliższych dniach – wydarzenia i imprezy zbieramy na irybnik.pl/wydarzenie . Podczas koncertu w Rybniku zabrzmią piosenki z albumu „Zaprowadź mnie” oraz utwory, które od lat należą do repertuaru zespołu. Tematyka koncertu obejmuje między innymi wspomnienia, marzenia, nadzieję i poszukiwanie własnej drogi.",
       "sourceName": "iRybnik",
@@ -1142,7 +1098,7 @@
       "title": "Andrzej Sikorowski | Rybnik | 30.01.2027",
       "category": "Impreza",
       "start": "2027-01-30T18:00",
-      "end": "2027-01-30T19:30",
+      "end": null,
       "venue": "Teatr Ziemi Rybnickiej",
       "description": "Koncert Andrzeja Sikorowskiego z Jackiem Królikiem odbędzie się w sobotę 30 stycznia 2027 roku o godz. 18:00 w Teatrze Ziemi Rybnickiej. W programie znajdą się piosenki Sikorowskiego, w tym utwory znane z repertuaru Grupy Pod Budą oraz jego twórczości solowej. Artystom towarzyszyć będą gitara i duet wokalny. Codziennie nowe informacje z Rybnika publikujemy na irybnik.pl . Planujesz wolny czas? Aktualne wydarzenia i imprezy znajdziesz zawsze na irybnik.pl/wydarzenie . Andrzej Sikorowski , wokalista, wieloletni lider Grupy Pod Budą i autor większości jej utworów, wystąpi z gitarzystą Jackiem Królikiem . W programie znajdą się piosenki z repertuaru zespołu oraz utwory wykonywane przez Sikorowskiego poza nim. Wśród zapowiedzianych utworów są „Kap, kap, płyną łzy” , „Kraków Piwna 7” , „Lecz póki co żyjemy” , „Na całość” , „Nie przenoście nam stolicy do Krakowa” i „Ale to już było” .",
       "sourceName": "iRybnik",
@@ -1160,15 +1116,15 @@
       "sourceUrl": "https://dkboguszowice.pl/wydarzenie/koncert-noworoczny-w-parafii-pw-swietego-jozefa-w-klokocinie/"
     },
     {
-      "id": "bilnya-krolowe-zycia-202701311530",
+      "id": "tzr-krolowe-zycia",
       "title": "Królowe życia",
       "category": "Spektakl",
       "start": "2027-01-31T15:30",
-      "end": "2027-01-31T17:00",
-      "venue": "Teatr Ziemi Rybnickiej, ul. Plac Teatralny im. Kazimierza Kutza 1",
-      "description": "🎭 Brawurowa komedia pomyłek o miłości i biznesie! Dwaj wspólnicy chcą sprzedać firmę Niemcom, ale żony mają inne plany... 😂 Seria nieporozumień zmienia nudne małżonki w pewne siebie kobiety fatalne! 💃 Porcja śmiechu gwarantowana! ✨.",
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/spektakl/Krolowe-zycia?eid=720311#opis"
+      "end": "2027-01-31T18:30",
+      "venue": "Teatr Ziemi Rybnickiej",
+      "description": "Brawurowa komedia pomyłek o miłości, ambicjach i… bardzo rodzinnych interesach.",
+      "sourceName": "TZR",
+      "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/krolowe-zycia.html"
     },
     {
       "id": "dk-bog-11249-koncert-noworoczny-w-parafii-pw-sw-anny-w-swierklanach",
@@ -1180,17 +1136,6 @@
       "description": "Na finał tegorocznego cyklu Koncertów Noworocznych zapraszamy do kościoła pw. św. Anny w Świerklanach. To właśnie tutaj zabrzmią najpiękniejsze kolędy, pastorałki i utwory o bożonarodzeniowym charakterze w wykonaniu Orkiestry Dętej KWK Jankowice. Dostojne brzmienie instrumentów dętych, piękne głosy solistów: Joanny Spandel (sopran) i Cezarego Biesiadeckiego (bas) oraz występy utalentowanych wokalistów Studia Wokalnego Vocartia stworzą wyjątkową oprawę tego niedzielnego wieczoru. Koncert poprowadzi Izabela Andrzejczyk. 31 stycznia 2027 r. (niedziela), godz. 17:00 Parafia pw. św. Anny w Świerklanach Niech muzyka połączy pokolenia, rozgrzeje serca i stanie się pięknym dopełnieniem okresu bożonarodzeniowego. Serdecznie zapraszamy! WSTĘP WOLNY!",
       "sourceName": "DK Boguszowice",
       "sourceUrl": "https://dkboguszowice.pl/wydarzenie/koncert-noworoczny-w-parafii-pw-sw-anny-w-swierklanach/"
-    },
-    {
-      "id": "bilnya-vivaldi-i-ja-202702011530",
-      "title": "Vivaldi i ja",
-      "category": "Film",
-      "start": "2027-02-01T15:30",
-      "end": "2027-02-01T17:21",
-      "venue": "Teatr Ziemi Rybnickiej, ul. Plac Teatralny im. Kazimierza Kutza 1",
-      "description": null,
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/film/Vivaldi-i-ja?eid=729630#opis"
     },
     {
       "id": "iryb-odnalezc-siebie-po-stracie-grupa-wsparcia",
@@ -1215,17 +1160,6 @@
       "sourceUrl": "https://dkboguszowice.pl/wydarzenie/koncertowy-zefir-freddie-mercury-i-krolowie-rocka/"
     },
     {
-      "id": "bilnya-camino-dla-opornych-202702081530",
-      "title": "Camino dla opornych",
-      "category": "Film",
-      "start": "2027-02-08T15:30",
-      "end": "2027-02-08T17:00",
-      "venue": "Teatr Ziemi Rybnickiej, ul. Plac Teatralny im. Kazimierza Kutza 1",
-      "description": null,
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/film/Camino-dla-opornych?eid=729632#opis"
-    },
-    {
       "id": "dk-bog-11253-galeria-pod-oknem-stany-przejsciowe-re-racje-wernisaz-wystawy-iz",
       "title": "Galeria Pod Oknem: „Stany przejściowe. RE-racje” | wernisaż wystawy Izabeli Dery",
       "category": "Wystawa",
@@ -1241,7 +1175,7 @@
       "title": "Mietek Szcześniak - Czarno na białym",
       "category": "Koncert",
       "start": "2027-02-12T19:00",
-      "end": "2027-02-12T20:30",
+      "end": null,
       "venue": "Teatr Ziemi Rybnickiej",
       "description": "Koncert, który czarno na białym pokazuje, że Mietek Szcześniak cały czas jest w doskonałej wokalnej formie. Czego można się spodziewać? Szlachetnego popu harmonijnie łączącego się z elementami jazzu, soulu oraz motywami folkowymi. A do tego zespół instrumentalny, subtelna gra świateł… krótko mówiąc: widowisko!",
       "sourceName": "TZR",
@@ -1252,8 +1186,8 @@
       "title": "Stand-up na Walentynki w Rybniku. Marcin Zbigniew Wojciech w InoWino",
       "category": "Kabaret",
       "start": "2027-02-12T20:15",
-      "end": "2027-02-12T21:45",
-      "venue": "inoWino Świerklaniec, Jana III Sobieskiego 9",
+      "end": null,
+      "venue": "Rybnik",
       "description": "12 lutego 2027 roku w InoWino Świerklaniec w Rybniku odbędzie się walentynkowy występ stand-upowy Marcina Zbigniewa Wojciecha. Wydarzenie jest przeznaczone dla dorosłych, a jego główną atrakcją będzie program „Bez nazwisk proszę”. Początek zaplanowano na godz. 20:15. Więcej aktualności z Rybnika znajdziesz na stronie głównej irybnik.pl , a wydarzenia i imprezy na najbliższe dni zawsze na irybnik.pl/wydarzenie . Marcin Zbigniew Wojciech wystąpi z programem stand-upowym „Bez nazwisk proszę” . Występ jest opisywany jako szczery i ostry, a jego tematyka ma trafiać w punkt. Artysta jest obecny na scenie od 20 lat; ma na koncie 1900 występów w Polsce i za granicą oraz 31 realizacji telewizyjnych. Wydarzenie jest przeznaczone dla osób dorosłych . Bilety nie mają numerowanych miejsc, dlatego zalecane jest wcześniejsze przybycie, aby zająć wybrane miejsca.",
       "sourceName": "iRybnik",
       "sourceUrl": "https://irybnik.pl/wydarzenie/stand-up-na-walentynki-w-rybniku-marcin-zbigniew-wojciech-w-inowino"
@@ -1296,55 +1230,22 @@
       "title": "IRA Romantycznie w Rybniku 14 lutego 2027",
       "category": "Impreza",
       "start": "2027-02-14T17:00",
-      "end": "2027-02-14T18:30",
+      "end": null,
       "venue": "Teatr Ziemi Rybnickiej",
       "description": "14 lutego 2027 roku w Teatrze Ziemi Rybnickiej odbędzie się koncert zespołu IRA w ramach trasy „IRA Romantycznie”. Wydarzenie jest skierowane do miłośników polskiego rocka i twórczości grupy. W programie znajdą się największe przeboje IRA w nowych aranżacjach oraz utwory w łagodniejszym, bardziej lirycznym brzmieniu. Codziennie nowe informacje z Rybnika publikujemy na irybnik.pl . Planujesz wolny czas? Aktualne wydarzenia i imprezy znajdziesz zawsze na irybnik.pl/wydarzenie . Koncert w Rybniku będzie częścią najnowszej trasy zespołu IRA, prezentującej jego bardziej liryczne oblicze. Publiczność usłyszy największe przeboje grupy w zaskakujących aranżacjach, a także utwory ważne dla muzyków od lat. IRA od lat występuje na polskich scenach. Podczas koncertu w Teatrze Ziemi Rybnickiej zabrzmią zarówno charakterystyczne dla zespołu rockowe kompozycje, jak i ich łagodniejsze interpretacje.",
       "sourceName": "iRybnik",
       "sourceUrl": "https://irybnik.pl/wydarzenie/ira-romantycznie-w-rybniku-14-lutego-2027"
     },
     {
-      "id": "bilnya-candle-live-music-koncert-przy-swiecach-202702141800",
-      "title": "Candle Live Music: Koncert przy świecach",
-      "category": "Koncert",
-      "start": "2027-02-14T18:00",
-      "end": "2027-02-14T19:30",
-      "venue": "Dom Kultury w Rybniku - Chwałowicach, ul. 1 Maja 91B",
-      "description": "✨ Koncert instrumentalny przy świecach to wyjątkowe muzyczne przeżycie, które łączy klasykę, jazz, pop i filmowe hity w magicznych aranżacjach 🎻🕯️W blasku świec czeka Cię intymna atmosfera i emocje, które zostają na długo..",
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/koncert/Candle-Live-Music-Koncert-przy-swiecach?eid=729067#opis"
-    },
-    {
-      "id": "bilnya-budapeszt-1957-202702151530",
-      "title": "Budapeszt 1957",
-      "category": "Film",
-      "start": "2027-02-15T15:30",
-      "end": "2027-02-15T17:00",
-      "venue": "Teatr Ziemi Rybnickiej, ul. Plac Teatralny im. Kazimierza Kutza 1",
-      "description": null,
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/film/Budapeszt-1957?eid=729634#opis"
-    },
-    {
-      "id": "bilnya-erotic-zdroj-czyli-sanatorium-nie-wybacza-202702191700",
+      "id": "tzr-erotic-zdroj-czyli-sanatorium-nie-wybacza",
       "title": "Erotic-Zdrój, czyli sanatorium nie wybacza",
       "category": "Spektakl",
       "start": "2027-02-19T17:00",
-      "end": "2027-02-19T18:30",
-      "venue": "Teatr Ziemi Rybnickiej, ul. Plac Teatralny im. Kazimierza Kutza 1",
-      "description": "😂❤️ \"Erotic-Zdrój\" to komedia pełna romansu, absurdów i wybuchowego humoru! Sanatoryjne emocje, zaskakujące zwroty akcji i bohaterowie, których nie da się nie pokochać. 💋🎭 Zanurz się w rozrywce, która rozgrzewa i bawi do łez! 🎟️✨.",
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/spektakl/Erotic-Zdroj-czyli-sanatorium-nie-wybacza?eid=729042#opis"
-    },
-    {
-      "id": "bilnya-ai-love-you-czyli-terapia-malzenska-xxi-wieku-202702192000",
-      "title": "\"AI LOVE YOU\" - czyli terapia małżeńska XXI wieku",
-      "category": "Spektakl",
-      "start": "2027-02-19T20:00",
-      "end": "2027-02-19T21:20",
-      "venue": "Dom Kultury w Rybniku - Chwałowicach, ul. 1 Maja 91B",
-      "description": null,
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/spektakl/AI-LOVE-YOU-czyli-terapia-malzenska-XXI-wieku?eid=719244#opis"
+      "end": "2027-02-19T19:30",
+      "venue": "Teatr Ziemi Rybnickiej",
+      "description": "Zapraszamy na komedię teatralną, która przez śmiech, absurdy i szalone zwroty akcji przeniesie Cię w świat gorącego romansu i… intrygujących kuracjuszy!",
+      "sourceName": "TZR",
+      "sourceUrl": "https://www.teatrziemirybnickiej.pl/wydarzenia/erotic-zdroj-czyli-sanatorium-nie-wybacza.html"
     },
     {
       "id": "dk-bog-11255-poranek-z-zefirkiem-magia-troche-nie-do-pary-bezplatny-seans-fil",
@@ -1358,33 +1259,11 @@
       "sourceUrl": "https://dkboguszowice.pl/wydarzenie/poranek-z-zefirkiem-magia-troche-nie-do-pary-bezplatny-seans-filmowy/"
     },
     {
-      "id": "bilnya-sekrety-i-klamstwa-1996-202702221530",
-      "title": "Sekrety i kłamstwa (1996)",
-      "category": "Film",
-      "start": "2027-02-22T15:30",
-      "end": "2027-02-22T17:00",
-      "venue": "Teatr Ziemi Rybnickiej, ul. Plac Teatralny im. Kazimierza Kutza 1",
-      "description": null,
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/film/Sekrety-i-klamstwa?eid=729637#opis"
-    },
-    {
-      "id": "bilnya-sztywny-pal-azji-202702262000",
-      "title": "Sztywny Pal Azji",
-      "category": "Koncert",
-      "start": "2027-02-26T20:00",
-      "end": "2027-02-26T21:30",
-      "venue": "Klub Odyseja, Raciborska 9",
-      "description": "🎤 Koncert legendarnej grupy Sztywny Pal Azji - nie przegap tego niezapomnianego wydarzenia muzycznego! Kup bilet już teraz! 🎶🎸.",
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/koncert/Sztywny-Pal-Azji?eid=722959#opis"
-    },
-    {
       "id": "tzr-rubinowe-gody",
       "title": "Rubinowe Gody",
       "category": "Spektakl",
       "start": "2027-02-27T17:00",
-      "end": "2027-02-27T18:30",
+      "end": null,
       "venue": "Teatr Ziemi Rybnickiej",
       "description": "informujemy, że spektakl „Rubinowe Gody”, zaplanowany na 12 grudnia 2026 r., został przeniesiony na 27 lutego 2027 r. Miejsce oraz godzina wydarzenia pozostają bez zmian. Wszystkie bilety zakupione na pierwotny termin zachowują ważność i nie wymagają wymiany. Przepraszamy za wszelkie niedogodności związane ze zmianą terminu i dziękujemy za Państwa wyrozumiałość Agencja Brussa",
       "sourceName": "TZR",
@@ -1406,7 +1285,7 @@
       "title": "Między łóżkami",
       "category": "Spektakl",
       "start": "2027-03-02T19:00",
-      "end": "2027-03-02T20:30",
+      "end": null,
       "venue": "Teatr Ziemi Rybnickiej",
       "description": "„Między łóżkami” to pełna humoru komedia o seksie, miłości i małomiasteczkowym życiu. Spektakl w reżyserii Artura Barcisia nieprzerwanie od premiery w 2015 roku cieszy się popularnością i przyciąga do teatru tłumy widzów. Za produkcję odpowiedzialny jest Teatr Gudejko, znany z takich przebojów jak „Nerwica natręctw”, „Goło i wesoło” i „Berek, czyli upiór w moherze”.",
       "sourceName": "TZR",
@@ -1446,17 +1325,6 @@
       "sourceUrl": "https://dkboguszowice.pl/wydarzenie/filmowy-zefir-milosc-maniery-i-sztuka-swatania-bezplatny-seans/"
     },
     {
-      "id": "bilnya-ksu-elektrycznie-202703121900",
-      "title": "KSU Elektrycznie",
-      "category": "Koncert",
-      "start": "2027-03-12T19:00",
-      "end": "2027-03-12T20:30",
-      "venue": "Klub Odyseja, Raciborska 9",
-      "description": null,
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/koncert/KSU/Elektrycznie?eid=733580#opis"
-    },
-    {
       "id": "dk-bog-11264-ekofest-wiosna-jarmark-zdrowej-zywnosci-i-produktow-naturalnych",
       "title": "ekoFEST - WIOSNA! Jarmark zdrowej żywności i produktów naturalnych",
       "category": "Festiwal",
@@ -1466,17 +1334,6 @@
       "description": "Niech na naszych talerzach, na parapecie i… na półce z książkami rozgości się WIOSNA!! Wielkanoc coraz bliżej, wiosna nabiera rozpędu, a my po raz kolejny zapraszamy Was na ekoFEST! To doskonała okazja, by uzupełnić świąteczną spiżarnię, odkryć smaki od lokalnych producentów, znaleźć coś wyjątkowego na wielkanocny stół i zrobić zakupy prosto od ludzi, którzy wiedzą, co sprzedają. Zobaczcie co na Was czeka: 🌿 EKO JARMARK naturalne produkty, zdrowa żywność, lokalni producenci i wystawcy. Będzie co smakować, wybierać i zabierać do domu! 🪴 BADYLARZE – WYMIANA ROŚLIN wiosna to idealny moment na przesadzanie, rozmnażanie i powiększanie domowej dżungli. Przynieście sadzonki, szczepki i rośliny, którymi chcecie się podzielić. 📚 BOOK w Bogu – WYMIANA KSIĄŻEK zróbcie wiosenne porządki na półkach! Podarujcie przeczytanym książkom drugie życie, a sobie szansę na odkrycie nowej, dobrej lektury. Zabierzcie torby na zakupy, nadprogramowe badyle, przeczytane książki i wpadajcie do nas! Będzie smacznie, zielono i świątecznie! WSTĘP WOLNY!",
       "sourceName": "DK Boguszowice",
       "sourceUrl": "https://dkboguszowice.pl/wydarzenie/ekofest-wiosna-jarmark-zdrowej-zywnosci-i-produktow-naturalnych/"
-    },
-    {
-      "id": "bilnya-prosze-bardzo-akustycznie-202703191900",
-      "title": "Proszę Bardzo - akustycznie",
-      "category": "Koncert",
-      "start": "2027-03-19T19:00",
-      "end": "2027-03-19T20:30",
-      "venue": "Dom Kultury w Rybniku Boguszowicach, Plac Pokoju 1",
-      "description": null,
-      "sourceName": "biletyna.pl",
-      "sourceUrl": "https://biletyna.pl/koncert/Prosze-Bardzo-koncert-akustyczny?eid=733270#opis"
     },
     {
       "id": "dk-bog-11268-rodzinne-warsztaty-malowanie-ceramicznych-jajek",
